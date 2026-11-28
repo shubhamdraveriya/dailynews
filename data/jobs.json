@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-26T17:00:21.141Z",
-  "count": 246,
+  "generatedAt": "2026-11-28T23:43:55.030Z",
+  "count": 245,
   "items": [
     {
       "id": "f0a432f322e2",
@@ -1003,19 +1003,6 @@
       "postedAt": "2026-10-15T17:29:25.000Z",
       "categories": [
         "design"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "f4dc502a4dc7",
-      "title": "Teach Lead Physical Design Engineer",
-      "company": "Astera Labs",
-      "location": "Singapore, Singapore",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4738759005",
-      "postedAt": "2026-10-13T08:32:24.000Z",
-      "categories": [
-        "physical"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
