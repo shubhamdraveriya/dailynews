@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T23:43:55.030Z",
-  "count": 245,
+  "generatedAt": "2026-11-30T13:53:21.841Z",
+  "count": 244,
   "items": [
     {
       "id": "f0a432f322e2",
@@ -1910,19 +1910,6 @@
         "validation"
       ],
       "sourceKey": "greenhouse:lightmatter"
-    },
-    {
-      "id": "5d72b308dd52",
-      "title": "Principal Emulation Engineer",
-      "company": "Astera Labs",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4715784005",
-      "postedAt": "2026-07-16T11:02:06.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "aeed6133937f",
