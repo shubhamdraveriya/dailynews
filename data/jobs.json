@@ -1,17 +1,31 @@
 {
-  "generatedAt": "2026-11-30T13:53:21.841Z",
-  "count": 244,
+  "generatedAt": "2026-12-01T05:51:41.883Z",
+  "count": 240,
   "items": [
     {
-      "id": "f0a432f322e2",
-      "title": "Senior SoC Design Engineer",
+      "id": "251630c7d7d6",
+      "title": "Principal PCS/PMA RTL Design Engineer",
       "company": "Astera Labs",
-      "location": "Bengaluru, Karnataka, India",
-      "region": "india",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4729094005",
-      "postedAt": "2026-11-26T10:55:13.000Z",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759280005",
+      "postedAt": "2026-11-30T21:45:03.000Z",
       "categories": [
         "design"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "f104d71656d2",
+      "title": "Principal Design Verification Engineer- SerDes/PHY IP",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759277005",
+      "postedAt": "2026-11-30T21:41:42.000Z",
+      "categories": [
+        "verification",
+        "analog"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
@@ -549,19 +563,6 @@
       "sourceKey": "ashby:etched"
     },
     {
-      "id": "42fcd72f148c",
-      "title": "Principal PCS/PMA RTL Design Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4733832005",
-      "postedAt": "2026-11-03T21:15:26.000Z",
-      "categories": [
-        "design"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "e7db4c7f8fe1",
       "title": "Design Verification Engineer",
       "company": "MatX",
@@ -821,20 +822,6 @@
         "verification"
       ],
       "sourceKey": "greenhouse:sambanovasystems"
-    },
-    {
-      "id": "8f15b31a2c6a",
-      "title": "Principal Design Verification Engineer- SerDes/PHY IP",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4748151005",
-      "postedAt": "2026-10-27T17:45:32.000Z",
-      "categories": [
-        "verification",
-        "analog"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "2ab486e62884",
@@ -2372,19 +2359,6 @@
       "sourceKey": "ashby:etched"
     },
     {
-      "id": "fe3b11b136a2",
-      "title": "Physical Design Engineer, PnR",
-      "company": "Tenstorrent",
-      "location": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5126996007",
-      "postedAt": "2026-05-04T20:39:44.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
       "id": "4d8566ee74b9",
       "title": "Full-Chip Physical Design Verification Engineer",
       "company": "Tenstorrent",
@@ -2541,19 +2515,6 @@
         "dft"
       ],
       "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "2c9079f16837",
-      "title": "Silicon Power & Characterization Lead",
-      "company": "Tenstorrent",
-      "location": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5098165007",
-      "postedAt": "2026-04-02T23:10:31.000Z",
-      "categories": [
-        "validation"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
     },
     {
       "id": "c6e0a46e2b6e",
@@ -2920,20 +2881,6 @@
         "verification"
       ],
       "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "9370bbf36b47",
-      "title": "Senior SoC Verification/Validation Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, CA",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4588342005",
-      "postedAt": "2025-08-20T17:47:33.000Z",
-      "categories": [
-        "design",
-        "validation"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "5cd1fd3557bf",
