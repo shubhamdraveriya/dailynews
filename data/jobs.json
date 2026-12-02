@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T05:51:41.883Z",
-  "count": 240,
+  "generatedAt": "2026-12-02T02:52:03.279Z",
+  "count": 237,
   "items": [
     {
       "id": "251630c7d7d6",
@@ -236,19 +236,6 @@
         "architecture"
       ],
       "sourceKey": "ashby:matx"
-    },
-    {
-      "id": "8cd18e8d5083",
-      "title": "Package Design Engineer",
-      "company": "Tenstorrent",
-      "location": "Toronto, Ontario, Canada",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307121007",
-      "postedAt": "2026-11-23T21:21:50.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
     },
     {
       "id": "d5fae2d10a2f",
@@ -1020,20 +1007,6 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "f161c1c1a554",
-      "title": "Tech Lead Analog Mixed-Signal IC Layout Engineer",
-      "company": "Astera Labs",
-      "location": "Singapore, Singapore",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4740707005",
-      "postedAt": "2026-10-13T08:22:17.000Z",
-      "categories": [
-        "physical",
-        "analog"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "1629db3cbfe7",
       "title": "Senior Analog Mixed-Signal IC Layout Engineer",
       "company": "Astera Labs",
@@ -1254,19 +1227,6 @@
       "postedAt": "2026-09-22T09:46:03.000Z",
       "categories": [
         "design"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "37f7606ff2c8",
-      "title": "DFT Engineer",
-      "company": "Astera Labs",
-      "location": "Bengaluru, Karnataka, India",
-      "region": "india",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4723233005",
-      "postedAt": "2026-09-21T06:18:41.000Z",
-      "categories": [
-        "dft"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
@@ -2201,19 +2161,6 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "a266c213b01f",
-      "title": "Physical Design Student",
-      "company": "Astera Labs",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4701792005",
-      "postedAt": "2026-06-02T17:34:52.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "4e756af6be5a",
       "title": "Emulation Engineer, Hardware Prototyping (HAPS)",
       "company": "Etched",
@@ -2344,6 +2291,20 @@
         "verification"
       ],
       "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "d2b5fe54de5b",
+      "title": "Serdes Failure Analysis Engineer (NCG)",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4695147005",
+      "postedAt": "2026-05-13T20:43:51.000Z",
+      "categories": [
+        "analog",
+        "process"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "e4e063439bfe",
