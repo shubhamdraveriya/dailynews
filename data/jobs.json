@@ -1,7 +1,59 @@
 {
-  "generatedAt": "2026-12-02T02:52:03.279Z",
-  "count": 237,
+  "generatedAt": "2026-12-03T02:32:26.522Z",
+  "count": 239,
   "items": [
+    {
+      "id": "99825a1327c9",
+      "title": "Principal Analog Mixed Signal Design Engineer",
+      "company": "Astera Labs",
+      "location": "Irvine, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760270005",
+      "postedAt": "2026-12-02T23:16:06.000Z",
+      "categories": [
+        "analog"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "37eee81ab58e",
+      "title": "Principal Power Management Verification Engineer",
+      "company": "SambaNova",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6145225004",
+      "postedAt": "2026-12-02T20:47:57.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:sambanovasystems"
+    },
+    {
+      "id": "d24b0503b5ba",
+      "title": "Senior Design Verification Engineer (AI Fabric)",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4754841005",
+      "postedAt": "2026-12-02T19:40:58.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "284d2eb653e6",
+      "title": "Junior DFT Engineer",
+      "company": "Astera Labs",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759169005",
+      "postedAt": "2026-12-02T08:40:01.000Z",
+      "categories": [
+        "dft"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "251630c7d7d6",
       "title": "Principal PCS/PMA RTL Design Engineer",
@@ -186,19 +238,6 @@
       "sourceKey": "greenhouse:tenstorrent"
     },
     {
-      "id": "e86d158f3ba1",
-      "title": "Package Design Layout & Automation Engineer",
-      "company": "Lightmatter",
-      "location": "Mountain View, CA",
-      "region": "global",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5492485008?gh_jid=5492485008",
-      "postedAt": "2026-11-24T20:01:07.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:lightmatter"
-    },
-    {
       "id": "1ae04d2c3f8e",
       "title": "Tech Lead Photonics Layout Engineer",
       "company": "Astera Labs",
@@ -342,6 +381,19 @@
       "sourceKey": "greenhouse:lightmatter"
     },
     {
+      "id": "9b96fc92cb59",
+      "title": "Principal Design Verification Engineer (AI Fabric)",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4754839005",
+      "postedAt": "2026-11-17T01:27:57.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
       "id": "3c6be1a9098e",
       "title": "DFT Engineer (Contractor)",
       "company": "Tenstorrent",
@@ -431,19 +483,6 @@
         "analog"
       ],
       "sourceKey": "greenhouse:lightmatter"
-    },
-    {
-      "id": "25656e5bff0b",
-      "title": "Principal Design Verification Engineer (AI Fabric Switches)",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4752444005",
-      "postedAt": "2026-11-08T01:36:24.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "d03260aa7843",
@@ -563,8 +602,8 @@
       "sourceKey": "ashby:matx"
     },
     {
-      "id": "e7f09e27687c",
-      "title": "Technical Lead Digital Design Engineer",
+      "id": "d32c22d4268f",
+      "title": "Technical Lead Digital Design Engineer (AI Fabric)",
       "company": "Astera Labs",
       "location": "San Jose, California, United States",
       "region": "global",
@@ -811,6 +850,20 @@
       "sourceKey": "greenhouse:sambanovasystems"
     },
     {
+      "id": "8783933d81b2",
+      "title": "Synthesis & STA Engineer – High-Speed SerDes",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4748148005",
+      "postedAt": "2026-10-27T17:35:59.000Z",
+      "categories": [
+        "physical",
+        "analog"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
       "id": "2ab486e62884",
       "title": "Senior Design Verification Engineer",
       "company": "Astera Labs",
@@ -1021,19 +1074,6 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "289024d32a8e",
-      "title": "Principal Mixed Analog Design Engineer",
-      "company": "Astera Labs",
-      "location": "Irvine, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4733696005",
-      "postedAt": "2026-10-12T16:02:43.000Z",
-      "categories": [
-        "analog"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "c5340f5b38f1",
       "title": "Principal Physical Design Engineer",
       "company": "Astera Labs",
@@ -1163,20 +1203,6 @@
         "verification"
       ],
       "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "de88d2ddd012",
-      "title": "Mixed Signal IC Layout Engineer",
-      "company": "Tenstorrent",
-      "location": "Santa Clara, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5227711007",
-      "postedAt": "2026-09-28T19:29:12.000Z",
-      "categories": [
-        "physical",
-        "analog"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
     },
     {
       "id": "3846436c05f2",
