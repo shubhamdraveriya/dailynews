@@ -1,7 +1,59 @@
 {
-  "generatedAt": "2026-12-03T02:32:26.522Z",
-  "count": 239,
+  "generatedAt": "2026-12-04T04:28:23.548Z",
+  "count": 240,
   "items": [
+    {
+      "id": "632bbf963622",
+      "title": "Formal Verification - DV",
+      "company": "Etched",
+      "location": "San Jose",
+      "region": "global",
+      "url": "https://jobs.ashbyhq.com/Etched/07b00790-2817-4863-a330-b0caf2322460",
+      "postedAt": "2026-12-04T00:11:27.501Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "ashby:etched"
+    },
+    {
+      "id": "75293f31661a",
+      "title": "Senior DFT Engineer",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760207005",
+      "postedAt": "2026-12-04T00:04:28.000Z",
+      "categories": [
+        "dft"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "079d6c5766c4",
+      "title": "Principal DFT Engineer",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760206005",
+      "postedAt": "2026-12-03T23:56:42.000Z",
+      "categories": [
+        "dft"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "2d5e0315d21e",
+      "title": "Lead System Validation Engineer",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760699005",
+      "postedAt": "2026-12-03T23:26:22.000Z",
+      "categories": [
+        "validation"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "99825a1327c9",
       "title": "Principal Analog Mixed Signal Design Engineer",
@@ -38,19 +90,6 @@
       "postedAt": "2026-12-02T19:40:58.000Z",
       "categories": [
         "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "284d2eb653e6",
-      "title": "Junior DFT Engineer",
-      "company": "Astera Labs",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4759169005",
-      "postedAt": "2026-12-02T08:40:01.000Z",
-      "categories": [
-        "dft"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
@@ -366,19 +405,6 @@
         "validation"
       ],
       "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "707a941519f3",
-      "title": "Silicon Validation & Test Automation, Intern Summer 2027",
-      "company": "Lightmatter",
-      "location": "Mountain View, CA",
-      "region": "global",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473832008?gh_jid=5473832008",
-      "postedAt": "2026-11-19T18:27:57.000Z",
-      "categories": [
-        "validation"
-      ],
-      "sourceKey": "greenhouse:lightmatter"
     },
     {
       "id": "9b96fc92cb59",
@@ -2105,19 +2131,6 @@
         "architecture"
       ],
       "sourceKey": "ashby:matx"
-    },
-    {
-      "id": "632bbf963622",
-      "title": "Formal Verification - DV",
-      "company": "Etched",
-      "location": "San Jose",
-      "region": "global",
-      "url": "https://jobs.ashbyhq.com/Etched/07b00790-2817-4863-a330-b0caf2322460",
-      "postedAt": "2026-06-10T08:41:47.749Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "ashby:etched"
     },
     {
       "id": "a7f25f2183ad",
