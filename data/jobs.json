@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T07:57:36.894Z",
-  "count": 245,
+  "generatedAt": "2026-12-06T17:57:24.118Z",
+  "count": 246,
   "items": [
     {
       "id": "01cfa3eef534",
@@ -104,6 +104,19 @@
       "postedAt": "2026-12-03T23:26:22.000Z",
       "categories": [
         "validation"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "d2fc186a2175",
+      "title": "Formal Verification Technical Lead",
+      "company": "Astera Labs",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4760378005",
+      "postedAt": "2026-12-03T15:03:50.000Z",
+      "categories": [
+        "verification"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
