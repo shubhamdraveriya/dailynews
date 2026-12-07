@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T17:57:24.118Z",
-  "count": 246,
+  "generatedAt": "2026-12-07T13:41:58.807Z",
+  "count": 245,
   "items": [
     {
       "id": "01cfa3eef534",
@@ -1579,19 +1579,6 @@
       "postedAt": "2026-08-31T21:19:09.000Z",
       "categories": [
         "design",
-        "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "d9af5717f2cb",
-      "title": "Principal Design Verification Engineer",
-      "company": "Astera Labs",
-      "location": "Bengaluru, Karnataka, India",
-      "region": "india",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4728417005",
-      "postedAt": "2026-08-27T19:35:07.000Z",
-      "categories": [
         "verification"
       ],
       "sourceKey": "greenhouse:asteralabs"
