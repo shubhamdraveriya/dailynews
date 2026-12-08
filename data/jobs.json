@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-07T13:41:58.807Z",
+  "generatedAt": "2026-12-08T04:27:43.199Z",
   "count": 245,
   "items": [
+    {
+      "id": "b31eb10f0b9f",
+      "title": "Principal Formal Verification Engineer- TLV \\ Haifa",
+      "company": "Astera Labs",
+      "location": "Haifa District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761268005",
+      "postedAt": "2026-12-07T15:04:56.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "01cfa3eef534",
       "title": "Senior Digital Design Engineer (AI Fabric)",
@@ -108,8 +121,8 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "d2fc186a2175",
-      "title": "Formal Verification Technical Lead",
+      "id": "9f69d3767565",
+      "title": "Formal Verification Technical Lead - TLV / Haifa",
       "company": "Astera Labs",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
       "region": "global",
@@ -2622,8 +2635,8 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "3ad4f23f895a",
-      "title": "Senior/ Staff Formal Verification Engineer",
+      "id": "440cbd263882",
+      "title": "Senior/ Staff Formal Verification Engineer- TLV/ Haifa",
       "company": "Astera Labs",
       "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
       "region": "global",
@@ -2866,19 +2879,6 @@
       "postedAt": "2025-12-30T22:30:53.000Z",
       "categories": [
         "design"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "95c1f0345cc1",
-      "title": "Principal Silicon Validation Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4613831005",
-      "postedAt": "2025-12-23T18:03:15.000Z",
-      "categories": [
-        "validation"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
