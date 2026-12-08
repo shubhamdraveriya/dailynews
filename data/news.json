@@ -1,7 +1,1173 @@
 {
-  "generatedAt": "2026-12-08T04:27:43.199Z",
+  "generatedAt": "2026-12-08T18:40:33.433Z",
   "count": 240,
   "items": [
+    {
+      "id": "4e0d342ebe77",
+      "title": "Philadelphia Semiconductor Index Falls Below 9,000 Mark; Taiwan Stocks Plunge More Than 600 Points at Open, TSMC Spot Shares Drop NT$20",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWlFsWktNYXFwNloxZ09zZkxqWjFMMGdoSW5OMHgyVVZLYnNvZjU4NEhTUEZVMEdNdFR2NWR3WEdqYVBHbXdOOGh1T3Z6UG5waXFpaTU1enJ3Ym1wSUU1dGZyWEl3TnRwZC1XbmY5dnIxT05pdFE?oc=5",
+      "source": "finance.biggo.com",
+      "publishedAt": "2026-12-08T18:15:00.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "08c2544b8c65",
+      "title": "PQShield Opens Early Access to PQInsight for Post-Quantum Migration",
+      "url": "https://semiwiki.com/security/pqshield/377187-pqshield-opens-early-access-to-pqinsight-for-post-quantum-migration/",
+      "source": "SemiWiki",
+      "publishedAt": "2026-12-08T18:00:43.000Z",
+      "summary": "PQShield has opened early access to PQInsight, an enterprise platform that assesses where organizations rely on vulnerable cryptography, how quickly they could replace it and which systems they should tackle first. The…",
+      "topics": []
+    },
+    {
+      "id": "88640a6d4cd1",
+      "title": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTG5KZDZCY3Q5RFh0ZEg4RkVoVGtON1B0RV9PSUpHbWRtYkIwQmJuSzRjRVJzd0dEV2FFdUNqTElmaVBTQlU0dEp5VlpSQnlvY0cwb3h1ZWt4UjVXUUVrVy1ZV1F2clVfeWpSMTl5MXFvd1k4S3lpRFRMR052RF81MHhhVHVsYnEtU2VKbWswaw?oc=5",
+      "source": "digitimes",
+      "publishedAt": "2026-12-08T17:34:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai",
+        "policy"
+      ]
+    },
+    {
+      "id": "ac0107c86c00",
+      "title": "US charges Chinese executive in alleged Nvidia AI chip smuggling to China",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdEJocDdjaG9mOGo2TXM0WkZGS25Rb3VRSTBtVmFKa2JmSkNYVzZKblZTeGtGRWZvOUhmWkl1TWo2QmgyRGlfa2NZTGRzdWl4R0RfV0NoVEYwLVNxeGE2alhsUkZxZW9na1hVV2ExNjVqTzhNRGs0QVBwMVRJRmdCbTdnOEFsYW5EWkxaWkhEZy1sNDlDelY3dFp6aHpmc3NHaEJGajlXTTNBcTY3enJWTXE2U1B4bENEcHdyTVhsbC1NcEcxX0NSRFd0dnNMSG5kTERqcFlTcms4ZW9S0gHiAUFVX3lxTE9wLVZ1YkE1RDFzN2x1WWpzUENNRVlEa1dJcUhqX09EamJvMF81QlJqUE1LaEttUUNGcm8xTTI4LVlvVjV0cEZobG0zN3RSZTVESEZJUVZhdVkzZTdQTkF5V3g0WExTVHMxWTlXdDVzZXgyRlZzOXQxdUZZMTR6RzlYQkpkUVRGWEpHb2lGanFKR3R2X2JEY0RVOEpjM3Z2Vnd3Q1pSaVJ3M0tibDlFSm8ySUJOLVJFNkxfeXZ1WG5vX2lER2xiQ3d3Um1fV0I5WnFOcHE3VFNRNVV6V3dqSW9nalE?oc=5",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-08T17:29:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "451d682ac528",
+      "title": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazFhMy1ITVhGVUExdEZGNE1Qb25UanF1U3JsR2pkWDJoREMwZGRtbVZ0cWJ3UkdnWjJiTDB3ZzJIcWd0dVZzdUN3ckxHS1ZqUUIwUE9KakplZzItUldOczZlRFNTMzZzUENfWUVsMFRwV2wxQ1JEMTlPMGdGaEJva0V5N1JVVmtfZkZ5RmQ1c0tZWnE3c0VvNi1icGRKX3NaVjhieXZLekMwcEVORnRDZGQtM2preGNh?oc=5",
+      "source": "TIKR.com",
+      "publishedAt": "2026-12-08T17:03:45.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "33406e74ba8b",
+      "title": "Among the Top 4 AI Chip and Chip Design Stocks, Which Is Best Placed for a Busy Catalyst Week: Nvidia (NASDAQ:NVDA), Advanced Micro Devices (NASDAQ:AMD), Broadcom (NASDAQ:AVGO) or Synopsys (NASDAQ:SNPS)?",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQOEFJcWkwbWY2bWQ5VmZxYWRWX0pUcVE3czIwRWsyR1h0U3N4MWx1YmQ0aEluNTdfdTlWTDVwUUJwaV81bWhUYW55WEpGMldvLUlmRUttM2EzTl8wLUdLVW5HNVJkM3BiczJRbnRGdVBjNnc1UDBfdEpBSTdjZXFhdjJXa3ZXcFJ6ZkcxV3VOa0YwZEM3QTd5UXZOV1R3ZzJGYk9ZRGtRYWFNZVdCZkRXajUtaDVEWU9hZWVrczVRczB6bmhPYUdKZzlvdkxJMDdrMk5FVS01eVY3Vjk4blhFZjlLeFY0U3pKbE1NR1QwTzczTkNwM3RiSTBrTHpScE56bjBBalRBN0Y0SFRGbmZMVlJMVFZqMGlyaFhRSDdLOVhiaTRYVzhkNWZfYzF3ZmIzS0JmaThuZVpBXzFwbklqOXZhVHZmZWtxU0NmX3dyTmZYTm5D?oc=5",
+      "source": "kalkine.ca",
+      "publishedAt": "2026-12-08T16:54:00.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "ai"
+      ]
+    },
+    {
+      "id": "d9672a422602",
+      "title": "Two AI Semiconductor Giants, One Explosive Growth Story: Is SK Hynix or TSMC the Smarter Buy for 2027?",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRlhqcUVSRm9wWk50LWc0akN4MXFZUzRHYUMxakNtenNMOGVhc01ib0hzZERBVDlrM1dpVlMyMXBXeUplZ2w0ZUNUX2VwOGJwYkFNMTJ3U0JMSW9JckRGem9fM1U2MjE5dTlWbHpYTzM4Rnk4bGJUeE4zZlJQYk9CQ3psVWxESDlwcWtVUm5kQjdxbmYtVmo0Qko3aUdpdE5QMHh4a0NiYnpQVV9OeFRudUpSVHlVQXRqNWFwdWdETXVFQW8zcDR5MkJDWDNYeVo0b0tONEw0TVo0M0I5SUVhX0drMjZKVEE?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-08T16:50:01.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing",
+        "packaging"
+      ]
+    },
+    {
+      "id": "6941545f992e",
+      "title": "Ashwini Vaishnaw has a big ask for Japan's chip giants: Make semiconductor equipment in India, train local",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOMUpfWTFGODVYNUhKNURleXMzcGNrUUxPU1ZabEZDQUxvQ1d6T1puZk04c21zQjZjR0FNT3NpTXFPOWFSS1N1T1dla2dVQzRwbFBhY3E2MmdUQUFwbzRqeEhuajFuYzlZbXQ5SVk0V2lQNGtmajgwX25lTXJ4YzFqaTFfbUVfZlpzWXhSUEdpRzNhQ3h2Ykd2eDdiN1ZqQ2JHT2FaRTR6LVp3S0xjM1pXaFExVGZ2RzNwUTRjamdxRVMwS2ZZNkJiWkNmdl9KUElMU203RnZMUmZWWHBjTzRRYjlFZldPZlR6WlVoMll3Y1ZXem84SkF1TzFycUFudk5DMzNLVUZDRVlRUDJUX0l0SHYyczFSVlFxczJVcmV1eURGaTFyRVVmalZIOXE5QUNJNnJXUU5VVV8yWXF0cWtBZ2MxbDU3ME1Wc09IdG1GdkthNHR3TnRRNndNQ1RwcU3SAeQCQVVfeXFMUFg2YnVfemt0bjZGUDBJQnF0Z0U1N3VDQkhFc1pjUW9TU0lsMHVSNGllOXhKZDZzSFlXVWJIWGNuM1I0RU53R1k3YjJ5YXJNOUd0OTQ5Q2h1bWY1QlFaVjU3aENPRENsMFZES0pZeFpKWnRPRERSemJTeVJ1YkdOS0M4M0NnN1ZIZFF1T0l2bmdIaElrdTRNZklLV1NMV0h6SDlLaGh5RDVBcU9XakN1MVhrQW9DOVB4YlpuWTR5SFZhVlBTX3ZqcHRXa0EzRGxxaXU0RWREWEtxdUxNOEVrVW9BM2R3YXFvSDI1Ti1GOFZpTVVDZU9TeWZaVHRrUWJvUXZYZHJkU3M4Z1F4aUFpNFdWUV9zWTd3R1lSZUg1bXp5M2FZRUptT2UtSE1XbENxeWpMUnRMcExFTzl3UFppcGttbWp1ejZFcnpHYzQ4bmd0TUpDZzN6RXVLRXRqMXQ5M0ZfNWo?oc=5",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-08T16:25:54.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "2ad22931e017",
+      "title": "Google Could Nearly Match Nvidia's AI Chip Shipments in 2027, Research Firm Predicts",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWxFeU1wV2hqTDYtN1M5aFQ2TEhZV2F4UUR6dVpXMVBoS2hQRE4zMmxaREtCSHFIcDhEakxBQ3B4SE54Mk9UYmUxckMwM2NFeU1DSEdFMmxBcHllR3psMEo5bTJpQTYyMHBPSGJMd2FiOWZtVURIclVldHROdlpQZG12ZnducjJKREtCbG96LWxEbEtUNjFXUEU4a2MzenM?oc=5",
+      "source": "Benzinga",
+      "publishedAt": "2026-12-08T16:00:11.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "4d65741a3b85",
+      "title": "Haryana, JBM Group and Germany’s Fraunhofer Join Hands to Establish Semiconductor and Battery Technology Centres",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaUp0TklGYVJ3Zlo1b0ExQU9GS1pLYmt2dzNManRZUzNDY001Ty1FdEN3SUxXN3VmOXl4X2taZmpYcTIyb1VMekNwdmg3YnEzeVVCVjJJNHBuQ2ZEUUd2UVRtUUwweS10dlVhVF8xSHNvRzVkMERQTVZueDU3eWdkNUNGeFZuWm5aSE1WbDVkdW95ZTUySldnNFZoRWtkVUhsQ0xPQTJ4dVRYRDU4NzBKYzFGNmhaVk0xWE5vc1N1S0ZLTWVRSmFqdWd0blo?oc=5",
+      "source": "Autopunditz",
+      "publishedAt": "2026-12-08T15:51:58.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "5234470293de",
+      "title": "Don’t Stop Buying TSMC as It Rewrites the Economics of Leading-Edge Chipmaking",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQUdNTzJ3bTg5Vm9NQ1MwS0wtS2l3cEQycW5QZ2dHNlh3N3BIdVExTVR6dGZnQWxpbFl2QWFwX0g0NngzTGdkWklsYVNqY296Yi1LTlFfeDNwX0h2RkxqS2FDR1VnYVBSRUVSUzUwX2ZEZHVwRlUxU3FZZGdkalVJT0dhbXRpWjQ5RENMekhBcXBGdTMtOWVhc1dzZUtxME1qN3V0NUNWd2tuc2x5Vk5VMmt1QWk2QVd5QnRYSmxR?oc=5",
+      "source": "24/7 Wall St.",
+      "publishedAt": "2026-12-08T15:45:00.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "8faed078ee72",
+      "title": "Haryana, JBM Group sign MoU with Fraunhofer IISB for semiconductor, power electronics centre",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEhKZnBRMGxsNlQ0bkZ2Zy00VGpwT1BXbGN5eTVmOGF3YV91VFFpcE90aVEtTGZPV1pFNmRDc1dibmlVY3lHc01QTkh2Zm5IYXlaRlRUd3RhQUhESG1jbkdMS1p5U3RrNHJJQXNkdkc2RW9BdWRZVkUwb2JvbnJsQzZuYmpEeGc2SHBNMVlSR3ZBbzBHYnJRekpUSjdTemI5ZC0wczZwX2NGZWV4bFpNc3dCOHpDbHYtRzNIMm1CeFTSAc4BQVVfeXFMTXcyZFRTUnBCUGlrMFRrWnhfWVdHdHVyN2loemJZbUtVdE5IRm16eS1sR3FBSmdaSkxsVmRXc2R1UW9taU5Lc0xkNjZtYjhSYXh4d2toaWYta0sxM1FkSno0T18tTGpLQnlQODZzd0NUdS1LTWpyeG9leFI0SFNNYW9kZ0lEc1U2NFpFWnhPOGFnV3dTRDg0YWlsNERpUVYtRTB1anhPY0YxLTJuUTk4c294OFg2eGpJcDl1aWozbTU3MHQxWUdhdGtBSXcyNXc?oc=5",
+      "source": "PSU Watch",
+      "publishedAt": "2026-12-08T15:40:25.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "a4cf4b9a37cc",
+      "title": "Cognichip And Macnica Partner to Solve Japan’s $100 Million Chip Design Bottleneck",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1E3amRFZDlWaFE0TjdmODhzMVlzbU0wOG9iUmc1VkRWUEtQZVY2cldCSEZEN0t4N1dKRHNaRzhXeDNkS0lsekFnZ0dIUkZBVUNtX0xlN25WV3l0d2NiUE1MaUloMGFzWldnZkZKQWlxNjhaZ0xXTEx0Z1dFUVJqSzlUQ1FidXY4N0NsTzcta0JDNHhkeEJJU01haUxGQ3pfQWliaE9oY2U5MVZWWEVWY1preGkzeEp1UnVN?oc=5",
+      "source": "citybiz",
+      "publishedAt": "2026-12-08T15:12:39.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "e67c3cb92bdb",
+      "title": "Cadence Design Systems stock: CEO cites firm AI demand and monetization",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2pjd21LTTk5SjJVbmV5M3JYN2RrNWRYUTVjTlZkeVdLVDlNMldycFFybjFjTEs4MC1XMkRnZFdNR1gxbVkxYnZ6VEZxdl9OWmlSLVpZMUZETWs1MFJZOXpVeDhINWk0dkdUcWZjaEVTd2xVZ1VRRmhKRmlDRURJMGtDbEtOdnNmN0xlN2ZCcEFOdUYtOEVBa3JIV1dQOW1UMk5EX3BMOUtIZHdYa2M0YUlLMnVvV2ptMlJCZFdJVzNIQmEycjd5UjdueW9wZw?oc=5",
+      "source": "ad-hoc-news.de",
+      "publishedAt": "2026-12-08T15:07:06.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "848d5c57b21d",
+      "title": "CDNS: Faster agentic adoption and rising demand for specialized chip design support growth",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQemhNR1FzRXRnaFhxV2UzWE85ZFhic3FjQlBvZE95X2tVbXQyeDJGckZJWDd0X3BZdFAtcW5yOXMyLWhfY0dEZ0FTTnR1V1hMZmNLU1FKU0phUWNZSUdoUlZYY3FpT3ZNUFBpdUhZeVVGMGVoQzJtY0lCOHQwX1B2QVNpTGhhZ2pjLV9vWUg1bGxmd05xLWFKLWw2azQ3MnRUcGc5c1ZsSUxyOG1DUEJvN3I1X2dOaWtKSklXa1hVc29zbkwyYV92d0lQa2ZZRnpaeW5yeDM0ak5TOGN5LXZSQlFuTHBkV0lRWVd3R2I5bFpQaEtlZ3ZuLXVUTnUwanlkdm1jYm5jNA?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-08T14:59:47.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "1af622b841e3",
+      "title": "Synopsys faces earnings test as AI chip-design deals take center stage",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnZSaDNwdjlqbXZzWDZLMUd4c3d0S2VPUjg0QlBHYmI5dTV4MF9aUy1iSXRpQWhoaFlUTUpUVU5aOVlEU254ODRjeDc2emNOZkFRTWlxbkNOOENjZlo5eF8tSmJDcHQzSjZ2YzFwcFBacG11MnJCVmdZSmVGWHVnVXRPT0g4bGptSGtKeDlxNXo0NkY4NkpldHJpNUNzclN5NjJZeGE2eE8zZWoxbWZfQTQxM0thbWpwOFNEV1Y5a3hHZmo0SFZaUnlR?oc=5",
+      "source": "Investing.com India",
+      "publishedAt": "2026-12-08T14:47:43.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "ai",
+        "policy"
+      ]
+    },
+    {
+      "id": "6061af5166ce",
+      "title": "Nvidia faces fresh scrutiny over a controversial AI chip customer",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONXVXbXpMQW02LUpjOXU4Q0tWRVhlclZDbU5xem1LOFctM216MDQ2dmxqQTZ6dWNpVkxFcWJPeTYxVjZybFRhVU1UaC1rTnZNRkFCQ2MyeHhJTUVVck5PSVJHQlFZT0FwYUJLWVdQQnY2MDc0TlM3Zk5YNVc3S2NsdHBuVTZCeFJoS1lJZWpGT3pHYXRBMVdqWXdlcThhTVpJR0tOWW9vT3FuZ29aWGU1VXRwenhJODhvVlM1Nm5MdUdnZUE?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-08T14:35:14.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "40d84a1dec29",
+      "title": "AI-Induced Anxiety Over Job Losses",
+      "url": "https://www.electronicsweekly.com/blogs/mannerisms/dilemmas/ai-induced-anxiety-over-job-losses-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T14:30:58.000Z",
+      "summary": "Most adults in major Western economies are worried about the impact of AI and automation on the job market, according to survey data from Statista Consumer Insights. Anxiety is particularly […] The post AI-Induced…",
+      "topics": []
+    },
+    {
+      "id": "fdab617305d5",
+      "title": "This AI Chip Stock Just Laid Out a Path to 8X EPS Growth. Is It a Buy?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHE3eHRNNFhkblZzT2w5ci1YTk5BYUhKd3RTczUwa1J6UnI5YnNSTGEwYzlwdGNuTUVjamdRdi1IWEZfc2ktam9aTHhXNm1LUE9SdF9RQ3lobVFTcDNyRXdCUXdZU1NiTE9FcGxNRHY3V193cndzeGN0ZGk4OW01cVV4RVhYNVQyS1JudFZn?oc=5",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-08T14:27:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "d41add700ffa",
+      "title": "Japan’s Screen Holdings to train Indian students in semiconductor technology: Ashwini Vaishnaw",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU09uMmhoeTJlTng5VUFMbDdVWkt3Z202alpUOUJfZUdPa1FUT0xNd3RfRk1PbHNFRTd1ZXMxM2xRWkFLLXVVVXBXM1JzTEZUUHExZDgwUkxPSWw3SFI2RXU3RWZubjc0YS1vWWFSUlphOTNJcVVVenFUV0JFYzZBV1I4eVVOSFYyMGNPWU9GR3c0a3psUnY3d2l2SkZDVTJ2X3hQRWxKS2oxUWlyeHVEY2VzeUE5MXptNU5zVmhLbHA2TlpnNFdJWjVUaTNBb0lVZzVTaDhxeFIybkNGaTFZakdNWHNrcmlRS2lOazFvMzhvZGvSAfMBQVVfeXFMTVNPbjJoaHkyZU54OVVBTGw3VVpLd2dtNmpaVDlCX2VHT2tRVE9MTXd0X0ZNT2xzRUU3dWVzMTNsUVpBSy11VVVwVzNSc0xGVFBxMWQ4MFJMT0lsN0hSNkV1N0Vmbm43NGEtb1lhUlJaYTkzSXFVVXpxVFdCRWM2QVdSOHlVTkhWMjBjT1lPRkd3NGt6bFJ2N3dpdkpGQ1Uydl94UEVsSktqMVFpcnh1RGNlc3lBOTF6bTVOc1ZoS2xwNk5aZzRXSVo1VGkzQW9JVWc1U2g4cXhSMm5DRmkxWWpHTVhza3JpUUtpTmsxbzM4b2Rr?oc=5",
+      "source": "EdexLive",
+      "publishedAt": "2026-12-08T14:23:19.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "fc724b26ca16",
+      "title": "Boost for India's semiconductor mission: 3 Japanese equipment makers to support Tata's Dholera fab",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcUpxMUtUcUdRLW9KbGpmM2dUeXBJMGVESE1nYnNvNHQ5VUs3eEJLNUdLRUFERFpWTjB3Q0JpRFY1R05RWDhtcE5XTWtHUnVXRTdFaFBadlItczROVjVvbzd5MUp1MGhZQW9odUc3QVJGZzNuV21JdWstd3Z5S2lqOFRpeU8zVnlwUmhzOXJzTVdLWUVHNjVBYWo5cjZGQkR3SWJmY0Rlay16em1IOU41U2NuTmZTbWg0RlJUdDAxQllFLTJYVFdhcHJSeXNJYzBZZUI4UkdISzVGdWw5ZXd0UlZzMjlHS2ZiZjNJODN1SXLSAfYBQVVfeXFMUGZkTU5aYzFRYUZKM1gwT21rSjRoRzl5U0w1QklGcmZQYld4LXNXREtFN1VObkJqMXk0LXJkY1d4MzFYaF9pY3RGWnp3Mm1yV0ZNTnBkaGpSUkNtU3E4d0hUZzVpeEpnNFFZNERUdEpDNlVPb2xUX2dySmpfNFAwbXZNSGM5MGpPS2FSWVVlUDV4Ny1hS0JUZFkybzRJNE93am5yNjltQVdEQjFCTEtVRG1NSW9GRkdsQ053TU94RDhhUnRZajd5Vy16V3hpYjQ0TGtHc1VoeEJxcndzZlFSeU1NNFE5Um03ejFjNGVuRHVxR0d5UldR?oc=5",
+      "source": "Business Today",
+      "publishedAt": "2026-12-08T14:19:34.000Z",
+      "summary": "",
+      "topics": [
+        "india",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "c58402ce45d0",
+      "title": "Tokyo Electron stock: TEL sets advanced-packaging leadership",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0xndU9kbVpPVXlScVN5enFNdmVtS0ZuaG9qZGN5Z2xMRWNmRnUxbVBwNVJOdWtVZm9xY21rY1l1cmEyWm5xNUYwdENFM3BVZU1PNzg4bDN4OEdJZXhjcV9kSXh5ZGpiYVYyMkpNS3AtUEo1VTVIaklVZ3N4NzFZRy1MajdQWGJ0QjlFbHVVUVNobk1iakRUVDBwT29GMWQxUlVKcEwyTXE0VEd4ZE13Mk5XWDlFM2YtUENuNEV3OA?oc=5",
+      "source": "ad-hoc-news.de",
+      "publishedAt": "2026-12-08T14:13:54.000Z",
+      "summary": "",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "id": "36ddc45ca8e8",
+      "title": "Broadcom and Micron Earnings Put AI Chip Demand to the Test",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KaG80SUw5OFM5QU1zUHh0LTNxbm12UFpRLU1pUmZrUnJEenppYzN4OWVheXVsYmFYZmZpWFlYVGZ4WFVUeF9nVHhJejFRazRWOUFlUG1PVU1iOURfTjB5TEM4Y3dXZzRqV081R3BRRGl3OWFBd1E?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T14:05:00.000Z",
+      "summary": "",
+      "topics": [
+        "packaging",
+        "ai",
+        "policy"
+      ]
+    },
+    {
+      "id": "3bc7777eec01",
+      "title": "WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?",
+      "url": "https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/",
+      "source": "SemiWiki",
+      "publishedAt": "2026-12-08T14:00:47.000Z",
+      "summary": "Choosing the wrong approach to integrating chiplets in a package can unnecessarily drive up costs through overdesign, or put schedules at risk and add respin costs if margins fall out of specification. UCIe simplifies…",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "id": "4bc1cc2abd5e",
+      "title": "Baya Systems Joins Rapidus CORE, Bringing Semiconductor Interconnect Expertise to the 2 nm Foundry Ecosystem",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON2IzU285dFM1M1R3TWFjTTBiVDVOTE5BQjlWN0RCQ2h2bWI5LW1TaVdhQWdJSnhTYl93TDdOTjMycHJuc2VMcGlzSnVpYWMxQWI4RFpBanhDXzZwNDFSV1NRUnd2Z3Y5Vk5lTjBwZ3dMS1R4azJTeWpQWGNKbjE0ZmVLZ05aem54Z0h3aEVDa25xcDlpTnRHWkZ2U3JoeUM4NWZkNlVtdzFUUGpQZ0hITmtydzdqUWgxenJZSENuc2c2bWJuTk5lZUhfSGEwV05pUTlrbEFPTXVMQnQtMGxSY0c2dHEwOVNrY1VWN19UOXFFTGpHZEhR?oc=5",
+      "source": "Business Wire",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "21c8dc2ad4b8",
+      "title": "Ceres Raises $65 Million Series A For An AI Chip That Computes With Light",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZlh1NnJ0WG9OYnZIR01iNWJMLTB1NldpVUduVkxwZnF2NTBRXzhOTWJYTnRlZW5TTU9POWgtdG9RX1hmeGtweGdoa0hzNmZKMzRmYUZudEJWR01OWXZ0LUMzQnZ3Z3BXejRzcGpfemFGODk1WWFPQUpJeW1MXzJLMVlUVkNldFlodFM4ZUU4TEpCZWJhbkI3UGc2LURHblZJX21yR20xNHZ6bHhISlRPN3ZST2xWOEh6ZVdfNUMzcmFzTmpYRDZ3OGhn?oc=5",
+      "source": "Forbes",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai",
+        "policy"
+      ]
+    },
+    {
+      "id": "462fd02ea412",
+      "title": "Quantum Computers Solve Weird Problems. Can Industry Use the Answers?",
+      "url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+      "source": "EE Times",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "summary": "South Holland researchers Vedran Dunjko and Matthias Möller are investigating what it takes to turn quantum algorithms into useful industrial applications. The post Quantum Computers Solve Weird Problems. Can Industry…",
+      "topics": []
+    },
+    {
+      "id": "4f505816fce9",
+      "title": "NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027?",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UcWhUVWNyMEdqQ29yQmJmckJfQjJjd1RzSXh1b0FELTVRci1wMTN0aGxaVFU4d2h4ZjY0cFFKYTNEbGk2U29BSmtWaGZUa2FCNmlDRFRhSmhfNjBEWllDUk9wSlA3SHNoT0Q0RGl2cTlFeFcwQmJpaUN3?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "publishedAt": "2026-12-08T13:54:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "df9e48ba03cb",
+      "title": "AI chip shipments set for double-digit growth in 2027",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdi12blJZQUNQMDQ4REpsTGVTVWlGdlhYWFVMZ3dQbm42NU1vQWpMdWVESTR0c0lDS1dxSXI0VHU3WVl6YTJzWU44M0lTUkpHYWlMbU8xMnByQ0hMRWJSeWh3ZnE4T3hNb25aUWhENE9ka3lTdVdhR2xWMFBBcXlMMjVsdk9pMjUwS3N1TmF2SWtzSTVMR0JZ?oc=5",
+      "source": "Communications Today",
+      "publishedAt": "2026-12-08T13:10:16.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "75599b256b28",
+      "title": "Cyient Semiconductors partners with CG Semi to expand semiconductor manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxVVoyVFo2bDIyanFKTmZObnRpTndTLWtVWXFxakRXNXdONWJINHRldDBnN1d6N2xWNWpUODdUR24tblBkTHlqcE5DVnd0YlJYNWlOUHdQYzk5TXFRT001NFNVTVJ5MnpnTGs1QTFFN3hlVmVoa19FRjUwdWJyUQ?oc=5",
+      "source": "Manufacturing Today India",
+      "publishedAt": "2026-12-08T13:08:32.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "618aeaec61f8",
+      "title": "Synopsys stock: Baird raises target to USD 650, keeps Outperform",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWC1EMUVTa1JyT201QUJFc1Q4b000SkNlUWZ4NmZIR1pNamx2eTU4dWZRU3cxZkhuRjc3d0tyMm1YTGpydTdfejdfOFpocnhfWmJ2NElKc3pFT2NwVFVuRlRWZGJaZ0RKdlNMV2NfQlZ1MDB2WTJiQjVHYWNUdnJKNXNfclJuRFlPekpnTjdoNXpwZTExTVBIcFRHTEt3WFc2Zl9XWlR6Yy0wcFpUU194R2MtajFVaWUxOW1VQks4azlERTA?oc=5",
+      "source": "ad-hoc-news.de",
+      "publishedAt": "2026-12-08T13:04:15.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "policy"
+      ]
+    },
+    {
+      "id": "cf34cbafce26",
+      "title": "Macnica Signs Exclusive Distribution Agreement in Japan with U.S.-based Cognichip, Brings “ACI Enterprise” Chip Design AI to Japan",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xYnVXM3JXNTdtcmpkb2xmTTZuYXNMNnN1U0hKS1FaMnN0SUtDQ3VTeXhGZ1ozZUJPcmZKVHRtN2tldm9iYndKUWNubGlnd2JKMk9wMWE0VjVXTUZXeWJIVQ?oc=5",
+      "source": "WebWire",
+      "publishedAt": "2026-12-08T13:01:48.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "a6f11f50a663",
+      "title": "Nanoscale characterisation of stress in Si nanowires for semiconductor qubit fabrication | Newswise",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa1g5M0s1YU1DSWFwSUkzRHB6MkpMZURGN0tLdDVURk9hdjdlZ1ZUeEhaVDNCWE4wS09FcnhQM1ZFT3oySGMzc1FEVTFZUGFTV2ExMXp6Q3JjMklLSXRPLUw2c0hQbHRUQmxyaWR1WmJjb21RamE2WmNzTGh1NFlyMG84eS1rQzQxVndOd2RTV19FeFhzS3pzd0NIQVMyN3c4LXZuR2EtVVJRdW9pMXdNSHpYVzRsZTE4eHZoUl8zZ9IBvwFBVV95cUxQa1g5M0s1YU1DSWFwSUkzRHB6MkpMZURGN0tLdDVURk9hdjdlZ1ZUeEhaVDNCWE4wS09FcnhQM1ZFT3oySGMzc1FEVTFZUGFTV2ExMXp6Q3JjMklLSXRPLUw2c0hQbHRUQmxyaWR1WmJjb21RamE2WmNzTGh1NFlyMG84eS1rQzQxVndOd2RTV19FeFhzS3pzd0NIQVMyN3c4LXZuR2EtVVJRdW9pMXdNSHpYVzRsZTE4eHZoUl8zZw?oc=5",
+      "source": "Newswise",
+      "publishedAt": "2026-12-08T12:55:00.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "fe07740ce551",
+      "title": "US Data Center Orders Take Priority as Nvidia AI Chip Sellers Reportedly Tighten Shipping Restrictions on Their Own",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1eUVoRWZ2OXdHVHV0MkdRajZpZVpSazFPaFFDUmNiajE3dXJlajhNT2UzOE9kTFE0SU5ZS2t0dTF2U1pxNlowYTZGZ19YLUQ5ZDdQcFIyR1YwQmdiQTlBampfcW1GeDVqOGdaelM4UkVqd05WLXc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T12:55:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "3baac76e99c7",
+      "title": "Japan’s HTL to set-up facility in India for Tata’s Dholera fab: Ashwini Vaishnaw",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRVFBd2xZbU9TM1piREtBby12RVVXZ3Y3Y1c1Q0lPai0wNktSQmpaTGlOWnA5V05BdGpzNEN1ZVNrbUhFMWF6NFo2djN5aHZRRVpDUzg5Sng0eDRiTS1ES2s1TTNGUHF6VDBvUEQzY2l3OV9GSkhqVUZobXBBNUliWFlZT1FNYTJ3OFFMNWdWZ2dKVU4ydlFJWDBuYV92am5HVnBZeWczbDBTSGlZYVRLLVNtUm5NM1FCMnBpVV92bDdYWkhWd2FBUW9KN25GLUg5QzF3Um5DblRnS1cxaHphT3NhMEk1V2FjWkQ4MjZR0gH4AUFVX3lxTE12UzFicDFsb3FqNnpaMEF3MGtxQW5QSkhLUm5hSDlzM0w2ay0xTTBac3BtTnBNYU90LTBMU2lHZzJYOUV6ODd6TVh5aG1LWjNMWTdJWkVIM0xlNU5VWFZlWldKVEotTWJZekZ2ZGl3RW0yZDEtcmpmMTc0cmRmbUthRU5OSExvemZvQVNLa0pPdjk1Yk1NX25SX2plZ3FPdGktb3hzbjF6SGFXS2lDSkk0bEdESktreG9BZDlKZEdMMjc4NXFNeUVwUnNsZHhfUmpVQjZQMW91ZGI5anlTSVcyREhwRW8yN3AxcENabWpKNFNvQVZNdXlo?oc=5",
+      "source": "electronics.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-08T12:54:14.000Z",
+      "summary": "",
+      "topics": [
+        "india",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "fef957d93a4c",
+      "title": "CDNS: Agentic AI lifts recurring growth as chip design expands into physical AI",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNUVfRHA2b1JLcDJFMlZtSFdxTlAtNld4TFJzcmppT0IzOGhqN3JXLXJtTlVxQ280UGtXOUVaNWZaWHo1SFlqQ0cydFFmTjhWd3hMcDZKNUFSRmwzbFRRbWhuZkozSGxyWlZIQUQ4cWdiQjF3WEw0bktxbk9LbDNYckVkaEFiUEpOTkhZbkVjUEI0Y2d2VlJIRmJaZG1mZWczVlRpUjBBUVQxUHZVeTR4Q1gyaHFWOFFxeE5LQlJhbW5BZDVFV2M3S3hERmYzeVFQMnFZTUVERnNtNVpGSkpZTG9JX0h5MHkzQml3WDRWOTZ6ZVpXTU5ZMQ?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-08T12:48:01.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "312a99456d84",
+      "title": "Acutaas Chemicals approves subsidiary Baba Fine Chemicals for semiconductor business",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODNtTjEyN3VBZEloTi1wYzBvczQ0OGJRMVNJNnItTjRZdU9KbURLU3ZmQTg3WnFBaGM2WFVRMjVUQTlIZFVTRFdVZW5kRUtqZDVJTEFwNFhjSGM5b1AxYUlxbGVNMmdvWlFjOVVsUHV6MkJodEk5MTlfVmdjal9VcWhoeThfTnJBTm5MZFBUN1cwWk1GS1BuTFJwd2tyQ1dBeWU1LXJLbWJ4TXpkblpMbFNJWXg?oc=5",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-08T12:42:01.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "ec2c69d19640",
+      "title": "Fraunhofer IISB, JBM Group Plan Semiconductor R&D Center in Haryana",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGhxSS1LYTB6MWxrZTJfeGs3cjlQNXF1QzlDOXFaNWhrUmJ2WEl0QndJWmVGbU9xSHl4RjU2V0otUVU5VjRjbmJmU09tV29MRUtUa1dDUUtRLWVQMUM4UWtIWVdRbTBIMGJfQThqY1ZYNmhlZTVKX1V6eUY5eFJ6N2N4M01FcmNNa2FkNWF6N3BIeUVl?oc=5",
+      "source": "Mercomindia.com",
+      "publishedAt": "2026-12-08T12:39:53.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "4a2cb49b915d",
+      "title": "Rigetti Taps Anderon Foundry for 300mm Quantum Chip Production, Completes First Tape-Out",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XQ3RZY0tFY3FHUnE4bDRXYmE5MklJczdjc3psMXZkNm14LTNBOWJZU3lGeWpMakNUWDcxUXh1TFlYd3BLa3lJa0N2aVI5eHh0T1lBdkU3RVFiVUI3Wlc4SWp6eWtFNWFNMnZDTU42bUcxMndxdUE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T12:35:00.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "18e28cf57435",
+      "title": "Mobility Global: AI Chip Demand to Add $300 to 2027 Car Cost",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVVFWGRZQm5GS2pOT2VXOU83aks3RzZ2SlBSU3Bsa3hlRHhzYUNvMVZPcy1MNEJ2Uk55NXpSb3pGd2xoWUxWRnZfY0MtdnB4YW1NVm9NNGxVRl96b01PMXlIaVA1OExOU0R4ekVLMEFIS1ZjeFZrTWV3bmtEbENlU0YwRFJZdVpRZXl5bE93?oc=5",
+      "source": "AI Weekly",
+      "publishedAt": "2026-12-08T12:27:10.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "b68097a5eba3",
+      "title": "Tokyo Electron Bets Big on Advanced Packaging with New Org Structure",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWGh0Zm44WTNOZ041bG91anVEZDktdk1LUndGNjBSbzVwZXhtMkdkSkdMWkRjVmhHYTVBa0RGYXNTVE9GMEhZYjJPVDd2MlA3Yk5yelZ1MUhzMldZWVpMNWJiVk5paFh6RzJEWm9KeHVQRUQtTzVkSGlPLTlxRnEzdFZGVVpuM3Y3UDgxN3IxX3RzZlZIY0hhOWRFdFpSUktZWVhlUXRB?oc=5",
+      "source": "The Futurum Group",
+      "publishedAt": "2026-12-08T12:19:47.000Z",
+      "summary": "",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "id": "b0c5fe66832e",
+      "title": "Cadence Design Systems at 55th annual Nasdaq London investor conference: AI bets deepen By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPejVOYTAwZnQ3QnZlaVMzVTFoRzEtSHQ2dnM4dFBEYWtNeWV3MnU0MmR3OFBlam5WT0dLZVRhdDBRTl9NdDNIXzY4ZGJ4Q2FmcUJSMGhlcDBJMUZlVGluRmlzajU1Q0l4cVlNcmhfVUZZWlhFaFBRV1hvSzNEZWIxZGp4TkRrX3BudVlZQkRpdGFXQmtQYnQ2X3JxVG81T3g0b3Y2NF81M0xoNGplSVV0OFdtS2tMN3NFOFNEYjEzbTZKNFNfaURBcW5VdjFqTmtnNFJlckxGUm5GUQ?oc=5",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-08T12:16:40.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "6bf9c60f10cb",
+      "title": "Chinese AI chip smugglers reportedly shift routes to Europe",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaERheVY1ZWpPWUpHSHJwVGZiejNObHZrMFBnZVlVNllHLW0zby1XcDcyeUNfV1NrY0R5NDlmeWFQcXhNcC1lYkxRNkZoTlZLUWVvYVR2WDZwLVNERlRXYlRkclJlOEYycUFoT2wxR09SY0xBRlRtQlhqVHZOSGpub21POFotN2lGLXMySzB3bEg1ZFB5QzZHMGhCXzVyNHVIWm5jcVU3a2NzVUpWTWc?oc=5",
+      "source": "Korea JoongAng Daily",
+      "publishedAt": "2026-12-08T12:07:57.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "79d6301c2b20",
+      "title": "Elektra Awards 2026 – Tonight’s the night!",
+      "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/elektra-awards/elektra-awards-2024-tonights-the-night-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T11:59:33.000Z",
+      "summary": "Tonight is the night for the Elektra Awards 2026 and hopefully we will see you this evening at the event itself, at the Hilton Bankside in Central London. The post Elektra Awards 2026 – Tonight’s the night! appeared…",
+      "topics": []
+    },
+    {
+      "id": "dcd2ad48f53b",
+      "title": "Cadence Touts Custom AI Model's Chip-Error Scores",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUU5uekpOZWFWRW0yNWJzelZoYldlRVRpM0lmeEtPU1dZV0RsUENqUnY4MDM2eXBKcmNMMkRSSW1va0pVMmlSUWY5SzRxZkNYRnFvT3pXNk1ycDc4U3JiUjZPN0ppWmRCZ3c5djBPRmFfUUZiNUJOem5leFl5RzZ0bg?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-08T11:34:00.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "95354166741a",
+      "title": "India's Semiconductor Chemicals Opportunity May Reach USD 1 Billion by 2030: HSBC",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWmp1OTJ5NFg5S3c0ckJ6T0x3TUUycGF0RFl4Wk1Xc3ZlVWdZRkhjbFJwc0ZIWnNUUVBGZ2o1Yl9ET1lGYVNLQ1VSRHRxaGFjRHU1UnN4Vm8tcFJyRkpoN05ibWxQWDg0cFdVMUVQZkZrYXpQaFo4eFlVUWtSRTczTzRCSVhZMDM3cVNkZDhrYW1RNFV4WF94eElHMW5DMEhrWHNBWUhULVhCQWJmbU1OSEtuVlhWRS1LWW9PaEQ5UncxR3ZUdWc?oc=5",
+      "source": "KNN India",
+      "publishedAt": "2026-12-08T11:25:31.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "4c6e178924b4",
+      "title": "Taiwan Cement Breaks Into TSMC Plant Construction Supply Chain With Low-Carbon Concrete; 10 Batching Plants Across Taiwan to Supply Material",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZ2I5WEltelRZVXA1cU80U2w1NkE0V2pmQ2xCQ1VtcVNHaE9ZZ014WHdUN0VRb2ZjLXdjSzMyQ215ZWhuY2I5QjFJMVZaNHVKc2tQY2ZST2lndkRZMHJOSnA4RGUzYTVCUUtLWlNsUU1ITE5wMmc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T11:25:00.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "13c18b6b2129",
+      "title": "Cadence says its custom AI model beat a frontier model at fixing chip errors",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQWUpsRDFRdnlnSC14aHhmZTJLV1hpd2dkbTVJbmxtWkt4cnZJeFBKaHpUWVBGYnkyY1M2a3RDcFNzVG9jZUg1ZHlENTNGeXNsZ0xOYWZlMTRobVlwSnYyUGVpRnktTzVKN2tvZGhDaml4Q1FTMG5UMDZmVQ?oc=5",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-08T11:20:02.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "1f8f6acad970",
+      "title": "Fifth TSMC semiconductor fab begins construction in Arizona",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aVHpWYXBqMVdEeC1zbVY4NWh1XzVpZTRDd2JKZzZ0SWN2dXNLWTM1eXZRSGRXS3p3NzFJNFllcXl5ODRpazlXbjdINExZQ09NR3c2Y1VXQzJHQzFMblhTZWJhNkFiaXg3eUF2Qy02N2JIS3plMm9NZUQ0aw?oc=5",
+      "source": "Digital Watch Observatory",
+      "publishedAt": "2026-12-08T11:16:02.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "1a5a57766e94",
+      "title": "Brazos County residents have their say on proposed semiconductor manufacturing facility during town hall",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbzVnamRHd2dGLVlvcGpwSV9Zd1ZxbVhJdV9qUHd4QjFaX2pac194dEtHMk9OU1Yzb05HbzhhOGFJeWxQS2JYQ2R3OUVqRTdfeE1VaVp5LXNNMXAyb3RBZW1OeEUtRzZlaU51VjRtUE41UVRfN2VXTkhpUnlxZ0FWRGtrcWZQOVRNcUhFRVlNN24xTTF0M3VGS0VLMzJiSHRyM2JGbnhKTkhqSERDSVJkcUVVaHEwbVdYY25WcGJRcVVOYkNILXcwRWlPWi1yZVFSbkE?oc=5",
+      "source": "kcentv.com",
+      "publishedAt": "2026-12-08T11:12:50.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "98cab5ca3b43",
+      "title": "Europa AIPU aims for AI inference within server and edge power budgets",
+      "url": "https://www.electronicsweekly.com/news/products/micros/europa-aipu-aims-for-ai-inference-within-server-and-edge-power-budgets-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T11:11:53.000Z",
+      "summary": "Astute Group is distributing Axelera AI’s Europa AI Processing Unit (AIPU), the AI acceleration hardware and software for embedded, industrial and server-based applications. According to the Dutch edge AI chip […] The…",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "2b0172f16886",
+      "title": "Pasqal expands quantum computing access with qBraid integration",
+      "url": "https://www.eenewseurope.com/en/pasqal-expands-quantum-computing-access-with-qbraid-integration/",
+      "source": "EE News Europe",
+      "publishedAt": "2026-12-08T11:08:03.000Z",
+      "summary": "French neutral-atom quantum computing specialist Pasqal has integrated its quantum processing units (QPUs) and emulators into qBraid’s cloud-based quantum software development platform. The move gives more than 35,000…",
+      "topics": []
+    },
+    {
+      "id": "e1f8214c1d9b",
+      "title": "South Korea's Semiconductor Exports Surge to $520 Billion as NAEK Report Warns Advantage Window Has Only Three Years Left",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZ0xzUkdOeWhQX2FLeklaM0s4aHVOR0tSMnVmNk5BOWR5bXpRZmFrajF0NVpMWWxiMjI4aU96NjZRQk5pSWM4ME1sdG1FcDJrcWtaVHlBX2szbkxwSldqMk5LZXRkRVJyZjlXV1VHWm9MQm9EbWc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T11:05:00.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "6506181c3518",
+      "title": "Cyient Semiconductors, CG Semi Partner for Testing and Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGNscG1feGphYjdHS010QkRFNjhNY2w2OHdlbERHaEZLN2M3Q0xNN0tBdGh1eFVvbTFOWkZDWlVLRFE0alpLX3kyN0wxNzcxekN6MzdXTFhYcENWeTI0TU10MHc0T0dUbTVERnBRVVJZVnY4SEtRdDNldEdlNW1fOGlwN3V4eUM0NDJOZnowOFV5ZjVXa016NlhpcmIwNHhzOU53?oc=5",
+      "source": "Machine Maker",
+      "publishedAt": "2026-12-08T10:57:07.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "afb42030357c",
+      "title": "Mitsubishi Electric India to showcase power semiconductor technologies",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40NzBYajdISnVJbUlTdDRsTEVuUGRaQ0hMSDZ4QVBXYTgydXkxdFBXSC1OSUNXbkNVZ3paMEE1eWxtNllKNXZ0RWNtaGl1SU9iU1VXOGNJc1dmbmx2NEw5OGNYWDJtRFFKb2J4Ymp4RW44bzczN2FkOQ?oc=5",
+      "source": "Manufacturing Today India",
+      "publishedAt": "2026-12-08T10:52:18.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "d75906a9ad88",
+      "title": "India-US Semiconductor Cooperation in Focus as Ashwini Vaishnaw Meets US Official Jacob Helberg",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeHJEc05NUTk2ZUVpbGlqXzhKcGRYNUxtWnJhY2dNMi03Q213RmJFSnQ2YnpFSFQxZUFKRjBxV3Jfay1zc2tmdVpoYll1elh2S3g0YVFhVXR6dEhaTzdBU3lkanlXVXp4WU5FU2pRQmFjUFZDMnhMQ2JyX1A1R1l6UWdtb0g5RGFzNXVseTZvdVVTT05DdTVmNkY1U3NtU0VEYm5PaktXcDdGQm5fQ1VHWl9VTDFydzlEOGdlODRzM2tLd2JnNGdQcjl3MGpTQXNDdFVaQUFhbnBHdw?oc=5",
+      "source": "Convergence Now",
+      "publishedAt": "2026-12-08T10:43:02.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "f0ff01a646a8",
+      "title": "IonQ and Notch Compute team up to build Utah quantum hub",
+      "url": "https://www.eenewseurope.com/en/ionq-and-notch-compute-team-up-to-build-utah-quantum-hub/",
+      "source": "EE News Europe",
+      "publishedAt": "2026-12-08T10:31:37.000Z",
+      "summary": "IonQ and Utah-based Notch Compute have signed a three-year agreement to build quantum computing, networking and sensing infrastructure in the US state. The privately funded initiative combines a 100-qubit quantum…",
+      "topics": []
+    },
+    {
+      "id": "7b3aeda465d5",
+      "title": "Cyient Semiconductors Taps CG Semi to Bring Chip Testing to India",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSlZMMmdxa21LbndJdjYyQ2tVZmRSTjJ2cC03U3VzTnhiUFA1QzJMVzNQSGJhSEhWdnI4LUt2aFdwTmlMNUJzQjRMS1p1Q1d3VHhSMmpvSV9fRXdRNUlIMGJsR2IwSzBRVlF5WWJOSUxtNm43V1pPRERaVG5tblRHNXQ4NTNBbDBZZGlsMmZYcVNVblVJVE5ycHhPcGlaRWN1TjZBNFdB?oc=5",
+      "source": "Analytics India Magazine",
+      "publishedAt": "2026-12-08T10:25:56.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "a19c0de15136",
+      "title": "Anthropic reportedly touts Claude's chip-design skills to IPO investors",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlendwdTJ3TzRWbHhRVzBJZHlWTzVqcnVKcndjVjdmMmtCSjhydXVKNWk2VGR1RFZ2Y1hYeTdPZWtJZw?oc=5",
+      "source": "Digg",
+      "publishedAt": "2026-12-08T10:09:10.000Z",
+      "summary": "",
+      "topics": [
+        "policy"
+      ]
+    },
+    {
+      "id": "8d79fd985a5e",
+      "title": "AMD acquires Robotec.ai to boost physical AI development",
+      "url": "https://www.eenewseurope.com/en/amd-acquires-robotec-ai-to-boost-physical-ai-development/",
+      "source": "EE News Europe",
+      "publishedAt": "2026-12-08T10:07:08.000Z",
+      "summary": "AMD has acquired Polish robotics simulation specialist Robotec.ai, strengthening its position in the emerging physical AI market. The acquisition brings together Robotec.ai’s simulation technology and AMD’s computing…",
+      "topics": [
+        "ai",
+        "policy"
+      ]
+    },
+    {
+      "id": "1d6605b2be69",
+      "title": "Get Mannerisms, Gadget Master, the Daily and the Weekly, in newsletter form",
+      "url": "https://www.electronicsweekly.com/blogs/electro-ramblings/site-update/get-mannerisms-gadget-master-daily-weekly-newsletter-form-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T09:59:02.000Z",
+      "summary": "Let our content come straight to you! Easily digestible newsletter emails straight to your inbox. And all the newsletters are mobile optimised. The post Get Mannerisms, Gadget Master, the Daily and the Weekly, in…",
+      "topics": []
+    },
+    {
+      "id": "832497183ac1",
+      "title": "Waveforge launches AI software aimed at speeding RF and analogue chip design",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTENYRFhtMGttSkpwTnRQTktFalZBWXhMWFBEYS1TVHhVQUlqUmRQS1VCb0tPUGtXaEZtWHoySDR4Y3NWZGw2ZzlFX1BUT1Z6d20zMXBGdy1Kei1aMXBwN2t5VkhuT1dXcHo1MEJKTnFmVzJLQkZvLTZKR203ZzZSRm1tYlgyN2JCYkF0Mk5wcWhkRmxZZm9nekRWeVBNRS1nV013Sml3ZDJsbmlkOFlRMHpzN1FZNnFmbXVFWW1haw?oc=5",
+      "source": "New Electronics",
+      "publishedAt": "2026-12-08T09:46:33.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "af73653301af",
+      "title": "Japan’s HTL To Back Tata’s Chip Fab As India Pushes Local Equipment Production",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3g4b2QySXRWbG1DNkV5VFBESVlFZmdBd0dDM2V6a042eHFKckRFVGNscWNCRnpROXQwMk1DTi1jNkhUdkRXZFZqMzNiQTVjMU1VZy1hcnZ4U0wzbG1aODNqQzVNLXAzREZsTzNpRG1qODY2cUVELXE2eFNhbEJtb0UwMmZIQXBUX051eUJGOUtSeXpNektzR0VmRnJlMlEwcV9FMXpwc1FyaGF2X2U1ZkZMVDhGX0Vsb0o0Vm4xcw?oc=5",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-08T09:21:17.000Z",
+      "summary": "",
+      "topics": [
+        "india",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "00ffd5626067",
+      "title": "Broadcom-Toppan venture to expand Singapore plant for AI chip substrates",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1JLcFdVVTJLV3NpM1NhZnBzTFFqc293NTNob19IODRaZmY3QnlyOVpmMjlQRU1KSHZLYTBGWEpPUkd2Um02Y1lVaHlzZzNXRW9laWR0bVZLYTZZMGJsQ1VmTmM2SU5ibThPcUxMcUl5Tll5UWlrV000WmZJSWxSOENuQ3ZIemhqam9LTkxlbTVtQQ?oc=5",
+      "source": "digitimes",
+      "publishedAt": "2026-12-08T09:18:46.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "89c1473564e8",
+      "title": "The Demographics of Data Center Accelerators",
+      "url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+      "source": "EE Times",
+      "publishedAt": "2026-12-08T09:00:00.000Z",
+      "summary": "How hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand. The post The Demographics of Data Center Accelerators appeared first on EE Times .",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "1c435c5f36ce",
+      "title": "Chipmakers Adopt Agentic AI for Chip Test Work",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oVV9XMkZFNlJCX3RPYTd3MFZPMWgtZGd0N1FXR01wVmJ6cW1yT2YxZmdkQTlaQ1pfM2xLTW51N2VQLVlfUGl4aTlXV0o1amEzbUtBZ05LdDQ4ajk2S3Fjb2RxaGNWdTY1SFBTR09Kb1Q5Z3NQb0Iw?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-08T08:53:00.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "0838cdc54f0c",
+      "title": "JBM Group, Haryana Government And Fraunhofer IISB Sign MoU For Semiconductor Centre",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWi1ydG43VHhNek9HR3NXd0JXLTZDRUtGUW5walIzUWlJVkJSNE40QWVDYjNyVUZPSmh1T3lIYWx2YUR5QTVlX19veUtzQThuX2E0aV85ZkRVQlM1N1VPNGxiVmR6OENFRmhhRmpMM1hXSFkxb0FYUnJ0VFljTEFjdnNFcG45UGVEV2hXUmVRLUpGQkpkQ2wyUWdZN2tjbmd6NDk1d0pKWklidU5fU2E2Qkd0a0FFZFlwYi0yLVNR?oc=5",
+      "source": "BW Auto World",
+      "publishedAt": "2026-12-08T08:49:47.000Z",
+      "summary": "",
+      "topics": [
+        "policy"
+      ]
+    },
+    {
+      "id": "c45bcd9fc5ff",
+      "title": "Assam CM visits Japan to attract investors and explore semiconductor opportunities",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR3Q5aXJWbEtNUGkzaGd3bzlWV1RjUmxNNlV5djU5cVc5S1gwVnJMM1ZaQnRLYTNFSnNwY2NXVGwyZzEtWTNXZlByRDhGZmdtUlp2X0t5a0VJc25FSWxIMFRBYnVSM3Z4YVNPaDdHSHE5SUFSNjhDeTFDaFB2bklRM3NpOHVIVnpYWWNnRTRpRGhsLXBVSThpcy0yaHJybzd2MXFvN05BUERHbkd4QmNac0ItT3ZDbkZOc3FmQmFkN2F6NHlTYzhkRjRBa1B5eHBOVktmam5YRVpDVGtYTTNyemtNclRObXZSN1JtbdIB8gFBVV95cUxPT3JEVXZPQ2JzS044V3lIZE1QRHBsdlFIc29rdXJLS21jcHI1eDJ0RnhTZDJkSmdBN3FfTV9mWGFOWWtQQkNneVFwVC0weWc0d3FmeUJJa3ZtU2RPU2pYM3o0SUNvaENWWENmVmU2ZTlRZktwNElTNXFaZ0RxbHY1aW9uWkdBOHdYRzNOYWRZSTJjZm9YU2VZT19UNUp2dWUzU2ZVWHk0ZnZYTERxbXpRX0pkSkx5bHhaQjVIU0xMSkZfOFBTaXJnU0ZhRm1lRno5MnVlV0tIN1VtMHJ3NWMwcnNudjE4R01LMTI2eU4wemQtdw?oc=5",
+      "source": "ET Manufacturing",
+      "publishedAt": "2026-12-08T08:38:10.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "348b53b309c6",
+      "title": "India Expands Semiconductor Workforce Through Engineering and Chipmaking",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqQUJnaFUzVkgxbC15d0l6X19zX24wcG1vdmxLQTIxQUtMZHNiVVI4THpLcGd3dE5lZFQxRU5KNFRYZEhWU09tMVZ6Q0E2TWVBVmt4TXVIRzJHeC1GcHZ2NTRQNlJNR2JlUW44QkExNUJUTm1DYzhadw?oc=5",
+      "source": "Demokratis.co.id",
+      "publishedAt": "2026-12-08T08:30:39.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "d480bae5db59",
+      "title": "India Expands Semiconductor Industry and Creates Engineering Jobs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FS2VBYlZmY2hJZFZTUnl0SDJSdTJ1R3NoVnh1dzhnWWlzUmppUWxGUGlGb0hSZ3AxWERKbTh1R21sV29qLUdycXFJeGU2YzVOdmJuWkIwdGVsWEVOamw1dUNlemRmT1pzVU9wczZfZEZkcmM?oc=5",
+      "source": "Peradaban.id",
+      "publishedAt": "2026-12-08T08:30:10.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "29e8b1feb75a",
+      "title": "India Expands Semiconductor Industry and Creates New Engineering Jobs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HOHZ5U2lFRGh4MFBHMGFLa1dkZW1kYW9zZjYwMVdOaF9nb2FKX1hPalR2N0VQbWVkNjZpbzZ1c0FINDZkNUdJbWRPTVUwVnoxYUtyYm42UHdLNGcxUC1nelRoWk5PZnlqQWRDR1YzeTBRMkk?oc=5",
+      "source": "Limapagi",
+      "publishedAt": "2026-12-08T08:29:26.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "b672a5e55c26",
+      "title": "Egis targets custom HBM market with chip design deal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd251aGtVMnRHcWstV3NiRkFaUE5CZUdMeVBUUmRwaV9QSlJ1NmJqbDdqTGRyWEhLbURjWlE2amEySDgtTm5wV3dhRkZDcnNHdThRWTc0d0lOVUZiQWNMTTRyRXdCU2hFa0g1SFNBUmRzN0hlVVlDamM1VUlEdEgxcHVCVEJuUFQ4QklpaWZRN0pDVHBwZHc?oc=5",
+      "source": "digitimes",
+      "publishedAt": "2026-12-08T08:20:00.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "packaging"
+      ]
+    },
+    {
+      "id": "d5984e68900c",
+      "title": "HTL Co. Japan to set up facility in Gujarat to support Tata semiconductor fab, says Union Minister Ashwini Vaishnaw",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVpBX3dNemh3ekJCYm1sNm5LNi1iVGpkVjduc0ZPb0ZfMGpuZ3VJTkZDcmlTTFlCZFFMb2dDSzh2UGg3VVRQdXVTSHoyTHNOcXhhWUlpblh4S0tRYVBsZ3loeW1RSlFRcmhhMGIxcjBfb1JuQ1JjcnNsNmJjblYzbEprNUxyUlpHR1hBUEJKbU13eXEwcmlDWThxYWk1aFBxTDNEckpXWGJManh4R1ZJUFZUcXVtcW5lVTYybEdzdml4MVNXWkdBVGNpc09uZVp2UmZFZmxn?oc=5",
+      "source": "News On AIR",
+      "publishedAt": "2026-12-08T08:15:37.000Z",
+      "summary": "",
+      "topics": [
+        "india",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "885f83e6c537",
+      "title": "HBM prices set to double for Samsung and SK hynix despite 'memory chip peak' concerns",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LNGN2M3JxWHM5b01JZzhxVlhDTXNsVmRyTVdtU3NaUjFiOGlGTEFHdDFVNGtvamxFZm95UXZUc1NVX1k4T0dCMUJjelpxS3lpUVJZV080MU1YWDhfLUczMEU1R2pEczBpSkxiQlNPMkc?oc=5",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-08T08:10:00.000Z",
+      "summary": "",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "id": "bb9ff30f211e",
+      "title": "Cyient Semiconductors signs MoU with CG Semi for India-based assembly and test",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbGZpbThOb01DZHRWek5ic0hjUVdORmN1UGppVFBzSVB4bmR5VnNkdV8tUk9GakNCZDZJTjk3S1pBbU9ydVNkbTZpNHBZdThybnVPT2UxRGx6bVBoRnpqUXhXQXV5QTZsM1pkcjlPWDk1dHM3ZGdqbm5UbmpNR1BySnlHWDFzOHJYS005ZjRmX051LW9rd3lSRk8wUG9MYkFLVng0V2hyQmJ4czJxMDFPbVFob3hDb0xMTmFkNmRR?oc=5",
+      "source": "scanx.trade",
+      "publishedAt": "2026-12-08T08:08:38.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "707e75b7540f",
+      "title": "Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VXVFRjMnE2cTRHWkFpQ1R3LWJ0b1duM1YyZ2tsakZvSXhOVXVIYkhFSHQ0LXJGcDQtdVJ2LXZxb0xwZ1F2VFh2Z2tOOURqN3FGd2Jva2VwMlA0SkJwRUJkWTVKVjluOXV0a0JKcUJQV3JhZlVTZGoyMjVyTVpxZ2YyT3dpNmhNMU96NS1Tc3JmVGNNRkhNMVljbkdtS1JxUGVLeTcxNnJpcXFxSFBOTG5kWktXeHc?oc=5",
+      "source": "KBTX News 3",
+      "publishedAt": "2026-12-08T08:07:00.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "6355bba0d024",
+      "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
+      "url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-08T08:06:41.000Z",
+      "summary": "Connecting information from the wafer surface, edge, and backside to support better manufacturing decisions. The post Extending Advanced Inspection and Metrology Into Front-End Process Control appeared first on…",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "8b14b9a79745",
+      "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
+      "url": "https://semiengineering.com/keeping-pace-with-advanced-packaging-the-case-for-adaptable-x-ray-metrology/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-08T08:04:45.000Z",
+      "summary": "Accommodate changing materials and designs by bringing together precise handling, imaging hardware, automation, analytical software, and radiation-dose control. The post Keeping Pace With Advanced Packaging: The Case…",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "id": "2481ffcc0bf7",
+      "title": "Cyient Signs Agreement With CG Semi For Indian Semiconductor Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ1ExcmZ3b1NxWWhiZlNmOE5YWkt3dUJ6d3ZUMXg0eG40bVlWaTBnQng4SVdqekhiQ3UzZTgtb2ROTzdicXFYNERWNFIxN3Q2X1ppVm9KN203emRMY3AtMUZvUUY1ZHVTYkFNSXhhckRmMjM0dF8yYk5mcFdKbHE4anBHUnU5ZFZGSV91dDVzdkFMYV9FWWRKV1VKdDdneGViRFE?oc=5",
+      "source": "Sahi",
+      "publishedAt": "2026-12-08T08:04:02.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "2293c5acccca",
+      "title": "Photonics Qualification Faces High-Volume Test",
+      "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-08T08:03:54.000Z",
+      "summary": "Shifts in optical performance after assembly are forcing manufacturers to rethink how and when optical engines should be qualified. The post Photonics Qualification Faces High-Volume Test appeared first on Semiconductor…",
+      "topics": []
+    },
+    {
+      "id": "80031946d095",
+      "title": "OQC, Riverlane and Phasecraft win ProQure contract to develop quantum computing",
+      "url": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T08:03:42.000Z",
+      "summary": "OQC (Oxford Quantum Circuits) has won a UK government contract under the ProQure initiative to work with Riverlane and Phasecraft on a testbed for fault-tolerant quantum computing. The UK National […] The post OQC…",
+      "topics": [
+        "policy"
+      ]
+    },
+    {
+      "id": "c6d99f7a5b06",
+      "title": "Japanese firm HTL to set up facility to support Tatas Dholera chip fab: Ashwini Vaishnaw",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNlMyVG5kZVhDT2EwRmpwUkpaeWx5ZzdYZ0dHWmFTeWVTVkpOZTZLUWtpaVVzZm5xQUU1d1JZdXhjRHdaWFBuclBCbHVvdlBmbDRfc3BsNjBQMHpOeXNOMW0yOHp3UmtHY2tKVW5CYXZHdEMzY0duNGhFbDlYQkV1cDFzaXNlYjhhOFZBRnVSaHhfemFsOXZ3THBTYjBrcFpqd0xRQ2RGQU13T09mVUl4ZGdwRWZkRDEyRUpqSWE0ZHZ0NDF4cGMtZFE0b9IBzwFBVV95cUxPdHVrV2xjamNBaEZQRlNMM1F1Z2U2UEFobEZxNE1oR3VSRFBUNWk0QUFELXpkOTJ0YmNzN2lHUE9BT25uOS1IeXVXZXZMQ2xVSVlsSUpaNXpCeDFBR1B5TEtQMmp5aXNOVFA0bEZ1UVBxN1pGUUl4RG9fWXlTWjFlTl9BS1ZRMnFRRmZGVV8wN2VMWHRmQVVxSXVaZzQ4U0FpeG5XWjFqTVAtMFJUaXRpZUNUX2NtMEtlMWFJUktQaHZfVEZ6MEdDZFhkaVVtXzQ?oc=5",
+      "source": "The Tribune",
+      "publishedAt": "2026-12-08T08:03:07.000Z",
+      "summary": "",
+      "topics": [
+        "india",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "a669dde3554b",
+      "title": "New Frontiers In Multimodal Analytics",
+      "url": "https://semiengineering.com/new-frontiers-in-multimodal-analytics/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-08T08:02:25.000Z",
+      "summary": "Machine learning analytics enables better outlier detection and data connections in test insertions and in the field. The post New Frontiers In Multimodal Analytics appeared first on Semiconductor Engineering .",
+      "topics": []
+    },
+    {
+      "id": "83e25a72f937",
+      "title": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine",
+      "url": "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-08T08:02:23.000Z",
+      "summary": "A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment. The post Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine appeared first on…",
+      "topics": []
+    },
+    {
+      "id": "368c95ba1f4b",
+      "title": "Beyond The Silicon Age: Part 1",
+      "url": "https://semiengineering.com/beyond-the-silicon-age-part-1/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-08T08:01:36.000Z",
+      "summary": "How advanced manufacturing technologies are challenging traditional semiconductor production. The post Beyond The Silicon Age: Part 1 appeared first on Semiconductor Engineering .",
+      "topics": []
+    },
+    {
+      "id": "16865c64c8e5",
+      "title": "Agentic AI Accelerates Test And Data Analytics",
+      "url": "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-08T08:01:23.000Z",
+      "summary": "Natural language processing captures engineering intent, AI does the work, engineers own the decisions The post Agentic AI Accelerates Test And Data Analytics appeared first on Semiconductor Engineering .",
+      "topics": []
+    },
+    {
+      "id": "af862793b319",
+      "title": "Fraunhofer IISB, Haryana Government and JBM Group Sign MoU for Semiconductor Centre",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWN2eGJsUFlvQTd0enZNOTBMLTFnUXZXckdGLUZJS3gycExEZW9YRFJwWllhODBLS1IwMFVKeHBmQ2h2eWtkSVM5akJzS3JheEhxZUh3MWdhblA1dnB5NGFCUllIRVlVQWg0ajh3VkJDX2lVTk5UUHA0WlhXbXRzMHB0U2VEUG9wN25lcTU4cG9DeVQydFdOQ3BZWnpQakVheVFYT3RFRkJ5TzE0Zl9xZUZwZ0NNcWFzRDhPcNIBxAFBVV95cUxOTjZqVFI1aWNlUUZpTUJaRlNHUjA0ZEVXNjFzRzh5d2FMbzZyNDFDRmpUNjhDWXFBMHE2NnN5TWFZU2s0UEVCdnBOa2FRbnY2d09NT2ZMN2pLZDBVM25mV0dzaUVGQUtkSEVnNTlGTmVyUFZmdWFZd2FKTjk1VDdGeVV3WUdoM2psaTZQZ2xDTGtHTTZKLUFOZGM0TUJVRnRQRkp6MF9YVWNmQU9ZdWdtRVRhd3RPNnpPU0wxYjdvc1pKYVhE?oc=5",
+      "source": "Autocar Professional",
+      "publishedAt": "2026-12-08T07:58:37.000Z",
+      "summary": "",
+      "topics": [
+        "policy"
+      ]
+    },
+    {
+      "id": "284ba73e6f7a",
+      "title": "Cyient MoU with CG Semi: Made-in-India Semiconductor Push",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFNFY3FkZHRVUmgxRjdHTnRjUDR5R2pDNVQ1WXlMaGt3N3NuNG9fZm1tdl90ZDQ4U1hDaFE0bzFhUjFMUzZrTVdpajBlN1Z4MG1xUzM0MV9JZzJ2VDl4NEQxdFNPa3ltNXRoSmZTdXFvX05aRDRTNE9rcDU4SWRNc3BHRzlYZFoza1N1dEFac3BXMG5Oc2ZWVjdyUkYwVVZLX21MMEZQd2ctTi1veWxUUHhZMk0zd0VCeFdzUzFHLU5Ydw?oc=5",
+      "source": "Kalkine India",
+      "publishedAt": "2026-12-08T07:48:00.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "95607677c7df",
+      "title": "Improving electron mobility in a promising semiconductor material",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS3ZZM25VcFg4ZWMyRHZOTm9leWt6bFlnQnN1aEpYc2gwSGFublZXaFlVc3JTYkV3VUdxTlpIeXJMRDI2OE9jc1A5aXNBd3phRUxQc0FKdU1CT3pMWWNOcFBSVlR5VGxvUXJGZzRxTS16RS1yQXhOSDlpYXFmOFhfZ3JUUml0U3FOcmt2ZE85c3Q2emF5Ri01X2JTZUgweDlRcmtR?oc=5",
+      "source": "Asia Research News |",
+      "publishedAt": "2026-12-08T07:17:04.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "9939aa9d9ada",
+      "title": "Tokyo Electron keen to expand role in India semiconductor sector, says Ashwini Vaishnaw",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOLUl3bmM5dGoxdnFNWTR2bkx5RmhHY2phZVdnazUwU253LWRBeE9EVXB0ZWNYb0l3eUlDWGJMVDFoNE1vbTlqR0dBZ19xX3M0R1k3NUNOMzIyTTJIbmdlaGRFbXNEYng1cXd2c3lHakFkQ01WZnNNdmRURE9LQUx2clJUWS1YcjRsTExEU1pEY3BVMzk2ZjhVSHlmc3UzSUZMaVIzMFZvWnNiZ01HeW5JOVQxVEIxYjlub0lQMGNWUXZtOWVETHd5djBBanFvSi1pRVdrMjBFSlBqODhGejlrNkpMcFNpVVBUc1pfOGxMRldJdzNFa1IwTENUNnZIUzBHdFgtadIBhAJBVV95cUxOLUl3bmM5dGoxdnFNWTR2bkx5RmhHY2phZVdnazUwU253LWRBeE9EVXB0ZWNYb0l3eUlDWGJMVDFoNE1vbTlqR0dBZ19xX3M0R1k3NUNOMzIyTTJIbmdlaGRFbXNEYng1cXd2c3lHakFkQ01WZnNNdmRURE9LQUx2clJUWS1YcjRsTExEU1pEY3BVMzk2ZjhVSHlmc3UzSUZMaVIzMFZvWnNiZ01HeW5JOVQxVEIxYjlub0lQMGNWUXZtOWVETHd5djBBanFvSi1pRVdrMjBFSlBqODhGejlrNkpMcFNpVVBUc1pfOGxMRldJdzNFa1IwTENUNnZIUzBHdFgtaQ?oc=5",
+      "source": "electronics.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-08T07:09:10.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "8c6c4c64d415",
+      "title": "Indian chemical companies eye USD 50 billion global semiconductor market by 2030: HSBC",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZmZiVU01TkJHN1dlZWpmaG1FSnNYWVczUmdhQWlacmtRZHM5eVNxbHFWVnZkbkh4dWVWSUdwRHFBSFRjeXZJU25aMm02ald2d1BfV2J6X0l2dzdYYUZNa2c3aWFubjBsQUd0UG1vbHlpc1RuYnVhNk5lS3NWd0hmMTVFV1hJMF9RckFmTExtMUNneGdWLTJUQnh4YjlYYjJ4UHpTQUZOZFM4YmtiZ2pNcWJCNGVvejF6a19NSmFiOWhtY3J6dVpvUlpwVkxTMEh6X1E?oc=5",
+      "source": "ANI News",
+      "publishedAt": "2026-12-08T06:53:00.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "a18d3788731a",
+      "title": "Japan's METI to open AI chip design hub at AIST, set to begin operations in April 2027",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54SGwyUzJUWGl5cDdreGg0LVRrcW5STjhNb2plVFVxS2lQSDRaV0t0NnNBMlU1TlRFOXZvbFZXenJqWWhTMjNzZ0I4YTFCMjBtVUZnSERtb0JuYW53bm9zUjVSWWY4Y2FwZVNiNU9PTVRKbVVrR2c?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T06:35:00.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "ai"
+      ]
+    },
+    {
+      "id": "9aad409ade43",
+      "title": "Phasecraft secures six partnerships with ProQure contract winners",
+      "url": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T06:13:45.000Z",
+      "summary": "Phasecraft, the quantum algorithms company, today announced it has been contracted as quantum algorithms partner for six of the hardware companies selected for Phase One of ProQure, the UK government’s […] The post…",
+      "topics": [
+        "policy"
+      ]
+    },
+    {
+      "id": "600cefcbe6b2",
+      "title": "Compound semis driving Physical AI",
+      "url": "https://www.electronicsweekly.com/news/business/compound-driving-physical-ai-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T06:12:22.000Z",
+      "summary": "Physical AI is driving demand for power compound semiconductors, says Yole, Physical AI needs sensors, processors, memory and power at the edge, where machines meet the physical world. From humanoid […] The post…",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "id": "08a4b3c9e20b",
+      "title": "October semi sales up 150% YoY",
+      "url": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T06:11:18.000Z",
+      "summary": "October semiconductor sales of $182.7 billion were 5.9% up on September’s $172.6 billion and up 149.9% on the October 2025 total of $73.1 billion, says the SIA. SIA today endorsed […] The post October semi sales up 150%…",
+      "topics": []
+    },
+    {
+      "id": "74bfc0583cad",
+      "title": "2026 UK semiconductor funding up 6x YoY",
+      "url": "https://www.electronicsweekly.com/news/business/uk-semiconductor-funding-up-6x-yoy-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T06:11:13.000Z",
+      "summary": "UK semiconductor funding rose 6.1x to $1.8 billion in 2026, from $298 million in 2025 and up 11.6x from $156 million in 2024, across 25 rounds, up 14% from 22.m, […] The post 2026 UK semiconductor funding up 6x YoY…",
+      "topics": [
+        "policy"
+      ]
+    },
+    {
+      "id": "73188a0c53e3",
+      "title": "Q3 NAND revenue up 25% QoQ to $86bn",
+      "url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12/",
+      "source": "Electronics Weekly",
+      "publishedAt": "2026-12-08T06:08:07.000Z",
+      "summary": "Q3 NAND revenue for the top five producers grew 25.2% QoQ to top $86.25 billion, according to TrendForce. Evolving AI inference architectures and the widespread adoption of agentic AI applications […] The post Q3 NAND…",
+      "topics": [
+        "packaging",
+        "ai",
+        "policy"
+      ]
+    },
+    {
+      "id": "04d19049868d",
+      "title": "Alliance Material: 9M115 results reflect a sharp shift toward semiconductor materials and advanced packaging",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNNW9qaGVheFlmTFFnbGI1RHplRktYODFnMGJmWGN0UE90UkVxRHBtcjQ2OFZQZXc3Nk5rU2V5Tl8tSi1EQTVBcE5tNHBRazZyT0pNR2hQQjl2MGhleGJSU2stV2EwZDFNZlJON3ZwT2NpZWNDbkdvRVFsWjZCMlo4TFk1VkdkSUxnTWNGMVhqOGRxcWN2SnJudkE5REdqT0JRYzJWSEdBV2k5ank2ZjRTT0NwMWY0VnlHX0lYOUNfbmFlMzROYnRHZnI2OHpVc2J6REFzTHI2NFprY2FHd0hvU0ZPdmRXcDRPMVNYeWdOYmY5UF9MWXI5dlZhT2lDcElISFdpbzBUdjA0Zkcycy0tTlBJMUZrWVR6Vmc?oc=5",
+      "source": "TradingView",
+      "publishedAt": "2026-12-08T06:07:00.000Z",
+      "summary": "",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
+      "id": "ba097f9e2cb8",
+      "title": "JBM Group to run Haryana semiconductor and battery centres",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONTA1c2V5SkRQVFdyc1hHR2FkZ0NYa1duc0pHbHpIeTVkTGwwRHNpdDFCZ2pkNzYzTGNQT3NBR2lmWjZfbVhkVmM4VkhoSzNWY1pnSDR5RE9MdC1COXg5dENpRHdyYlpVbmlPLTgwTjloZjRrcjZkaXA4VGxVUTRwV0NBVkRhV3l1WWV1Qmt4NXJtdExRVVN3d29keHE?oc=5",
+      "source": "Automotive World",
+      "publishedAt": "2026-12-08T05:40:16.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "7b6dce79c974",
+      "title": "Tokyo Electron keen to expand its role in India’s semiconductor sector, says IT Minister Ashwini Vaishnaw",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWRWZFdXN19fXzhEOElJbDhIampSajhCMzAwemtNYm1XeTkxLXJ5b3NmVHQybTY3TzMyVmdPOThTa2c1SVhXMDVRc2YwcnBsS2c4TndlLTYxcXhJNWFuTkgyX2JFYUpnUTUxc2JlVUtTNS1wSzR2N25aazZEaXhVWkN5MVZOMzBSNXNxVmhTb1RDUFhmTWE5aktxUVdweHdELXJCOVJBU1ZzQXpqcVplZjVZTnBibkhMQ0IyYm9iTFJnSHR5ZUpJbQ?oc=5",
+      "source": "News On AIR",
+      "publishedAt": "2026-12-08T05:30:20.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "270551bd51fe",
+      "title": "Fraunhofer IISB, Haryana govt and JBM Group sign MoU setting framework for collaboration in semiconductors and power electronics",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ3A4Q2lRWDNGQWFpLTRnWnJOSVliRVRfUE1UdGl3MXhMcmoxS1ZqUHFMNGhuSTA4dEJ0bEpmdjdvMDVSM3BoU3lMdjhCVlFxUWVESkpGbUZ4TzhiZ2JlTTVrZTNVckJZaVZnN3J1UGhtcUN0NkFsQXNfbWo0bG53cTJveEV1a1RhMFhBajlETExlZkxOY0tpRGNHV2N6Y2ktX1NYcU5zWFVFdkhTSXZ0U09GN0VRX25veWJPaUpMdW1RZGNUblU5VWxZQWlCSkp3ZHh2clFvYmtqczhUeHZ1VjBUUjZQejN4elo0bWZHQjJza2pMZklKUXMxS2JHcHNL?oc=5",
+      "source": "https://www.indiagazette.com/",
+      "publishedAt": "2026-12-08T05:30:00.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "eb6f9df2d76a",
+      "title": "Union minister of electronics and IT and US under-secretary discuss semiconductor cooperation",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzZhX2lNQ1QxMGJOODV6UE0tYno5NGcycVlpMXdyVnFPX0pXc216dzc5ZldLSFRoRWlWOFJrMkUyVG1hMkpQM0lPX2NDbHc5aWRDLWZveTdnSFdCX2xTQWZXWURHRWtCRzNwRjNzVng2MVlyUi12MFF3MlBwdGlzeDFtQ3c0LTBIUlo5SEMtOXNqMC1wZ0JZTGN4T2NuMllUbWp2aHk0V0FkTVJ6ZkhJZWNoUkJIa082WGxTTjBER2ZmT0hpU1UwOEQ3THNCaVI3SGc?oc=5",
+      "source": "tele.net",
+      "publishedAt": "2026-12-08T05:12:34.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "bea4c69edb77",
+      "title": "Synopsys and Lululemon Report Tonight Ahead of the Fed",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT3RxVTlZWkVrdDNXZUJpWlJualh4clhRRDRQMzlIeXgycExweFN1TzlnenpnTzYzR0JiSXdzZmhGWmRDd0szT2J2RWxhN0IxRnQ1Q1VLQ0dKbXdKcDkzS0I0bGVHS082NjMyOUdNWThTZzVyaHhicU5CRzk4MkhNTW5jTUJMVjRCRVdCT29nVE5NaDc3?oc=5",
+      "source": "Gotrade",
+      "publishedAt": "2026-12-08T05:10:00.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "2183942e538f",
+      "title": "New U.S. Export Rules Hit Roadblock: TSMC, Samsung Said to Pause Advanced-Node Automotive Projects for Chinese Clients",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XTW83M2pwSGhsNlgzRjczZUdOMUpUM3pBbDJlT0ViMmdFTURja0JhMEg0Z3RiSXFTLVdYdl9fd2N2dTBzRWxaLWZadzZzblZoUlVtbFFUOVR0TjhjXzROZHJGU1M2Q1FzSkMxejFGdTZuTndMRlE?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T05:05:00.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "2c8ce9d8c478",
+      "title": "US Under Secretary Jacob Helberg visits India: Pax Silica, AI and semiconductor supply chains on agenda",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS1h0VmxKZ19laHpCdVZKVjYya3hXZFdud0VZVmJ2MzhaX1NabmNfV25sYWdFNHFET1R5d0dHMnBKbGpMRVlYeUZoWDhKNHphYTNDakcyWjBoTU5QS2tldWNjQmpvblN6Mlk5R0ZQZW9ITkVXTlpCSzNMc2xTaEJCRWpZYWRYZ0k1Z3hycXdtcjFNSkktT3ZMOHZhcDZiVWdKTGxDSldYS1JhNFFBcnd1RURBbW44MHc2cDVESnl0VnFRaF90cXZUeTlVOFBMV29KUUtnX0paMUs4LVBlb3fSAeMBQVVfeXFMUDV6S3hoclZpSnhWSlZqVzhxS1pLdThwenlEU3BoMjdBRW00OVZySXBHT1NtSVV5Si1ZdFVPTktqRU9nOFFsZ2J0a1RzQUJBUlQtVWhmM0pNSWV4WFI2RUFYNFAwTlhPWEVPRmJQM1U1cUplREFWRVoxYzhVMGhSSXlVX0Z2cURQZkNWdlZJeUphdWU5VkpxWS1SamtYS21mbG16WHNlU1BBcVRCMmZyaTd0N1RMeFpBNE5kRm5UNVVfLWtOZURTRnFkWFpOdndkXy1VWlk3WUE5NHk1dnRHaWhvWUk?oc=5",
+      "source": "CNBC TV18",
+      "publishedAt": "2026-12-08T04:55:29.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "5e635ed4f4d2",
+      "title": "[News] U.S. Curbs Hit ASIC Firms as TSMC Reportedly Halts Certain China-Bound Shipments, 1Q27 Wafer Starts at Risk",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNT1Q0UUZ2RVduNDd4Skc5XzJTckhaT2JjSEJPVVE3QlV4VjU2N0drMXFPT0hoZ1haUXhDUFpHVHh6Q1dkR05JSzhIMUhtMVVidU1pdFRheWdyY3JSdW4wZGRnMjg2VlF6emlxc2JvXy1vc0lFS0lyV3ZHUXIydFNvSlY2OVBaLW1XSzQ1UTVsVlptMXQxaVhuLWZGN1picmNyMG5wTDJoWHRFTUt3SHBFTFp3bjRGNGtYUGlaVjFWb1FndkEwZWJCUGJodlRRRjFnVHBKV0ZFbGlBRlBsNndoN0JxZjNQekR3ZFBZcTI5Tlc2aGMtTUxob1BR?oc=5",
+      "source": "TrendForce",
+      "publishedAt": "2026-12-08T04:46:40.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "384f1e79dcc5",
+      "title": "Can TSM's Manufacturing Expansion Boost Its Future Growth Prospects?",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMmc5XzBBMzZaVDg2MURXVGVibGZLbE9OdlhaOUtsd3EwalZoREdYTE0tdGx1U2FnMHhGX0d5YXBpZGFjdlhDYU00d0tZS1NjSERhQzM3anpyMkcyeHRJNUR6T0hybC0wX05sUTNteEV5T1U4M0VLd3BtM1ZFTTl3RG9pZEduT3pjRFZ4X0Z4cVhpTEVQTVI5UU9tMW9jeEVvVFlfZXAxMF9IOUdiSGZnQzZiZ2w0QVdETFVQWDRWd2tSMnBFR2RCYXF3ODZmVzRmWlF4UHF2cU1aM2JuVWxDWFZla25iV0NL?oc=5",
+      "source": "The Globe and Mail",
+      "publishedAt": "2026-12-08T04:41:15.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "749449398104",
+      "title": "AI Chip Shortage Pushes Up Costs: Taiwan's Toyota-Brand Domestic Cars Seen Rising 2% Next Year, Corolla Cross May Cost NT$30,000 More",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56NGJJbmNOaXotanNwQXhJUndETlc5R2hUR1MzNGN0aldxcmtmU3RYTEw5a2N4Q1AxdEtOS2hCWkY4ajBoSGNVN0c2WFBHclpSQnJQVWhQR1pwbWRSQmw1aHRjZFc4UUhBRkEzWXVySUlsby1vUHc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T04:25:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "e30ad99c0939",
+      "title": "Tokyo Electron keen to expand role in India's semiconductor sector: Ashwini Vaishnaw",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObGJBbDZVOGllVkFyVjFtajFIaFNYQXVURjFiWGlsMXZxUjZDWGVBYzBIYTBoU1ZKSGI1NW5YYjg0QjlWMml1WmJTZElmbHhXQUtpbENhbTVwSW1UeWwwc05kTnZ3UU9lZk9rTGdDYlZGSXp6ZW9JMUg0ZElBaXp6cFhlcU9SS2NnaGhoTW9Wem5pYU4zVzNQM3J0YzdZbERQa21YQWRWWjBtelRERlVJOFY5OVM0X05UN3NWeHBwSlRfOXFxM2xaYVVXUjBqUQ?oc=5",
+      "source": "ANI News",
+      "publishedAt": "2026-12-08T04:18:00.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
     {
       "id": "2bcc081a4126",
       "title": "Cognichip Brings AI Chip Design to Japan Through Macnica",
@@ -40,24 +1206,48 @@
       ]
     },
     {
-      "id": "642d2ed1004c",
-      "title": "TSMC No. 1 in odd-lot transaction value on first day of new mechanism",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YczhXdDAzMFAxeGNlYXIwMWxjcl9xX2M4eUIyQmRyb0JTNkFLREMxWFU5UDEyT1FQWUdjYjdWNExBY3BiaUh3ZXdFNUdhTUJsa0tCVV9PVzNpX1c3WHNxX3pBX19Eemd1dkx0WTR3Zkc1MDFBNXc?oc=5",
-      "source": "Taipei Times",
-      "publishedAt": "2026-12-08T03:39:14.000Z",
+      "id": "696eb618b08a",
+      "title": "China Circumvents US AI Chip Blockade, Drawing $7.5 Billion in American Capital to Southeast Asian Data Centers",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBseG00R1RjbnljTkI3dlZfSHdqcDFaUEdvaE0tNFpwMHV6ekRlTkwxMnBjbmhfVXNjbFNmeDlDdmd0Q1pPLUR1Q2tmV1N4NXo3UVhiVHQxNk1IelViRVYzdGpLT3l3ZjJObzZFSFVNVGltLU84Tmc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T03:35:00.000Z",
       "summary": "",
       "topics": [
-        "manufacturing"
+        "ai"
       ]
     },
     {
-      "id": "312a99456d84",
-      "title": "Acutaas Chemicals approves subsidiary Baba Fine Chemicals for semiconductor business",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPODNtTjEyN3VBZEloTi1wYzBvczQ0OGJRMVNJNnItTjRZdU9KbURLU3ZmQTg3WnFBaGM2WFVRMjVUQTlIZFVTRFdVZW5kRUtqZDVJTEFwNFhjSGM5b1AxYUlxbGVNMmdvWlFjOVVsUHV6MkJodEk5MTlfVmdjal9VcWhoeThfTnJBTm5MZFBUN1cwWk1GS1BuTFJwd2tyQ1dBeWU1LXJLbWJ4TXpkblpMbFNJWXg?oc=5",
-      "source": "scanx.trade",
-      "publishedAt": "2026-12-08T03:32:36.000Z",
+      "id": "5413de4a5693",
+      "title": "Indian Chemical Firms Target $1 Bn Semiconductor Opportunity By 2030: Report",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTVhV1kwUWVILWxaUFQybkRrb2VmQlgtM0hjV0VmYlZKSFlHeHdia0doODhiYnBqNnBxMlBhNHc4WWpsMWhsV0RFSjV4QlhqV1F0WVZJOFBITmZlcHNZOGl2UGRFQ084UFpsYzRNX095NVFKVWk5ZlpITnpEZzk0TjZNeUlzSDVkRnZOQlcwdmpsd3NjWXNFNWlkam8tV25TSXBBaXJIMkNSWG5mRG52cnhsLVBHNFRFNFE?oc=5",
+      "source": "BW Businessworld",
+      "publishedAt": "2026-12-08T03:30:05.000Z",
       "summary": "",
-      "topics": []
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "208e2ab4f05c",
+      "title": "How students in classes 9 to 12 can get ready for semiconductor careers in India",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUW5QRkpVcklzalpGbkFCSnBjSnE1QzdjTUpiWkY3RkFYck80QkNVYzVUUEItd3pYMmszTlJlOEhmV3hKalVmMlBfN3Y0TkI4T3AwdFZmeU5ZMEYzYkpMa1R5emFlbDRGdXhfQl90SWpjQ0NyZWtMbVhBNGZoanpReVZIcGthWmtyN0xmS3lLZ2tDWllnX1d3VjVMR3JGQlB4RnJTSWpnMWpxMzA?oc=5",
+      "source": "FlipItMoney",
+      "publishedAt": "2026-12-08T03:27:34.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
+      "id": "de376ec3ef39",
+      "title": "Taiwan weighs tighter AI chip controls after Nvidia transshipment concerns",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlU1eWk2UElsMVg0Qm9GdXg0WGF4b3o5WTBYZlZQRDZNN01nRnU1YzJzZGI0OHdDMy1oSzhiTVN3MFA1V09OOXU0b0NrM1ByVmxxZzk2cGNWWVhQbG56a2VOZWp1a1BfX0RtZWRnLXRJWVNlYWp4R3lyTGpudzAyek44TWFoRVY0eDFBaWZKRXdaQXpI?oc=5",
+      "source": "digitimes",
+      "publishedAt": "2026-12-08T03:17:22.000Z",
+      "summary": "",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "id": "c384b22afed9",
@@ -69,6 +1259,19 @@
       "topics": []
     },
     {
+      "id": "e6c20b20b2c9",
+      "title": "Rapidus Expands Rapidus CORE Ecosystem for Advanced Semiconductor Development and Mass Production37 total Associates across five categories: design, IP, EDA, cloud and chiplet solutions - Information",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uQ2RZSVdodzdIOVVQLVBVS2FEQmtkZFBmYXNsOWFrUUR6T1h5NDVFYlNPemZoOU5KMk9hdUJKQmFTRG9fQmRaY3dRV0loTUhVa0lXQzVZdHBIS3h1SGRuSFJmcV9Kcl9yZ3dJ?oc=5",
+      "source": "Rapidus株式会社",
+      "publishedAt": "2026-12-08T02:48:45.000Z",
+      "summary": "",
+      "topics": [
+        "design",
+        "manufacturing",
+        "packaging"
+      ]
+    },
+    {
       "id": "9f21c958cf69",
       "title": "Vaishnaw, Helberg hold talks on semiconductor cooperation",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMXVHMVlvWlVZRDl0a25YRExNRkFTMXlUWnJwcWVsTEpCNDVNbExNT1psc0dRWGNFUFY2UzFpelNGeFZjeWhkeUEyNFhCenR4bWVzYTN3STRaRlcydF84a2Q3YVlUWkpUQk9mUlAyd0M4R192VjdXRnQ0YmNKM2RadmxVY3VTZVo0cFFqYUdCYkdNLWdrY3ZMUk5ZRQ?oc=5",
@@ -78,26 +1281,26 @@
       "topics": []
     },
     {
-      "id": "19d60e2470d7",
-      "title": "Advanced Packaging, AI Chip Development Driving Merck’s Materials Innovation",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDdUVWpmSW9KdEJzVVhQeFVDaElzekhlajY2c2RDQ29fQkk2bGZQYVlJdHZxeDVjUGxhUENjbTRqQXRrX285T2RaVjdjSW1hbEVlQi01ODdnRHdvTktYdkllQjd3b0g0enZ5VFdGMEZrRzZCeXRpWTNQb3pDajdoa0xXRUtWYVA1a2FvSm5PSi1wTTljaVZkX2hSZkxBdllIdW1xQg?oc=5",
-      "source": "EE Times India",
-      "publishedAt": "2026-12-08T02:32:39.000Z",
-      "summary": "",
-      "topics": [
-        "packaging",
-        "ai"
-      ]
-    },
-    {
-      "id": "e6c20b20b2c9",
-      "title": "Rapidus Expands Rapidus CORE Ecosystem for Advanced Semiconductor Development and Mass Production",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TVGpFVjJBanNvUFBXOFpZVXo1X1RhS1M2TWxKMmlLQXAzemkxMjFTdlN2TWUtNkhEdXFZd1FmNEttOGZ2X3kxcUsycDl6Sm1KUDVOYzVhaTNQNkR2d1NyQms2bFJQdUZ5eEJ2ZGdyRQ?oc=5",
-      "source": "Rapidus株式会社",
-      "publishedAt": "2026-12-08T02:29:36.000Z",
+      "id": "e2a985c3f175",
+      "title": "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaHJTdW5pVGk3MTdOelNidWw1X0pnempQOW9ISW1TVTlCMEY0d3BTWkJoM25TMnp0a0J5ZHI5Zjh1X1BiODZHaFRONGFEd09GcUgtRDRUeTVxWFo2Yl9wNlpwcTJvSnFjTXMybDBDdWE3cWgwMWFJa2FodVZLN1VuTjczYmRLdF92OWtmU0JzTTJZZ1dETXVFSi16Tzc4c2xTajZfM3doNFhma2NHbmNhN0k0SnB0dTFRVGlwX09DbW4xemdQQkNGcDdDaERnVVdlQmZjU2xlUXZwUzJUdkdzSGxtWC1ybGdxRHM00gHwAUFVX3lxTE5MbnJYUk1DRmpSMU42b2NQODFWUXI0VmNSdGZGS3Y5c3JOM2w1eW1xQXhfUGI5VWljbWEtU3VtRWJIYU1GYW1LaExtVXNVOXJqcUREc19DWEd2eXJoRWctby1SSkJTZEc3SHlLWkF1T1VxWE5UWUN2MzM2ckxzN19vS3dLYWVRWmIwUkdsNmNGSHp0RUlfeU5ORk02S3dvcGhvSWhXRFNlbF9vMExBTkFlMTU2bUpjYnNram9JTTljWE5TMGdSMnlSc084WkZ4Q2hIVmFQWEFtQ3lZb0NHSmR1eXdlV3Y2N0xZclBxN2staA?oc=5",
+      "source": "electronics.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-08T02:27:49.000Z",
       "summary": "",
       "topics": [
         "manufacturing"
+      ]
+    },
+    {
+      "id": "309db265b9fc",
+      "title": "2028 AI Accelerator Forecast Cut 25%... 'Ability to Pay' Becomes the Investment Criterion",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4MTQ2X0F1VVZIYndpX05LT3NBNFY5VXVrRkJGMExPVmozWnJtcloxNWtJVXNqUVdZanlTeGdCRl9IWTBWX1RSNGRhNzBVZHppQlR6VEtOb1Vnb2tMR29JcXMtUXBXT1JINmZiZk1YVFJlcVJqVnc?oc=5",
+      "source": "BigGo Finance",
+      "publishedAt": "2026-12-08T02:26:00.000Z",
+      "summary": "",
+      "topics": [
+        "ai",
+        "policy"
       ]
     },
     {
@@ -112,15 +1315,24 @@
       ]
     },
     {
-      "id": "e2a985c3f175",
-      "title": "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaHJTdW5pVGk3MTdOelNidWw1X0pnempQOW9ISW1TVTlCMEY0d3BTWkJoM25TMnp0a0J5ZHI5Zjh1X1BiODZHaFRONGFEd09GcUgtRDRUeTVxWFo2Yl9wNlpwcTJvSnFjTXMybDBDdWE3cWgwMWFJa2FodVZLN1VuTjczYmRLdF92OWtmU0JzTTJZZ1dETXVFSi16Tzc4c2xTajZfM3doNFhma2NHbmNhN0k0SnB0dTFRVGlwX09DbW4xemdQQkNGcDdDaERnVVdlQmZjU2xlUXZwUzJUdkdzSGxtWC1ybGdxRHM00gHwAUFVX3lxTE5MbnJYUk1DRmpSMU42b2NQODFWUXI0VmNSdGZGS3Y5c3JOM2w1eW1xQXhfUGI5VWljbWEtU3VtRWJIYU1GYW1LaExtVXNVOXJqcUREc19DWEd2eXJoRWctby1SSkJTZEc3SHlLWkF1T1VxWE5UWUN2MzM2ckxzN19vS3dLYWVRWmIwUkdsNmNGSHp0RUlfeU5ORk02S3dvcGhvSWhXRFNlbF9vMExBTkFlMTU2bUpjYnNram9JTTljWE5TMGdSMnlSc084WkZ4Q2hIVmFQWEFtQ3lZb0NHSmR1eXdlV3Y2N0xZclBxN2staA?oc=5",
-      "source": "electronics.economictimes.indiatimes.com",
-      "publishedAt": "2026-12-08T02:22:49.000Z",
+      "id": "33c5b74044db",
+      "title": "Full TSMC town hall at College Station High School",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2ZuUndkbWtTSTYwNThsNUVua1pSWG9HX2RHbUZxalZZOGg3NVJOQmNBRE1FSktNQUxndGE2NFp3Si1WaXBMQzFtMzdXa3d5YmxYQnU0SU1qVUVOdTBEVmxMSjVpYm1aZ1JDd0prWEt2U0Vackw1V0puNzJmOTdxTXNuM29LRG8?oc=5",
+      "source": "KBTX News 3",
+      "publishedAt": "2026-12-08T02:17:00.000Z",
       "summary": "",
       "topics": [
         "manufacturing"
       ]
+    },
+    {
+      "id": "5ebdb665727b",
+      "title": "JEE aspirants, here's an engineering career option you may not have considered",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQzY2MFV5aU1wSXlWalJEVmN2MVB2amN1VFhFdElCSVlRUW1mQ25LdVBBeUtqQ0k3SEtfQU1HaTlnOVBvZjA5U202VklRcFczcjZLcmVKVmRoeG5MN2VwYmFuYWU1SnB5ek9zdGpDb3MwQ3dFVjBjaHV4Y0FlbTJueWp0VDFUbXBSTjB4NG81LWRUNFJxRWhyaEJPRHJwbDJaQmxYU2p4V1ZwTW1jcTZqbXFGV2kyb1hlNjJJOWFhRW9pY0NuYVFjZVpZQTNqajNyWmJWVFBUd1FKaUI2czBkUzltWWNWNHJFanNxVGcxc0RsdlV5S1BUTXFqbzd4d25ETl9KeNIBigJBVV95cUxOTk1adVhIMVFFcV9NZ0tSMWVEeTdjelhjU3k3MjVtUGQ4VU9wbi1xNW9ObTMwNEN5RnU5b3BnLVN2amZGSld2Yk0xS1ZKUDZSOVBpZEd1X1hWSk4yVm8wNHpFQk1FMU45NXBRYkVPR29ybWR4cDVkbzF0aTA1LWhBWE1GMHEybjQ4YmpyRDBfQVc4a2Zxc3JLWkZxSTBYeEM5YnNLaDBNVlJycUh4Znk3V1pxSUdVUTBsOW1HWWhRTC1nM3F5emwwcUpJNGRlbk9JNGtyMTBUdnVkbTJkeGJMNzBLOGhKLXdHOGUzWjlOZk4xN1NkME1NTWFZSnVXbU9DUnE1d2JsaFBNUQ?oc=5",
+      "source": "India Today",
+      "publishedAt": "2026-12-08T02:15:00.000Z",
+      "summary": "",
+      "topics": []
     },
     {
       "id": "1d05f6c64983",
@@ -159,12 +1371,23 @@
     {
       "id": "bbcdd2ded668",
       "title": "Japan and South Korea’s PCB Industries Enter a New Growth Cycle: AI, Advanced Packaging, and Substrates",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2NLemZyanlDa0FrY3FTU3NNT2t4VW9PUlh3NWdNZ3VxS3dIQ0h4Wi1tMDZXb1RhQmJaTEI2T1hzWWZRTmNqaWwwWHRoZWFSV0RRUW1nWTNpdDI3OUp1OFU3X3J2NmpWLVZuS180SmtqdFFGbGUtNUp1YTFFQllHUzN1SnhQMUpfR3hXMkxxaWY5VllVMUxJR0xENkRpWlNqaVNuU24tbEhxSFl5WmZkRFF3dEJlRktDSWlHNjByeGlWbHZEalBJX2NMc01wU2w2UEpVeEJ0LVJrWVk3bUE4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTlocHBZSnhyVkd2MVh4RE41aVZrM2ZMWFZGc1pNb25NLUhHNFpVd2tKanBsSVppbGprSFQ1TXdncllqZGJjY01udjZ2cW51NXNNUXB3cVY3YmNnb2Z6U2pGYXh5UnZZSGhwQW9CZjNVUU1MUkZRNjE2ZDVhYTZhUnpkeV8?oc=5",
       "source": "semivision",
       "publishedAt": "2026-12-08T01:44:16.000Z",
       "summary": "",
       "topics": [
         "packaging"
+      ]
+    },
+    {
+      "id": "25ab198f3365",
+      "title": "Digital Playbooks. Can India Build Its Own Semiconductor Giants? | iVP Semi’s Raja Manickam | Digital Playbooks",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRzA0ZkxnblV1dkJqd0tHanV6WXcwcmJjYVhhYmpZMVJqZUFKcGJlc1Jvb0hrdWNqT0tqRm9qVzhxMWg3Yk1LZ1pVVFFVbHo2VWJKSklENmVGZC1WUm5YNFQ5QlE0SzdYTGJjV1Q3QXQxRHo3VEhHaUNXLWNEdk9DV2hlMExlVFVSUlJGSmxsYVJDczBWQkJQb0ViY3UwbHRncHlqdXlKRFgzM3hzWDFjWkYtLWYzVzFMb1NjYUVHa1VfeGs?oc=5",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-08T01:30:00.000Z",
+      "summary": "",
+      "topics": [
+        "india"
       ]
     },
     {
@@ -199,14 +1422,23 @@
       ]
     },
     {
-      "id": "a19c0de15136",
-      "title": "Anthropic reportedly touts Claude's chip-design skills to IPO investors",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBlendwdTJ3TzRWbHhRVzBJZHlWTzVqcnVKcndjVjdmMmtCSjhydXVKNWk2VGR1RFZ2Y1hYeTdPZWtJZw?oc=5",
-      "source": "Digg",
-      "publishedAt": "2026-12-08T00:40:53.000Z",
+      "id": "9c2fe1ba21dc",
+      "title": "China's Semiconductor Push Intensifies... What Will Protect Korea's Competitive Edge?",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DNUlLSkpHRlRzSnJvOHpZWUJfd1VKODZCWFFTQUx3SzdKRlNxY1RTcHVBOGx2b2pfVVFZRlhsU2FPbWhFZHh6cm9IMEU5M3Y3UXpnd3h2ZjlmTThIS051NUl2bXA?oc=5",
+      "source": "아시아경제",
+      "publishedAt": "2026-12-08T00:27:00.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
+      "id": "b7c96b775c1e",
+      "title": "NH-Amundi Asset Management Lists 'HANARO Global AI Semiconductor Foundry TOP3+'",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zV2tiQXF5UEduMVJPLUZnMnZMeXhldGhPNkNYUzlXcW03YjA5blhEazk2TG5zbzFvQWtCVkhSX0g4ZThoVkxmenhJMWNPMUVPT1E3bWhmcEwzQ0VPa1BmRHRBaGo?oc=5",
+      "source": "아시아경제",
+      "publishedAt": "2026-12-08T00:08:30.000Z",
       "summary": "",
       "topics": [
-        "policy"
+        "manufacturing"
       ]
     },
     {
@@ -241,6 +1473,18 @@
       "topics": [
         "manufacturing",
         "packaging"
+      ]
+    },
+    {
+      "id": "19d60e2470d7",
+      "title": "Advanced Packaging, AI Chip Development Driving Merck’s Materials Innovation",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFBwQ0hFbHduS1JLaUZyNnF2NFVVeWxDLXdDU3pWYUlRQTNZZXZlaFlQa1hSYXl3eVdlNkozR2pEYUJ0TDBwUVA0WnRETF82bU9acENNZjBlWUpGVXVpX3lrQm1aREdYcW1fWEJmelAxLWpuZk1HUy03OUFCYVJjSVNWaEREa0h3Slc3dzljdWJkM1JMWmJfclVsZUxOY21F?oc=5",
+      "source": "EE Times Asia",
+      "publishedAt": "2026-12-07T23:31:20.000Z",
+      "summary": "",
+      "topics": [
+        "packaging",
+        "ai"
       ]
     },
     {
@@ -280,9 +1524,9 @@
     {
       "id": "94d8e6989129",
       "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSFlsa2paQm1mbzZhc19uXzJHWElrTndCZHFqaHZFc0taRENhY0R4R0lOZTBuOHdFZXhDRlZXaEJ6ZmhUbFVCazB3Q2JRaml5SEJJWEFxeGV5WnZJNEhGWTMwbm1VYy1UNFhRNFlmOFpvVDVtcGRPOEVYVnZJUGhfT243SUJ5Q29CaktPSmVZd3htb0w1b0RTYWR1N3BSV0NIMW45NzlwQUlfWmd6ckZQRG1mYVNVeWxrbWxFV3NDeW9fV0tCaXdUMGhVRmFLRmp2U0dJc3c1SENJQXNuSUZpVU5EbFZFYWJIa1ZJMk1wS2JfQzNIdi0yZlFhR0dLdl9GcXBxbGNhQkdhV0FRSVZKSEdrUXMzRklZMWtRQmdyTXRmNnZV?oc=5",
-      "source": "The Globe and Mail",
-      "publishedAt": "2026-12-07T22:29:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-07T22:00:02.000Z",
       "summary": "",
       "topics": [
         "ai"
@@ -400,9 +1644,9 @@
     {
       "id": "2205474f23d5",
       "title": "The Best 3 AI Chip Stocks to Buy With $1,000 Heading Into 2027",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHdMd0pDYnNRa2NGcVpGRko2MDFIUGpGZTFaZjI0T2NRdktXQmp4UUlaT19VN2x1c09kR0FFdFZZQTYtaWVSZmN2MEE1eVcxZEp3NVhXRllmS1VJbG1KcVZ0VWRBM0FYTkJvM2FXTVo1b3JIendXRUtoZDhaeldoX3NHVXFzNzVOMnVwU1pB?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-07T20:07:02.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd0xoaVR4Y1NXRk9mRUpFcHJ6dEp6NkJLSFVyQjdCQTFtalVIWTlfNUxoQzY4MzVHZkJHbHdPaHJQbjdMYU5VOEZnTE02T3Q2LXgxYVlZRnk1NmN4WTc5WVowLVFCRS15ZXNUOGRGaFBzV0xxMkRrT0xuU09sSTM5Nw?oc=5",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-07T20:07:00.000Z",
       "summary": "",
       "topics": [
         "ai"
@@ -455,6 +1699,17 @@
       "summary": "",
       "topics": [
         "ai"
+      ]
+    },
+    {
+      "id": "18a67d4df87b",
+      "title": "TSMC Adds $100B to Expand US Semiconductor Manufacturing Hub",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUNFRzRpU1pDX3ZQRE1wb0JoMmVJUGNWd3VBWDhOcEtqMThuVUdmMmE3RHJDa0lMcDhfbExQWlhuM2VfVlBhcXdHTGllQUs2TnhLdWwxZEFYS1hSVmdpRFE4NnRWRXRJYmc5My1GZWJ2V1dWMkx4NVZodDBDUWxRbFRmRS1xQk8xdUtWak5JY0ppQQ?oc=5",
+      "source": "Thomasnet",
+      "publishedAt": "2026-12-07T19:01:41.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
       ]
     },
     {
@@ -598,6 +1853,28 @@
       ]
     },
     {
+      "id": "642d2ed1004c",
+      "title": "TSMC No. 1 in odd-lot transaction value on first day of new mechanism",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YczhXdDAzMFAxeGNlYXIwMWxjcl9xX2M4eUIyQmRyb0JTNkFLREMxWFU5UDEyT1FQWUdjYjdWNExBY3BiaUh3ZXdFNUdhTUJsa0tCVV9PVzNpX1c3WHNxX3pBX19Eemd1dkx0WTR3Zkc1MDFBNXc?oc=5",
+      "source": "Taipei Times",
+      "publishedAt": "2026-12-07T16:00:00.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "702abfe75855",
+      "title": "Cadence Design Systems, Inc. (CDNS) Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50TmxNWkFDRzktNWoyZ21PQzNjU21TY0pnaFJlUTAwcmhYcDVBY3JLYnVIM0dSMnQxaDB5eUZZVGJzck05YVpPMDdNSlZHckRreUE?oc=5",
+      "source": "Yahoo! Finance Canada",
+      "publishedAt": "2026-12-07T15:59:09.000Z",
+      "summary": "",
+      "topics": [
+        "design"
+      ]
+    },
+    {
       "id": "d3d4db2297df",
       "title": "Research to Real Silicon: Technical University of Munich Advances AI Chiplet Innovation with Synopsys",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVXpjN3pIWXdPdnVyelJqWGZNTDBXd1BiT2RLYU9MRFJFRTduYWtyd0ZqUHo1ZnI4UHVQOUJfZlVqeFNFc09aa3hWSVl4Wm5GWmhTRF96aDBPYlZhcjdHTE9XdDk1Nl9CMFpYS2JzZ3AwYkVrdE5yazN4dzNnTDRkb0haNnBMZlhYRmJFZUpQU2JTODZQOGtsa1YtU0ctcEk2RFdackJmelE4d2RpU1dqenVfVmhXYzJIR1d3bXFXaGJ5akxqb2FQYTBZb0FteGxMRjk1YjdVSlc?oc=5",
@@ -656,6 +1933,17 @@
       "publishedAt": "2026-12-07T15:00:00.000Z",
       "summary": "Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or ‘opto-triacs’. They are commonly used as an isolated AC solid-state switch in applications required to control loads…",
       "topics": []
+    },
+    {
+      "id": "5fe3751663a2",
+      "title": "Inside TSMC’s US$365bn Arizona Semiconductor Campus Buildout",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUVJQY3V0dEhYSHRqMDJnSVdVUFVhVDl5WWRITW1SWHNoRlJRYkJkQ3B5WVZxNHJCV2tQdHdaWnVDM1A1aXhKczJSOHpNNUJ5REJxZWMxUWZaLXM1WGlxampzZWs5UG93VEtzaEt5NzZnVW94NW13WHdNdGJaOTdwNEJ0WlZGVFJyTy1fcTFiWWU4MWFyRklxcUo1NHl0Q09fMTVoMQ?oc=5",
+      "source": "Manufacturing Digital",
+      "publishedAt": "2026-12-07T14:42:24.000Z",
+      "summary": "",
+      "topics": [
+        "manufacturing"
+      ]
     },
     {
       "id": "0f2d459b4627",
@@ -745,15 +2033,6 @@
       ]
     },
     {
-      "id": "384f1e79dcc5",
-      "title": "Can TSM's Manufacturing Expansion Boost Its Future Growth Prospects?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkYtV3NmV2R6cUtRVXRNWGVhVmVxTVYtUzV4b3ZNRWJKd3VqcFRZQnB1RU9aQkdyRW1MM3hORVh6RDBmQXRKTWdtbW00SnN6ZE9OUlV2YnhHLVk2bzh3RVRObHVRTmhuSmZ5Y1QxV1ZQTFB5bFlCdGlZREVseGlPbTJvNVI2LWxhQjYyb2xXWFhjYkFOUXhyTkJ0d1RJd2tIV0QzaTFxQWxIazBhWmFXMWJBVE5TNVBkUzRhUDVhSFE?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-07T13:50:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
       "id": "8e7585f3f5bf",
       "title": "India Plays A Promising Role In Global Semiconductor Supply Chain: Dutch Amb.",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc2R6cEFwTG5qNnV3NElfLTdRajRyT195Z05pbGFiMlFQTzJTdWE5RFJWVEdCamFIRzNSV1BQSDUxbWpGam9Gc2ctb0p4dEJISkxfaWlPLU9yMzF4cHdxQ0xzeS1sN084RENyODBCc2dfMV91dXVvOTRCelkxMFNseTI4VGFZXzE0Tl8wUHhXeGRiNXlERkE5OWF6RVJHZ2RVSnA4RWZZdThGSS12MXlWWTU2RVN5Zm8yUk5HNmhoeDVQUQ?oc=5",
@@ -774,6 +2053,15 @@
       "topics": []
     },
     {
+      "id": "7c51d0e61976",
+      "title": "3 Top-Ranked AI Semiconductor Equipment Stocks Set to Thrive in 2027",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQTBSN0Y2blUtZzczZVp4azNUMzJjTnNzSWFEWW1NVmlWYVVhUWl3RnhON3dQUG44VEJ4RHdEZlpZZGRlX0FJQ2pFNk15dEtzaUlmczl2NXV5NldrRnUwRndSQVZpTmFUaXh1ay11QUZNcjhPZ0hRdXNlNDJmbGNsV1M1eEZSNWZoY1RFaktwZ09VQ2MxWXJMdQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-07T13:17:00.000Z",
+      "summary": "",
+      "topics": []
+    },
+    {
       "id": "048c5990dc49",
       "title": "Hoid raises $7.8M to automate AI chip optimization",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcW4yTDdsanJMREdTaTZVVXkyZ0FfbXZ0TWM5b3ZBNHplWjVrcUtVc1RIRHEwdzFmV3FSdWo0dHN1a2FSOGtjZ1Y4VlUxRk5LeE9adXNMLW9ickxkMTZxcWNWR1ZfQl9ST2tyY1Q2YlhmcDAtSjJsQUNtNU1OXzZDci1TRi1lS1Z3Qmp3?oc=5",
@@ -784,6 +2072,15 @@
         "ai",
         "policy"
       ]
+    },
+    {
+      "id": "f9400e55b078",
+      "title": "5 Stocks to Boost Your Portfolio on Robust Jump in Semiconductor Sales",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaGVLMkZMd2JzeVp4TERfMlVmWHZ0NklUbloxUVQ2TjhoT0t6ZUd3YXduRXpBeVdLT1ZYeHVFNTkyR3dSSC1xNHBIYnd4SldEQkNTN3pOdWlJU1MzYkdQVWdHdXcydjQtb0kwUk9wOVJoZ1R4b0poa25lTGFvdGFSbzNfRS0zcjBJSElDQi1RRzdXU0EzQkJTMGMxdVI?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-07T13:12:00.000Z",
+      "summary": "",
+      "topics": []
     },
     {
       "id": "76ac46d5ab5d",
@@ -829,7 +2126,7 @@
     {
       "id": "8c70a39f551c",
       "title": "AI chip financing emerges as next major funding requirement in infrastructure expansion",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSkdEeklnbnc5cjV1SE43Y2FPcXpHRmpwV3lSZnYwd3ZsUUcwU0VFZjByRElDbGdxaEtEZVV3UW80SGxqYVZFYjY0dDFBcDJONlJHMzg5T0diaFhhNjlaOTEzWXVuVk92cTZOZnl6aHgxeGtTc2tzT2pQcXg1YzBqNWN2cGFCSGlCV20zR3ZWWm1GMmZEWjhrd25oRnBuWTlmMkZyanJQcVNWajc4akZqT1dRaEd5VHE2RlAySldocFo0U0NjV3JYZlpwc3R6YmNMNElGUlNoWERfUk02MmJnRkNmWk5CeXJMMzdkQ1RKZjfSAfABQVVfeXFMUEpHRHpJZ253OXI1dUhON2NhT3F6R0ZqcFd5UmZ2MHd2bFFHMFNFRWYwckRJQ2xncWhLRGVVd1FvNEhsamFWRWI2NHQxQXAyTjZSRzM4OU9HYmhYYTY5WjkxM1l1blZPdnE2TmZ5emh4MXhrU3Nrc09qUHF4NWMwajVjdnBhQkhpQldtM0d2VlptRjJmRFo4a3duaEZwblk5ZjJGcmpyUHFTVmo3OGpGak9XUWhHeVRxNkZQMkpXaHBaNFNDY1dyWGZacHN0emJjTDRJRlJTaFhEX1JNNjJiZ0ZDZlpOQnlyTDM3ZENUSmY3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT2VpZXpZZVA5MmFrbC0wX2RhMk9KRzBWMC1LUXR6X25GNnduNkcwdkN2X2NwOVpGNmlUWjdEaUJSXzVlUG1GZ0lzcXZYWGROaFlubERFR280X0xoWTY4VmtpSmJHd3UzV2pyS1c0TDYtWnEycjBHeHRYZklBS243UDRsLVkzQ1YyVXpzSlBMMXk1U1Y5YmlfbnhNVVBPOU1pU2Rzb281UlU4azY0REh5VjBKbXB5cmJCNnZTOXNaOHh5YlZ0Nkp2WnhaWUhNQ2NyOVk4VHJOT21sQ1Z2ZHNMUzN3eUlRQk04WnFV0gHwAUFVX3lxTFBKR0R6SWdudzlyNXVITjdjYU9xekdGanBXeVJmdjB3dmxRRzBTRUVmMHJESUNsZ3FoS0RlVXdRbzRIbGphVkViNjR0MUFwMk42UkczODlPR2JoWGE2OVo5MTNZdW5WT3ZxNk5meXpoeDF4a1Nza3NPalBxeDVjMGo1Y3ZwYUJIaUJXbTNHdlZabUYyZkRaOGt3bmhGcG5ZOWYyRnJqclBxU1ZqNzhqRmpPV1FoR3lUcTZGUDJKV2hwWjRTQ2NXclhmWnBzdHpiY0w0SUZSU2hYRF9STTYyYmdGQ2ZaTkJ5ckwzN2RDVEpmNw?oc=5",
       "source": "ET CIO",
       "publishedAt": "2026-12-07T12:30:00.000Z",
       "summary": "",
@@ -872,6 +2169,17 @@
       ]
     },
     {
+      "id": "129e862af637",
+      "title": "Suvarna Innovations Signs MoU for INR 300 Crore Semiconductor Facility in Gujarat",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDVJdktIOTBoZmp5S0ZWZlp1Z1dLUzI3Wnp4djVwVU56N21UNEpCZi1xaHB6NEEzY3Z6eDlMeHhhTVpoLUFJcTRob2pVbV84UkMzbVQ3UWptMENEWGZObHVuSkM0YW16dmxSNTV3WXUtVXdUanhLVnROSTVvSXlJdmI1SlFZZFBBUVdoMUJoeER1U1MwNVk3OEtaMjVWazlwYm4zU3UzZFYyUVFRcGZXQ3IzY1cyMGNQTGhV?oc=5",
+      "source": "Energetica India Magazine",
+      "publishedAt": "2026-12-07T12:12:36.000Z",
+      "summary": "",
+      "topics": [
+        "india"
+      ]
+    },
+    {
       "id": "80ccde38a692",
       "title": "AWS announces the UK Semiconductor Accelerator to help scale semiconductor and AI hardware companies",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ua2JXS2p6NjZNYlBSM044VDJpVEgwRE05Wmx6R19HU2VMYlJBY0x4T1hCb0gtN2I4TF9hVHNieXRnbVZnVVdxVHpjQ2dLWU43TWZTMEY3ZGFaQ19PQVRtMjAxamI4c25oRkhNQUNkSVZUNlRVUHc?oc=5",
@@ -905,13 +2213,22 @@
     {
       "id": "ba21544032b6",
       "title": "AI Chip Stocks Just Had a Brutal November -- Jefferies Says the Worst May Be Over",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXJ2US1EWldRT3lkUXlmNDE4bGoyQTJhdFhBNG10cXNjbU5iRGVZQmd5ZWVLVkdPNHBYM19NN3hpQVJ2OEdjOV83MU42eUlWbTZvd1RVQnJMU1Q3d0w3X0dTZTNNOHo1bFYzbVdWUXJKaEprQnI4WHlXSUVsaFAtUnZVN3h2YTYweGhWZ0lpUno?oc=5",
-      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR1VWWEszclpvaGpIZGQ5WTItcmNKak5RQnkycXBmLUFiTk5TQ2lQY2xZSi0wN3c4RHJ5dHFudlNmY19VV0p4Y1pvVWZSaGxDYVNTNDY1aWdqMVBYOTBvbVl3eEdaRHhxMUJpTmRXbEN1eDFWVGpTWlV0ZzREYUZKOF9KbVJDQjBDdjZLVVFURjBCY2dWODRjUWNiZ0gzcjQ0WW8ycFFaSGtsZlF5VGsyQV9QWUwtR29FLXFmMnQ5V0w2NDg1SUNSZldpcGJteW9FNkpDSw?oc=5",
+      "source": "TradingView",
       "publishedAt": "2026-12-07T11:40:09.000Z",
       "summary": "",
       "topics": [
         "ai"
       ]
+    },
+    {
+      "id": "3c55d7d1a3f9",
+      "title": "UpNano Wins Six-System NanoPro Order for Semiconductor 2PP 3D Printing",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZURuODV0eHg3Z1FsYmk1R3VuSmVsbml6Rm10cWVNUE5IdXdvLVBqUV9UeEI2Wl9yWVBtb1ZEcUVVWk1CMC01LVRHOGdydG13WmdvWmNUSlgyaFcwNWJhVENwa2FfQ2xKak5rTXc0bURrT3JMTTBNa2dBV0dnOVVmbEFNcWs1NGdYeHdtUkg2a3oyVEE3bHo3MGh4VFp5SkRNQnpHdWpWbWhUQUlGTTB5TXZEeGk?oc=5",
+      "source": "3D Printing Industry",
+      "publishedAt": "2026-12-07T11:26:25.000Z",
+      "summary": "",
+      "topics": []
     },
     {
       "id": "6173d19eb8a6",
@@ -934,15 +2251,6 @@
       "topics": [
         "manufacturing"
       ]
-    },
-    {
-      "id": "3c55d7d1a3f9",
-      "title": "UpNano Wins Six-System NanoPro Order for Semiconductor 2PP 3D Printing",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZURuODV0eHg3Z1FsYmk1R3VuSmVsbml6Rm10cWVNUE5IdXdvLVBqUV9UeEI2Wl9yWVBtb1ZEcUVVWk1CMC01LVRHOGdydG13WmdvWmNUSlgyaFcwNWJhVENwa2FfQ2xKak5rTXc0bURrT3JMTTBNa2dBV0dnOVVmbEFNcWs1NGdYeHdtUkg2a3oyVEE3bHo3MGh4VFp5SkRNQnpHdWpWbWhUQUlGTTB5TXZEeGk?oc=5",
-      "source": "3D Printing Industry",
-      "publishedAt": "2026-12-07T11:23:17.000Z",
-      "summary": "",
-      "topics": []
     },
     {
       "id": "2d54de67b912",
@@ -1122,29 +2430,6 @@
       ]
     },
     {
-      "id": "8d268a842db8",
-      "title": "Gujarat's per capita income 60% above national average; export earnings carry “Gujarat's sweat”: DY CM Sanghavi",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeVNVWUhUaXRSdmY5T3hTYmN5dnVjbEx3a2dHRWVYLXJRWnpKYzJyMTBCVU5HcThnTHk1U3E2RnBBOGpmcnpfTmJRd0FFMTBCVVNEdkFXaTVaQW40dEh3c1BaUDgyd1JMMVZVX2FIbi1yU1dHMkNmQnBtUUQtY2JsOUFydm5iRlF5SlJmOVhrekJrY2ZyUW9JU09mUkhFa0t4ZUpMSk1sSWhEbHUyeS1GYzVCUk5OV3BPYTU3aklzTURDRTE3RzNWbUlsOVlfdTd2WXkyd3FBQTgzb29GeXFraVJHVk5GVkppUEVvaU5FVjNLckFZcmc?oc=5",
-      "source": "ANI News",
-      "publishedAt": "2026-12-07T09:09:00.000Z",
-      "summary": "",
-      "topics": [
-        "india",
-        "policy"
-      ]
-    },
-    {
-      "id": "129e862af637",
-      "title": "Suvarna Innovations Signs MoU for INR 300 Crore Semiconductor Facility in Gujarat",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLXBweVU5T2M4Q2dpb2VCXzJRaHhJei12dGtma2tsRXk3VEZkWkdaQWwwLXB3bzVfb2dnaVM2ekxmRnJ3Y1JYUFk3NS15OURUQmZlaENKa0pCenQ4TTNRTHgtQ1R0LUNUTXV1cy1ldVNlbW9HR2Z3NEJDMVFNT2FPN0EwRFVrNDFOX0h0TmlYcmZMZVhEY20xNDhUZmJjSTlRbm1uYjlxZE1HUzZ6RDg2cUdIVWRoZw?oc=5",
-      "source": "Energetica India Magazine",
-      "publishedAt": "2026-12-07T08:59:20.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
       "id": "d124aad24bf7",
       "title": "Researchers demonstrate AI chip with embedded STT-MRAM",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGRHWC01S01pTnFuTmdyVTRESzVTRnNJRFZmdFBZaTZ2V1duRkQ3TzRxVHlSQWIwNzU3ZFc0UFdhazlWZ0FEWlYtekNyMWpJTmtZdkQzemNPV1d1SmJvcGZzSFY2UGp3U3g0Y0ZCUGNxYVRKSnJSbFVhZGdISlVnV0xWMjhNTDBPUUtid21XRWgtZmt5ZzRGT2V0VUNlX0FvOFE?oc=5",
@@ -1188,15 +2473,6 @@
       ]
     },
     {
-      "id": "62f950f5c7d8",
-      "title": "What Happened To High-Level Synthesis?",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HMnVOS28xdkdranBjQUdzR1ZiMTNpMjBlR2ZacUVWWGpxSmJabU01LVpPV0cxX2I0NVc2RWpKRl8yanlHRDFfbWJ2el9YQ3RUTjhtMWlxME95d3l2M0l0ejd5TnVveGxIM0pNVEc4cjMyc3Z5?oc=5",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-07T08:05:25.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
       "id": "1291214a8956",
       "title": "Speculative Decoding In AI Chips",
       "url": "https://semiengineering.com/speculative-decoding-in-ai-chips/",
@@ -1205,6 +2481,17 @@
       "summary": "Maximizing throughput and efficiency in AI ICs. The post Speculative Decoding In AI Chips appeared first on Semiconductor Engineering .",
       "topics": [
         "ai"
+      ]
+    },
+    {
+      "id": "62f950f5c7d8",
+      "title": "What Happened To High-Level Synthesis?",
+      "url": "https://semiengineering.com/what-happened-to-high-level-synthesis/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-07T08:01:02.000Z",
+      "summary": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first? The post What Happened To High-Level Synthesis? appeared first on Semiconductor Engineering .",
+      "topics": [
+        "design"
       ]
     },
     {
@@ -1242,21 +2529,21 @@
       ]
     },
     {
-      "id": "10a1e94f9979",
-      "title": "Vietnam a vital link in S Korea’s semiconductor supply chain: report",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXdoR1o2bE44Y1MyZFhRTTFxcjNYSnBOWHNoSW5xMEN1NUNtWXhSRXhRTzRNZDZLZy04cFFRUFNvNmJhdnJpT09mTzA0M05iczBVLVAxRzN3ZFFRR1ZmeGd0N21Fbk9TRzg0cGp6aFlyQUs0cktvWVRvZTZPVzZPZzJuZTRka3haWlFSeG9mMjk5ODl5bWUzaGFB?oc=5",
-      "source": "Vietnam Economic Times",
-      "publishedAt": "2026-12-07T07:00:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
       "id": "3ec98e728177",
       "title": "The year in semiconductors",
       "url": "https://www.eenewseurope.com/en/the-year-in-semiconductors/",
       "source": "EE News Europe",
       "publishedAt": "2026-12-07T07:00:00.000Z",
       "summary": "2026 has seen an unprecedented doubling of the global semiconductor market. After 25% growth in 2025 to $795 billion, the latest World Semiconductor Trade Statistics (WSTS) see 130% growth to $1.8 trillion driven by the…",
+      "topics": []
+    },
+    {
+      "id": "10a1e94f9979",
+      "title": "Vietnam a vital link in S Korea’s semiconductor supply chain: report",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXdoR1o2bE44Y1MyZFhRTTFxcjNYSnBOWHNoSW5xMEN1NUNtWXhSRXhRTzRNZDZLZy04cFFRUFNvNmJhdnJpT09mTzA0M05iczBVLVAxRzN3ZFFRR1ZmeGd0N21Fbk9TRzg0cGp6aFlyQUs0cktvWVRvZTZPVzZPZzJuZTRka3haWlFSeG9mMjk5ODl5bWUzaGFB?oc=5",
+      "source": "Vietnam Economic Times",
+      "publishedAt": "2026-12-07T07:00:00.000Z",
+      "summary": "",
       "topics": []
     },
     {
@@ -1290,1295 +2577,6 @@
       "summary": "",
       "topics": [
         "design"
-      ]
-    },
-    {
-      "id": "37549d75c46a",
-      "title": "Vietnam emerges as key hub in RoK’s semiconductor supply chain",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX05mZm1xS0YzVlVRNG9QNEVpMVhfM213akFGM1ZJVU5wZ1VUQ3pHQ04yTkJnV203VGFxTktiZWpyUlZzWWlaMm5JU1NVdzgzT0l4Q1ZCTGxrSGRLR3ZHdTF6U0JBcFJzT1ZLTVZYUVFXbDEwMDl5VU9mTTI4ck1CdTdNSkstYWlGOEJRN3dSR3BYTF9aMlg1c3VXNE9iOEdaMXFhLTFkZ1E?oc=5",
-      "source": "Báo Cần Thơ",
-      "publishedAt": "2026-12-07T06:13:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "496b6427689c",
-      "title": "Jensen Huang Controversy: Zoho's Sridhar Vembu Says Focus On Semiconductor Rivalry, Not The Drama",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkF0UDVGenFyNlZvMm9ha09jNGJxdm1NVWVOdEdxVFJBRkJqa1o1UkJVSTBkbG5fRkQxYnUyQmJ5X3B6NnpaaHVNQ1B2a0kxRkg5RDNoWktMclZlNlRpNHptQjg5aTdpbnIwNEVBVlR4Z1FVNHY5Z3VUbDlJN3NfQ2s0QVRNRTBFTVkxVGtCSGhCSVN4SmFmTjFEVFJUNEwtRmh2Q1JnRVUyUVl2MVpjS1lxdG1YQVd6Mzlsc2dPQTl6blIybVJuMzNn?oc=5",
-      "source": "Mashable India",
-      "publishedAt": "2026-12-07T06:12:53.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "0fa5e9212221",
-      "title": "Nvidia's China controversy is dragging in European semiconductor industry",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEZ3SF9xXzB2SExGWXJoY0tvZXFWM3V6b1l2OWxZWVhBUmEtTlJKYk1CZ0QtbURHNzloMzdNU1pSRkdfNXVKSzdaTVR0c1B2cTFnajJibk5XX2VocFFsMXFudTQ4Rmh3U2RQZ2dBbnpVRzlaWlktY3dLY0NTdXQ1RGlTd3Bvd3B1THZMdG9UcE0xWXRlT0JXWkl1cW1QZWUxZmtWSEFvVzA3QWg3YWhqU3hfUUxwSzJaVWVvekdLSHVNZUZlel95X1dnZUJOSzVBYWpJdNIB2gFBVV95cUxNNzI5d09EMzFZRWRUbzdmam9QM1ZpM05vSWxtejJWSTNiY3NNanQwLWxmUjFBeHh1Mk12WjZLa0lLQXpzZXJDa1I1VXpNNlJuY1QxaWZFRWkyckRrVklkYzU4WnVBZlhKc25JZnlMUWZOUlVGc0hiS1Rpa0kwXzBhZDdSS0c4VDRlcUVyRkliY1VZS25JQzA3VUlDTTFINEhHNWd5bllpb3ZzVUtCenBxaTZmdnpqbFh5bHFCX3dUcEh3VV9GLVJSZzNiWEFuNjBIaGlXQnl0TWNzUQ?oc=5",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-07T05:58:55.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "cf2d05754fed",
-      "title": "South Korea's Jeonnam-Gwangju City Recruits Samsung, SK Veterans to Oversee $608 Billion Semiconductor Fab Build",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FbHhBTS1OUmpVQmtfRV9jemxjQUpscmFtUmJCajhIRFR0WjlwbTctOEVIRHZPRTBjOHVzdHo5NlZWWlp4elVxTVh2U0o1cEJMUmdBTFZnWUZadnhraERCOHhUVzZpakQ0WDN5VTNWX193Z1JSNGc?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-07T05:55:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "63d840083293",
-      "title": "TSMC Arizona Groundbreaking Draws Calls for More Wafer Capacity",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBBRk9TazMyM29VSFZvVS1tU3ZXM1Q2NUJxZDVuNXlsX3d1UzdOVWNZX3JvWWdhSDNQbVpwY0xxSF9CSU9IMlNiMHY2R2RKenp0RnZ1QUVreTA1WERvRndYYUpwUVVSVnFCUlktcDk4NTZjWm52X2lyY2QtRFI3a0lKcWl6cTV5?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-07T05:50:52.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "3a44d6ec7774",
-      "title": "Big Tech Scrambles for TSMC Wafers Amid AI Demand Fears",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDFBdWJMaXpVcklXNE1oMUFoSkxvdjZEV0JiRE4tUlhZV3pRY3BvR1NTd3FjMTNVWlZrUERZVkZYSWZKSEpSV2xkNXVDNWJqa1g3YjctQWtYWnRrZ3NRczdCT3gtVUwxVFdoeEZQOXVqNnVtUTlJWF9lYWh3clo5QXZxVHFsLUN3?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-07T05:43:17.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "ec4baa2d767b",
-      "title": "MediaTek seeks TWD45bn loan in Taiwan for AI chip expansion",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPczVVM0NqWE5QLXdrbVBKdThOQ2dDZUFsaklRNm91SGVoRUdBRDl4ZU1yd292eC05X0xDdkF3eXlPTHNqMk9BMVVvcVVYeGNWT01wLWRmaXY5YTcxa1c5NHRSRUdscmFHazhzWHRudHpxaVRRV05CSjYxVHdJb25Zc3VQUnBDaUVQQWk5VXp2RWgzZw?oc=5",
-      "source": "IntelliNews",
-      "publishedAt": "2026-12-07T05:38:05.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "a35cd89f0c33",
-      "title": "[TSMC has no spare wafer capacity; equipment shortfall caps expansion, Wei says]",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMWozN2k2cUlIMFc5LXhCQnAzUXZqYm5seFNOek9mVmxZb0d5Q1NaVDhNaHZFc0Zzc0tnOFpTUExkX1MxNlNfZXhON1l4YTVHbHVGQk1rTFMydFZCYkJuSU04T2pNaGRIOWFxcGZDSVkxVXpUNV9oT2gyQW5xUmhWOTVZUlJfVHBpMjFzN3JFd2FJbHpTbC1NV3MzVjlhSjJLSkJJaFJjdkoxTWRKVlJyTlZ6VlROWGR5NURkLV9IaFdJQXI2YnJoT3laV08tMDZYd2wzNXo2RF9JR0tkZmRqX2RzTHNJZw?oc=5",
-      "source": "Shanghai Metals Market",
-      "publishedAt": "2026-12-07T05:27:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "83eee2f698a1",
-      "title": "Gradiant Aims 98% Water Recovery With Expansion in Semiconductor, PCB, and Data Centre Industries",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGJsY3FoTlFwTFZscDUzdFo1bzkyQWJXbDJBWjdEMHNTMjVINV9hdXNXdnl6UkZxb1JweG54eUNtOWQzY1dCWkJCajhJcS1yZHlUc1N1V2Q5S3cyaEZLUVlpakl0b2JqOE0zOFE1VGRnemp4dGoxZTE0T1ZjVHhKTlh6c2pMN3htLVdxX1RfTXFuU0pBV2xDWnRaMVV0b2dneG1idE02UGZVZE9BNDlTcHNtYS1Vc2ZQaUh0V0FsZ1V2WXhaUFFCa0NiUHRUOWpNM1c5Mk1YVm4?oc=5",
-      "source": "Electronics For You BUSINESS",
-      "publishedAt": "2026-12-07T05:25:00.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "c6eaa56372ae",
-      "title": "AI chip pullback risks: the stocks most exposed to further downside",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRWg2Mld4Ny01NzNhcHUtSXIyUHdaS0wyODM4SlNaY2UwbEM4alBTcWppSmVPWi1kM3Z3aUdYcUxqdVF5VWtqanJhb2U1bTljdXJNejZDM0dMczhZRlBvZm5HRS1uektYdnlMQzhFbFNOQXVoM0RIa1hOYVpEdHZWa2RBLXZfdjd2QzVtU0lyTmxuMEtCNDVGY1pRcWpJcjI4di1oV0xpXzhhdHNud05ORXlYTEpPUGtPc3gwZG4xRjNLNmdoOTJr?oc=5",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-07T05:23:36.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "981224289359",
-      "title": "Korean chipmakers deepen ties with Japanese suppliers",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGNPYW1rbjhoUjdZclNGeWNiOU5VVVY5eGFpY20xYTB3bm93NmJrVHZKMjBrVU5KRm9MMWt1dWNQWXF6dTdUb2Jpd0llVXhObE9xazEwMkdoODF4MkdVa2NGb09HbHltcGlnci1TOHdVVm5ldTFWeGdhVmFsZ0tXVjNmampVTVljOVVmeXBUN3d3N2wtdFJVVUdra0tUNUJnTWpRLVBrSG01OUp3SEpmUUhhMlXSAbQBQVVfeXFMUFhjT2Fta244aFI3WXJTRnljYjlOVVVWOXhhaWNtMWEwd25vdzZia1R2SjIwa1VOSkZvTDFrdXVjUFlxenU3VG9iaXdJZVV4TmxPcWsxMDJHaDgxeDJHVWtjRm9PR2x5bXBpZ3ItUzh3VVZuZXUxVnhnYVZhbGdLV1YzZmpqVU1ZYzlVZnlwVDd3dzdsLXRSVVVHa2tLVDVCZ01qUS1Qa0htNTlKd0hKZlFIYTJV?oc=5",
-      "source": "The Korea Times",
-      "publishedAt": "2026-12-07T05:14:07.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "d431dedd0a09",
-      "title": "Weekly Recap: Profit falls 30% and Brazil investment and launch plans",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONERpQU5FbFZkQ2Y3ZUdrUl9pZzI0VGtoSEY3VFpHM2NCcWV2WnF2VE9FUXJYQjYzUExYRG5KZlZoSHUyVWtUVE8yYkR4QUZiYkxHNmVaalEyZmx5aGRYMy00Y1lJZEdWV0JqYVRncGlRUGJMTUU4Y2Zva0ltdXRYLUNKSV9zQzVXSXBZek9MaU1INFplbDRZeVpZd0VRNE8tQTZ2U3JpeUpteFpPXzNLOFBOWjI5QS1yTjdYalBaVDVyazIyNFYwMg?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "summary": "",
-      "topics": [
-        "policy"
-      ]
-    },
-    {
-      "id": "19023ba026bb",
-      "title": "Synopsys, Inc. (SNPS) Stock Price, News, Quote & History",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhcXpoYTQxcXZSOUU3X3dsOVlrQVFJUjNldTZ5ZUczc3MyTnpQWUhpYzF5dV90MnVGTWRwRUttWFV1VVdHdGQyUUtwRUFlajZRWWc?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "publishedAt": "2026-12-07T04:59:16.000Z",
-      "summary": "",
-      "topics": [
-        "design"
-      ]
-    },
-    {
-      "id": "074207e51544",
-      "title": "Trump demanded 50% cut of Nvidia China chip sales, Huang testifies",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVNIOHZwN3JIZ015emtoN3ZTaHVrN3lTNFY3eVhPclVvT1hiWDFuNUp6TnRUYzlYeEM4TnJtWk1VckFhN3NtbEpMbUdFck9wTFlZdzhpZzgwdWxmcVNXRXNzNGFrQ2NOWl8ydkJfMjdBZVhObTcwSmZPb05NVkIxdWIwNFlyaWFpN0RtOWFVbHRYTGQ4TGdUQ0F6UVBzVEVWdG9LQUNuWGN3ZnFpalFrdTEwWTI?oc=5",
-      "source": "Korea JoongAng Daily",
-      "publishedAt": "2026-12-07T04:31:10.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "dce54e482458",
-      "title": "Synopsys (SNPS) Q4 2026 Earnings Preview: Can AI Drive Growth Beyond the Ansys Acquisition?",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVW9FaF92SDR6TDM0NFRlN1E4Q00yUDJQTWNUWVVJcXJmZE5BVEhTZWc0RTB3QlV3ck9obHRiN1g5a0pWM0tpYXVTU2dsMnVEdTVwOXlhMTdLcjZFcHRwRmJnVGJCa0pwLUlhQ1B5eVkwYWxBeEJyZjUtMlRjZlhxb2FVSmV3YzFpcWlzLW5zYWE?oc=5",
-      "source": "MEXC",
-      "publishedAt": "2026-12-07T04:05:45.000Z",
-      "summary": "",
-      "topics": [
-        "design",
-        "policy"
-      ]
-    },
-    {
-      "id": "2e0205d5f00e",
-      "title": "Qualcomm: Extreme AI Chip Uncertainty And Margin Pressure Concerns (NASDAQ:QCOM)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXByNDB4SmVfN2ZmSnV6MU9ZX3RpNlhhaldITk5xOXo5SnpJSUJFTXBFWlQyblhiTU9MbjVrYi1NekE2Q05YYVVfOHAzaGhmeHRhYklqSk9yQVQybFlhS3diYmd3LUc0eWRSRkk1UVdvTTlyY0hONlE2M2xlSWNXWHNIXzdCLWpKVVRqbFdmWWUzdmkyZzFuYjZCenRFWjd1VE43VUFudklWYnEwTzY0NnB0TDJUUFpXalcxdA?oc=5",
-      "source": "Seeking Alpha",
-      "publishedAt": "2026-12-07T04:02:07.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "0539593e08b8",
-      "title": "IIT Bombay startup uses physics to predict when semiconductor chips may fail",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNem94US05SWNMWVFsOFRwMzU5RlE0Q1c2RXZDTFpYcUJqVTBkUFdJQjlVY2V6WGo1eXVVTmRIUUxzenRTcXhLMkV1MmZLNmljN2tsNUR0MzF5UjJ4Ymg3TXozNHpmdENVTWJzWlNJZWhwMWs1QlE2Rmc4ODRrVUZ5SUxGT1BFZzdJRGtKWTF1TkRlSU9SY2VNNXZOaGpHbGFUb001QnkxTGVocm5tdXp3Zm5vdTFIVm9XVjFOU2JwdTN1Wm53b0NqM0ViUWVlalFvTHUyWGh4WUpadGduTGZUVXpEVHA0cVhUVTRnUVVEcmFRSk3SAfMBQVVfeXFMTXpveFEtOUljTFlRbDhUcDM1OUZRNENXNkV2Q0xaWHFCalUwZFBXSUI5VWNlelhqNXl1VU5kSFFMc3p0U3F4SzJFdTJmSzZpYzdrbDVEdDMxeVIyeGJoN016MzR6ZnRDVU1ic1pTSWVocDFrNUJRNkZnODg0a1VGeUlMRk9QRWc3SURrSlkxdU5EZUlPUmNlTTV2TmhqR2xhVG9NNUJ5MUxlaHJubXV6d2Zub3UxSFZvV1YxTlNicHUzdVpud29DajNFYlFlZWpRb0x1MlhoeFlKWnRnbkxmVFV6RFRwNHFYVFU0Z1FVRHJhUUpN?oc=5",
-      "source": "India Today",
-      "publishedAt": "2026-12-07T03:35:11.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "bea12ab4c6a2",
-      "title": "S Korean AI chip startup Panmnesia names new product chief",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc3JKZHVPM0lPX2ZCb3ktUlVYVnVGNVhPR3Z0OHhwZFFBblRQZEczX0ljQkYxX3dXRENwWWx4eGkyeGVIdGpueVNxSTVRb3EtNnM4aW1xWHBQaDktVjRUMUpwamFXd3ZmZzlmRXI0a0VDeFVLMWgzWk53Q3FvTzB5cS1vM3JWdUtxZGZUSQ?oc=5",
-      "source": "Tech in Asia",
-      "publishedAt": "2026-12-07T03:28:00.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "999c7cf2c253",
-      "title": "‘Semiconductor projects hijacked to BJP-ruled States’: Telangana Minister Sridhar Babu seeks fair play in ISM 2.0",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZ19NQVh4RXh6NnFlNjd0dFRMYUFFZDQ0cHlyeVdOcC1NM2FkUFkzLUxsdFpaaWpZUzh5Q3JLSGl4UFl2UzRPYURfNGxUN3VUb21ocGJ2UVhxYm9LN2Jfd0ZfcjA4dzBueEZCWVE3U2o2ajluRzBRMGZ0TVhHZzVpeHF4amtWTmJGTldPNDdBOUtqdVNVcWJYb0ZicXUwNVcySjByLUw5R1ZPbmZhblRqanVmLUhkdGxFWGk3VWcwaTZLSVV5LWoyeXByZjg5RGtfN0c4eFZieElfaXU4WjB2T0JILWdSOTRISWFsTXhmalBrSG41bkZNc2dIWjJ0TURMX093bHRfbnh6d9IBkAJBVV95cUxOeVZmWFRFSVBZYm9tcHJNYlRiTmxrUXo2MnhkT255a19sRjFYa2VyQ0g5NlppM3dRVmlFZFFMbnpZN1NlSUl1UF9TOEpLZzVGSnFnemthbVpGQ09lTldLeTZzYzllNC03RGNzX2RmM1BkTnd5UlNiVldJTWVsT19XLWFaVW5UdTBXRzYzWjY2RlVnZXdJVUZYZGxGUTYyenZxc3kwWkNXYnhYMEphSDJvSl9oZ3V3dnh0dTM3Xy1FajBtTXBsSTU0eF9ZWEI5ZXNVVjR2NDVnWDZOcy0tT1JiTHF4cExZRWw1UURGNjAxaDVrVC1RS1JqUklhMzlsVGxvelBRYWRObTMxZWJ6TVNWUg?oc=5",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-07T03:20:15.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "7f2e84949b68",
-      "title": "Beyond chipmaking: Malaysia eyes bigger slice of semiconductor value",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUlvLUxTeFNhS2tQTFJuMEhEcHF2Zzh1eExvcFF2TmhGTHQtTTNjSDhSbVpCUG5pTEFOTTJOS0M3bFNneE4yNU93MGQ5bklDZUg1clZ3X0VFLTIxQkI3SUhYWFYzRUl1eUdfYjd0U2ZFTFhsckIwMTVhaG80enk5c2ZoN1RqZU5RZGwweTA4b0xCVTAzRjRUSC0wTVpjZmZic182ZHctNmlYOTVFNnM2SHBybWNYNC1w?oc=5",
-      "source": "KLSE Screener",
-      "publishedAt": "2026-12-07T03:11:38.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "8057c5b58dc4",
-      "title": "Global semiconductor equipment billings increased 45% YoY in Q3-2026",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcElxV0lyNjNXTTNXX1Fyd0Q5WUcxMFRualZMblRDU0g2UDQyZlg5UUJ5bVZwazFvV0dVem1BZlp3WnVEVDhPQ19KOEZxWk9oT0g2RWZnNHVrTnZzY0ZwaEVWVHBxNmpEbW5jZjFWWkJhYkZZWlktUk9UeTZJWVdjYkZoOHdob09wQ3ZCemVUblNVS2hiR0R0ZXYwUDhUYnY5U1U1Mk1QeWJ4MmdwUVBvS19qY2o5UdIBtgFBVV95cUxQcElxV0lyNjNXTTNXX1Fyd0Q5WUcxMFRualZMblRDU0g2UDQyZlg5UUJ5bVZwazFvV0dVem1BZlp3WnVEVDhPQ19KOEZxWk9oT0g2RWZnNHVrTnZzY0ZwaEVWVHBxNmpEbW5jZjFWWkJhYkZZWlktUk9UeTZJWVdjYkZoOHdob09wQ3ZCemVUblNVS2hiR0R0ZXYwUDhUYnY5U1U1Mk1QeWJ4MmdwUVBvS19qY2o5UQ?oc=5",
-      "source": "DQ",
-      "publishedAt": "2026-12-07T03:00:37.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "e18c93b8384b",
-      "title": "What TSMC's Arizona Expansion Means for America's Bid to Build a Complete Chip Ecosystem",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43bG9aNWo2MExjV3R1VE55MmQyZ0drdWFHY2ptMVhBb0FoUC1NUm5kMTNIRnpkMUJpdTV6OFpzTlpIT0l0TnRqNVJpRE4xSW01YWxkVUljSG1FRE9GTklFSmdDemlaeU0?oc=5",
-      "source": "天下雜誌",
-      "publishedAt": "2026-12-07T02:59:38.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "b761c6e09736",
-      "title": "Power equipment, data centres and semiconductor firms among India's top AI beneficiaries: Goldman Sachs",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZkNTeUxmU3dSUm4xZEc0ai1ad0RNMmk3a1dRbXZBQ2gxS19xU2s3T3h6U3pZWVpvOFotanJ4LXh5LTgxa2ZxWVZxMW42MW9ZT3l3V1B5OGY4dXZyVWxrSXFEVkhSdmpDd3o0MkdwQzBVckZSV3owU01lQVZMZDU2bms2bXZPbFBNY2JIR1FxNHptQmJ6VEtDVVhkZXIxUDgwZ1M0OHNlcXl6akxJcm5wOUE0UTNZbEFLNUtjVnpoMWo3bXpJTHJQcjNMTDVOY0VlWF82czItNUZFZGRiZllUMXlGYzdwaDk3b2lwOHA0THZlU0d1OWQ3NVZnSk3SAYICQVVfeXFMTk4wa1ZZZkgwMkZNS1JFRGFHLUluZTlhcnZRS3pvNzlCLWpvNGEydXoyTm5mdk9BODB0bzF3T3p5dGg3dy1nZkZ0NnUyTHlKZHdaX3M0bG5JYUtuUmlwYmh5UVp3OFFLcEVXdURLd1o4M3ljUnc5MkR3Vkp0dTYyQ1RwdmIteTU0QzV1ZUhQVW4wMTNXSjZlOXpHWWVrTjJmMzBackc5R0p4Yk1wazZzb1N1aUFBenZDa3hLOW5nVEk3RUE5cEFuY3lIYjI5UTFid1RhbXo4VzVYdDBPMzV3REsxbEFXV0EtN0E4WGpMbVpBbU0tbzNmU3lseUhsclB0TEVR?oc=5",
-      "source": "ET Telecom",
-      "publishedAt": "2026-12-07T02:34:36.000Z",
-      "summary": "",
-      "topics": [
-        "india",
-        "ai"
-      ]
-    },
-    {
-      "id": "58946e32e2aa",
-      "title": "Russia develops domestic AI chip to rival Nvidia’s Jetson Orin",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjBSSDZ6dDNNY3d4dnU5a0wzd3R6TjZSZElGbzg0QTIyaGNaS3ZROGEwYWFyYU4tVkxPd3k1cWVxZUpCbjZWTjFSS2pyRDRyRm41UkZkUjZNaFZiWi00NWtOMW45bGEwLWNNSVF6ZDJuTmxCbmZwblhHS25xMTZONnVQc0Nya2dVazZNZGtyekZFVUozR3VaVURrVEQwb3pGMmc?oc=5",
-      "source": "Communications Today",
-      "publishedAt": "2026-12-07T02:16:24.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "28d3da96e17e",
-      "title": "Samsung Electronics Creates Memory Logic Development Team, Betting on Custom HBM and zHBM",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fNVc4aXJzU2tJdDQ4TWJvV0ZvZFp2VFdsRFRfTlc3XzBRdVRlTGxIV2tlM2Q0eGNmcVFGLXo4Q0ZBQVcxWUNCUjQ3TWhsSGFiSFN4amxldDFkbXdwQ1hUMVMwTXlRN2dXcmdsSm9xd1Ficm51NXc?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-07T02:06:00.000Z",
-      "summary": "",
-      "topics": [
-        "packaging"
-      ]
-    },
-    {
-      "id": "f46135579340",
-      "title": "TSMC Breaks Ground on Fifth Semiconductor Facility in Arizona Campus",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmF5b19PdENnbXJ3U0ZiZDBEbEFzcjA4Qk53eGZ1YVlndkJGWnpoN0w0MnBydkN6ZFQtWHNlUm1UVkV0TnhURVg3Rk0tYi1URjlMenlGNXZUM0ZTZzJ1MTZ3eDZ4Ty0xQTluTHNhUld5NjQzUUpaVl9sYktRRU8xTW02R1NWaFNlUFBpMzZJVFlLak5URENjcjFOZUVVV3h2VlFuVVpFOGdzdkNxbDJHUjJQSDFFRDgzeXl0bjhB?oc=5",
-      "source": "marketscreener.com",
-      "publishedAt": "2026-12-07T02:00:12.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "292315df5df1",
-      "title": "Suvarna Innovations to set up copper-alloy leadframe manufacturing facility for chip packaging",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWEdaUXFiVkkzZzlCSk0tR2piVl9sU25INXVjQmtqYy1weFliNEtmZWxGRjF6QnRJVF9UcFVzUE4tTzFaR2V0ZlAyeGxISU1OM2otRFhrVkNVbFN3d19MQkVCd1F2TTVHYzJ6Q2s3TmtWVklhTTFsRHlEVGtrUjNVYkpXSGVrWFg1b2ZnWDRWZ1hQRXV6aTdMUG5jS2o2X1NLRTlCb2VlY3ZzM1FOcjdIWTF5Z2Z2WnhvWXN3NW53ZTNMLU1SbHEyZ0dpQkpwVVQxYkZTbkNoTWF2Y2s3QzdNcVFtcHBOS1hodkh2aHlhWGNLY3RC0gH6AUFVX3lxTE5GaEhmOW15UUtYZWFkOVVWMkc3MmhsQW9ta1lBeDd1U0dTcFl0TXFaQ256N2l4ZU9RcFlVY3pnQmhYWGMwekZpeFl5Vmt1SFZpUl90eWY2X2ZZQUt2RGNhMnVRZnE1T0VOUzBCZGVkaU13bmRTbmFxb2RsN19MREVpUkpXS0tnZENMcTlkUkdlUVFOcHBDNlVoQzRsQW1tWVVScnd0RzRUNTZiaEh2STFxc3lxSy1hc3FkM2hNSzBnMDlUU0VrT2JrMFpjaDJMb1E1TXBoNkxfdjBDTUE4cDNNb2xURHVVMThsLWk1cHktQ2pGTGdhWUU1SXc?oc=5",
-      "source": "ET Telecom",
-      "publishedAt": "2026-12-07T01:55:44.000Z",
-      "summary": "",
-      "topics": [
-        "packaging"
-      ]
-    },
-    {
-      "id": "52a1b7392b7a",
-      "title": "Groundbreaking for Taiwan Semiconductor’s (TSM.US) Arizona wafer fab expansion took place last Friday, with attendees including Tim Cook and Lisa Su.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzBlQm5CcVNXNVl2Y1U5VTBVYTRnMjBEOEhuOUlIRkM3dWZoR3MtUGdxbm54ZU8tTzRpYmQ2NzNUOTVoLVBVekNXWEJRUlo0R2xFdFlVUUR6NGlEMUEwUktfSWVjTUVkeVhhMGpnLVJCVFN5X25qQmRTeGpIUjYzVzUwa2hQRUk3dXYzNHhYcXZwdVZIbzJOUXg4QVJJV0tIc0dSeXNoTU1iRm9ZZ0lYV3MwSVlDdWt5MGc?oc=5",
-      "source": "富途牛牛",
-      "publishedAt": "2026-12-07T01:43:53.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "e89a42a43120",
-      "title": "What TSMC Bulls Got Right",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaWdQWlRNZVNBNm44Ri14eGVNTllPVzV1MEtlRkpYX2JoblFud0dtZExIU0JhTFUzWTh0RlBvc19fT0pnUXBOUHJ4emlaS01JSVNRWGxFTVNKdTE2Smt2UXduNXVJeC1yZnRBQUJNUnY4S0hXR0ZqeXIyUWkyVDVEQTRaN25TN0tYZFMwWnRfRWNPeDR4OGctVHB3WTlaZ0xuQkNidWlSQWNxVkczV1kwRklaa0hNaE1TY0F0NG91SFBFQ3NSZ0lqd9IBzgFBVV95cUxPNjAzQl9ydzNvMThHVmNBZW1iVU1IRi1uUEdwQ3FxN3I4TTE0WlVpUFFrMm1DSDBxVTJrYUNzWXM1UXVGVDFadEZ0X09hbEtfZlJxNFZNMWcwVFRmaTVrMUpFZGRjem8tSlQwSDZWcTZwVk5fajVCblNia0FIQUNOdHE4U3VjYUg3RFVsVlQ0ZGtiUVN2Y3RMdzRqcUVRUHFzMUtkNHl2d2JVMkkzX2REZWQwMVVvYTZhLXV5MlZuNmVBSUVSNU1iZjhZMkp1QQ?oc=5",
-      "source": "Simply Wall St",
-      "publishedAt": "2026-12-07T01:10:49.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "3bd746f2ae45",
-      "title": "Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkY2bVVFNTRtRTVfTF9UZktZN0FrRk5uQ0M4MWdyTXp2Y0JHd253VkhpTWxLNmNleXpMNEY4VGpORkdDZWdPQ08xUHhVTklrWjIwX3A4WksxZk5pcS02OHlyR2QxaGJXamtyaWlsaWdhOE1uYXVWWkVJbHpLN1JJYkRHc0Vua2NuckRJZUZXb2tfelo2MWd3NUhwSjJTOVU?oc=5",
-      "source": "digitimes",
-      "publishedAt": "2026-12-07T00:59:41.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "853a3a5357a3",
-      "title": "Weekly news roundup: AI demand reshapes chip design, memory supply chains and manufacturing as US-China tech tensions deepen",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYy1yNkZTYjJoRk9sbGZKOEhzRmpuamtQRGRsenpaS19JcWlZWURDU2NjaHd4S3hJR1I0b3YwSTdGdXBRZE9FOWJBM2VXallqT2JxWDFla2YwRFpjZlFKdkVPU0ZuRG5YeWN1UDE2Yk11VUI0eGh1aXpDR2tuN25pLVR5c1RoS3hiZWZOZUwxUVB0dw?oc=5",
-      "source": "digitimes",
-      "publishedAt": "2026-12-07T00:49:08.000Z",
-      "summary": "",
-      "topics": [
-        "design",
-        "packaging"
-      ]
-    },
-    {
-      "id": "596b41ccc47c",
-      "title": "What Taiwan Can Teach America About Building a Chip Industry",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdG1zRVB4SzJkZEJJbVV4cXFiNVdCUTJiZlNDRU5Hbnh6Q2w0N19UU2Y0U1hVT3NWMGxaME5mR1BrN1puYkFpVXdmQlpKQ2ZOUk5YZmhrVVIwbGprRzRTX0FSS0U3aWpPbjNzTVF3UjlnUFFGcWQwYmwtZnpHVEc0aDZsMk55UQ?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "2026-12-07T00:46:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "8e049a874ef2",
-      "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRUsxV1doV1R2VldMemtDa0NsaUcwR1VHMVBJVzBPcUl0SURyOGRMLXNIR0doZjZuQWhVdzR2X1kwWmkyYlRfR085X1pobmxZU3N0d3FBdV9UTms?oc=5",
-      "source": "BBC",
-      "publishedAt": "2026-12-07T00:28:13.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "fe9ea448b674",
-      "title": "TSMC chief flags wafer shortage as company adds 100 billion dollars to US investments",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa1RuYm5KZ3llVzloYlJGSDJBQXVWNERMdUtpdEJDV20tcHRTcXFCTngwR3lJN09aN1RLZmdRX0N4STdEYS1vLXdsc1RHYzZxVmZiUHV5NXdFaHM5anNtTXpUVlVDWGw3dVczWHRFazZRWERNdGRzQS1Sa0VMMml6RzU0dm1ueHRhdllEMEwwQmg1WG5wRVBrNkphNEVMMy1aSTc3TUdRUzUyQ293TmlKTTI4YmFuLVk4R0tzM3ZOVzlHZFpHVVJlTUthMmdFUdIBzgFBVV95cUxOa1RuYm5KZ3llVzloYlJGSDJBQXVWNERMdUtpdEJDV20tcHRTcXFCTngwR3lJN09aN1RLZmdRX0N4STdEYS1vLXdsc1RHYzZxVmZiUHV5NXdFaHM5anNtTXpUVlVDWGw3dVczWHRFazZRWERNdGRzQS1Sa0VMMml6RzU0dm1ueHRhdllEMEwwQmg1WG5wRVBrNkphNEVMMy1aSTc3TUdRUzUyQ293TmlKTTI4YmFuLVk4R0tzM3ZOVzlHZFpHVVJlTUthMmdFUQ?oc=5",
-      "source": "TechGig",
-      "publishedAt": "2026-12-07T00:25:30.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "bc813e8589bf",
-      "title": "Nanoveu (ASX:NVU): Chip Design Group Opens New Doors for Clients With ECS-Studio",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2dreUdlaXctVW1XbVRJanAtN0dyZnM4ZzNfN05ET1M1SUt2S01DSWhiUS14UXAzR25lYXRNYWp6VkEtczFndFROTnZ6RzBtTXIycll2a2g3c25pSzJQWXNXQkQ2RHJfaFVjc1h5NHVMeVVKdlpjOW5yeklsQUJVaXMyVUR3QWNOckdieE5weVRfMDduZXdaMmdmd0cyR1c4Uk9jWWFxN2lrSFB5M01oZ2JfYk9HU2NQMGF5bWNIR2ZtTzQyWUEyMEtYUjlVR2Rf?oc=5",
-      "source": "Kalkine Media",
-      "publishedAt": "2026-12-06T23:39:00.000Z",
-      "summary": "",
-      "topics": [
-        "design"
-      ]
-    },
-    {
-      "id": "d84183cec8b2",
-      "title": "Assam Cabinet Approves Semiconductor Policy, Clears ₹315 Crore Investments In Tinsukia And Kamrup",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG96Q3VYdEtRblhDUklNU3VIREhHUElYZFJlRU1oTDZaeVNyQlVYdlJ4b1VrVnBuMU85cGtrMG1UdUlpTU1PakpoQnVLNDJUaUZNSmQ0eENBdDNJWkx4bHd1V3c4enI2cThNT0o0bURwOU1PWjBES2JQTnJfWnZ1MXZDSzNSNFpSUFRmMlBLb0dtNDg1N3BITkVtZG1ONmdjaUMzVm1TUHBxRWNObldIWnZ2QWdGVGFwRTFyLThONklrcnRBdWRONjhLbEk?oc=5",
-      "source": "G Plus News",
-      "publishedAt": "2026-12-06T22:01:20.000Z",
-      "summary": "",
-      "topics": [
-        "india",
-        "policy"
-      ]
-    },
-    {
-      "id": "ae0c36b59964",
-      "title": "Last mile of the chip: Why OSAT could be India’s fastest route into semiconductors?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTFtZnBmb3BfOG1XUXN1UWRwMzZhX3k0ZVE0RGlyTVh0bHRXSjlwcHRZbG1WTEp5Sk5xRUxsU1lMV3FiMnBqblBQV1ROaWg0OU5oSk5rVkNTMlZfVUs0YTZKa3U2Tng0NXFJY3lkT21ERUZlelpMT2pBdmJOS0RnZE1ZTWh0Y0pHTm91elVXbU5MdG9sa3J0WWZNNFZTU1ZyOXJkcmhFNEs0SUNGWGh2WVczZjMwMHluUElveTFrZWhENzV3UEc00gHHAUFVX3lxTE5xMW1mcGZvcF84bVdRc3VRZHAzNmFfeTRlUTREaXJNWHRsdFdKOXBwdFlsbVZMSnlKTnFFTGxTWUxXcWIycGpuUFBXVE5paDQ5TmhKTmtWQ1MyVl9VSzRhNkprdTZOeDQ1cUljeWRPbURFRmV6WkxPakF2Yk5LRGdkTVlNaHRjSkdOb3V6VVdtTkx0b2xrcnRZZk00VlNTVnI5cmRyaEU0SzRJQ0ZYaHZZVzNmMzAweW5QSW95MWtlaEQ3NXdQRzQ?oc=5",
-      "source": "DQ",
-      "publishedAt": "2026-12-06T22:00:37.000Z",
-      "summary": "",
-      "topics": [
-        "india",
-        "packaging"
-      ]
-    },
-    {
-      "id": "811e7262ff56",
-      "title": "TSMC and SK Hynix Seek to Reduce Their Dependence on Nvidia",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYk94ZGlQMnRZSjJacWhLa3A0UGViMVlqb1JQclNMRWNLdE1TSEdWN1RGamVUNGk0Tmlvb3Z4czdyX1RNWXhzRWl6eXgzZzZ6Y09YS3N0MGNQTDlvM3dPOXpIV1g0Ykc5WGt1N1JtcnVlcHR2dVg5OWFpYzF4YjB2VXZCb3Rrd1BsY1FzUndOY0E?oc=5",
-      "source": "Coinpaper",
-      "publishedAt": "2026-12-06T20:56:34.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "packaging",
-        "ai"
-      ]
-    },
-    {
-      "id": "5e5fbc865f7c",
-      "title": "Synopsys targets imply 13% growth for Dec. 8 report; stock is below Nvidia’s entry price",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkNWdlV3SnlKU3B6THFnZWRKUXY3WVdMNDJLd2tCdjRYNWdlbVoyN0pYWVZpZjRUUDVsV1N6Y2pTSUJaVnVvdzFZY1F6Y3VWcmtaQ0NtUk9Ja3AyVkowMW45U2J1OUlhV1pHNEFTbndCVWk4X0huMVA0a1k3elRUOEJBNDlTUVM2ZW1SUU5adE5rQnRWcXU0?oc=5",
-      "source": "Techi",
-      "publishedAt": "2026-12-06T18:36:06.000Z",
-      "summary": "",
-      "topics": [
-        "design",
-        "ai"
-      ]
-    },
-    {
-      "id": "d0d125b3e140",
-      "title": "CEO Interview with Cameron Khorsandi of Bucket Labs",
-      "url": "https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/",
-      "source": "SemiWiki",
-      "publishedAt": "2026-12-06T18:00:00.000Z",
-      "summary": "Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first step of the semiconductor supply chain. He has spent nearly a decade in enterprise software and AI, most…",
-      "topics": []
-    },
-    {
-      "id": "5712da0691f7",
-      "title": "Big Tech Battles for TSMC Wafers Amid AI Demand Fears",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeDFBdWJMaXpVcklXNE1oMUFoSkxvdjZEV0JiRE4tUlhZV3pRY3BvR1NTd3FjMTNVWlZrUERZVkZYSWZKSEpSV2xkNXVDNWJqa1g3YjctQWtYWnRrZ3NRczdCT3gtVUwxVFdoeEZQOXVqNnVtUTlJWF9lYWh3clo5QXZxVHFsLUN3?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-06T17:06:01.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "edfe7aa7cc4a",
-      "title": "Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package",
-      "url": "https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/",
-      "source": "SemiWiki",
-      "publishedAt": "2026-12-06T16:00:26.000Z",
-      "summary": "Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class, a format designed to fit multiple processors and stacks of high-bandwidth memory into a single assembly. Intel…",
-      "topics": [
-        "manufacturing",
-        "packaging",
-        "ai"
-      ]
-    },
-    {
-      "id": "95cbb96b2697",
-      "title": "TSMC expansion would not ease the US’ reliance on Taiwan: academic",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05UERNenlUejBJcFk0Sno0SU1TaUplWHdfcGIxbW9TUmZsOEctdVZFZS1jcF8xQklmOThzb3Z6dGp1dTVBMXlSc19tZUEwX21UU3h5YlpPaXN0QTdaYzJua0NFTUVkVU9yb2kxU3NLcDhOMmNybXc?oc=5",
-      "source": "Taipei Times",
-      "publishedAt": "2026-12-06T16:00:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "a50554c39c70",
-      "title": "Arm Holdings’ New AI Chip Brings a Margin Test for Jim Cramer’s Pick",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlFLVWx0V1ViWGJURGtHY3ZEb3NWMGdwVmZ5NzdXX3o4NmM3cTdKaklWdXRXV0hZejhyRWEweDQxS1FIUzF4YXB0UnhRUnN6WHJ0eTk5Y0JsX2FzT29ScDBsVnlWbTFhbHRwQXFWSGRPRGtXQ2Q4Y2x4eE1Zc3hubWhPak5CTTNKc1Q4NEVCbzZZUjdpYnc?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-06T15:56:25.000Z",
-      "summary": "",
-      "topics": [
-        "design",
-        "ai"
-      ]
-    },
-    {
-      "id": "5b2e293d68bf",
-      "title": "Physicists make a supersolid from excitons in a semiconductor chip",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV2hxV3pnVjFRZzNtVm0zYVQ5LVBseUM3NzA2TGNLSldkY2Y3SmY4UW80VmkzdmJpRmFmc0F6QjNVcktGY0FnT0t6ZnJLOV9ramwtcU1DNzBmRV8wQUVqR2pseUpIWXlBX21aVVNLYUVSYXpvRnJJamdTQmw4SnVvaWNJcDN3aFlVX0VpUE9nQk4?oc=5",
-      "source": "MLQ.ai",
-      "publishedAt": "2026-12-06T14:27:06.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "78b90da9d88b",
-      "title": "Broadcom expects AI chip revenue to reach $230 billion in fiscal 2028",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbnRyQms1Z1dBeUdIY0puS01XZkgtOXF3WGFGNHRzRHFPVWhuV0VfWW4wcHVad1p1ZVdDZ2s0cEVSaUNEMlV6VmFPQkw4a1BJeDAtYncwWGNoUF9aWU5LWkswOVhNWVhyOTJraExCWXZQTy1ibE15Y01wTXdwQ21YOEdBSXpweWExZjRKWXdqYlhzbEVreklDc2dPSQ?oc=5",
-      "source": "PrimeXBT",
-      "publishedAt": "2026-12-06T14:01:56.000Z",
-      "summary": "",
-      "topics": [
-        "ai",
-        "policy"
-      ]
-    },
-    {
-      "id": "332e2f19be73",
-      "title": "CEO Interview with Niroj Sri of Helppli",
-      "url": "https://semiwiki.com/ceo-interviews/376916-ceo-interview-with-niroj-sri-of-helppli/",
-      "source": "SemiWiki",
-      "publishedAt": "2026-12-06T14:00:28.000Z",
-      "summary": "Niroj Sri is the Founder & CEO of Helppli and HelppliX, which ranked number 23 on the AFR’s 2026 Fast Starters list. Its HelppliX platform builds AI agents and growth tools for businesses in Australia, New Zealand and…",
-      "topics": []
-    },
-    {
-      "id": "0388f69b4919",
-      "title": "Trump Sees America Regaining Tech Dominance With The New US$365 Billion TSMC Arizona Facility",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdzhnWlFkM1pIQ2hoOWNfeWtCVFRGcHZPMjNZX095dXZ3X3dCamc5dnN1RnpNZ0hGMjdLWF81MnU0VzIxUFVXdTl3cnBFNXA1RXNrWFRha1I5cjF0NGdPaUZSeENnOWl1OXQ0Z1k4NWdPeG9kbXJ1eGJYckg3WGZrZDZ0RWs2bnQwYkY1YzVvWkN2eHoyNEJOLWdSMVdWVk1LOURaRGg1NUYybnRvN0U3M1IzM2xNN0JxcWNTQXlQc2xZRmlmVWotVVgxWDlFb1ZMNUVZ?oc=5",
-      "source": "BusinessToday Malaysia",
-      "publishedAt": "2026-12-06T13:26:57.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "6695ac2e5fed",
-      "title": "Tata Electronics in Talks to Raise $2 Billion for Expansion",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbTRmY2lyUWhPVm4tR2V5YmxfTkFvUmRWOE9MNENiMFNDTzROOUtCaXdGd05mdTBBcmxyNXhtRGJOSGZ0WDBWeE1BRkJwTExockx6ZkdLa0NOX1Y4VDk1d180d3NEV0oxNExRanJlbmY2LXNKTHl6c2QwMUVzbEVjUWtZRmZWWWI1WVdSQTV1Q3lUYmNaVnc?oc=5",
-      "source": "Golden Dream Infratech Pvt LTD.",
-      "publishedAt": "2026-12-06T11:34:25.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "a7321890d6a3",
-      "title": "TSMC expansion won't ease U.S. reliance on Taiwan during Trump term: Scholar",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WZnVFYXFkSU4wd2JvSm8xNklyakNvY0NrNF9OUHd3REJFUVllbXZsY2t1WDR5dkw5UWJhOFlSVXdrMXhpbmIzMzh0RXhiTS03dGI3ZDhTYw?oc=5",
-      "source": "Focus Taiwan",
-      "publishedAt": "2026-12-06T09:58:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "cad32d7b1412",
-      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-06T08:50:02.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "8c267eb68508",
-      "title": "PM Modi's '2026 Wrapped': 7.9% GDP growth, zero Naxal-hit districts, nuclear milestone and sporting triump",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVExjZzd5eVdQajUwRnQ2al9wTTdnTjZPbG5fNHVYbHl3R2Z5Q20xNmFoMW5hM21mMHhLUmx2ZHNZXzdPZURuVnVnb2pnY0NDNWppR28xZWxDSWJNeGRqcEpTSndEZ0NraVJQMkV0TnB3VUVCa19aWWM1cG51Zi0xWlh5eUNoNWIzX3RqRmN4dnBfQ3ExT3psb2RadVV3dHlmU3RIYVdyaUpiR21ZTTRqR1IyLXlPRE9GbVRsMnRXWGdURXlaSXE5MVlmYlVUR0U5dTJoTG5KQUdEWHlWY3NkYi0zRjFpeU5fNXl1QkhTV0c2NXZMMDltanN2UWJVdDc5dkpEOWJvOXVhTi1UVzUzbWlwNGZVZ9IBmwJBVV95cUxOeVIyRkQxamhhSUJFWXBFRkJsb2ZxMTRUd2ZrV2h6TUV5ZW9tWjFtTXR1eDE4Z1VETzlXUWU5QVJmOWRsMEw3ZlFjWjNhSTRYYVk2d3pYTm53TzRQVk9rMXRoWFlVMHlCVjM2VHBMeE81UV9ZNHF5U3YzdUo4NGJHelBoamZQaEFrRUFEaGJjS3NpdUZZbjBUWW9MZmlxTElHNWdkbXplWElpNVJnSmpXdlJzSFAzWGdLV3hyM0hReU5UYTE4LW1hM21mUFdnWGNXVWl4YXVLQjNmR0pkWlBZQVl6UU5TcU5jeE9pZ2FGakdPTnpkbEFvRE14clRaYjVaTVBtX2xoME5VWExIblJPN25kUFNKekQ5c2I0?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-06T08:47:57.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "6f5cb1d5cac1",
-      "title": "Applications for 9,666 Homes Nationwide ... Large Complex in Yongin Semiconductor Industrial Complex Draws Attention",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15WDE3M3l4aWJYN21jQUlkWUpjamtYN1ZTUHhYTGxSdEdrbEM5SW5teENTSHlvRjNpX0tLVmF2bmNmNkZDZ042RFhHNlRWUXVSbDFKUjV3?oc=5",
-      "source": "매일경제",
-      "publishedAt": "2026-12-06T08:26:05.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "6a6f6e38dfb6",
-      "title": "Everything you need to know about TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VUW82NEVyZ2xqZ2NZUy0tZ3JDdGNTU3p6U3JjakRER2Rrc1ZEZ3c3SG5XMmcwSlVwSlVrN3BmNXN6Y293QzF1VE1qc1oyQm5H?oc=5",
-      "source": "أراجيك - Arageek",
-      "publishedAt": "2026-12-06T08:00:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "e358193f481f",
-      "title": "SK hynix Posts Quantum Leap in Global Exports on High-Performance HBM",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55aklSRHBOYTFTUnBWV3NMMVNaSTZ0R09fckNubmxuY3NVcG5xVkI0OTZlbDgxMDJIbjQtX1BiM2piSllFcGh0TjE0akNOMDZydGFVR2lGbnpDUWIt?oc=5",
-      "source": "매일경제",
-      "publishedAt": "2026-12-06T07:14:51.000Z",
-      "summary": "",
-      "topics": [
-        "packaging"
-      ]
-    },
-    {
-      "id": "cfbec18c6b29",
-      "title": "Global Semiconductor Industry Faces New Challenges as AI Chip Demand Reshapes Supply Chains",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU1ZnT0xTZ1FKUnctcG1STXY1V05ObVZpTmhSSFEtU2tlTmFUN3pPY1B3bUJEX0xMb1A3WnhLR2pQMzc3TDBwNW9JdkdPcDdERGQ4aGZPSkZNYWNrS21WZFRJX1R0SjIyamxyclZtSWNaZU0yUWV5SmFUUWdWQ1dsNzlrdHJmVDd1eThwVEN0bWdsa3dXZDBWS3BHTncyS09xN19zN2FLQWJ1amZnZExjaGVONktKTm9EUmcw?oc=5",
-      "source": "Bold News",
-      "publishedAt": "2026-12-06T07:03:56.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "a8c645ff2a9b",
-      "title": "U.S. Tech CEOs Demand More Wafers at TSMC Arizona Groundbreaking",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBBRk9TazMyM29VSFZvVS1tU3ZXM1Q2NUJxZDVuNXlsX3d1UzdOVWNZX3JvWWdhSDNQbVpwY0xxSF9CSU9IMlNiMHY2R2RKenp0RnZ1QUVreTA1WERvRndYYUpwUVVSVnFCUlktcDk4NTZjWm52X2lyY2QtRFI3a0lKcWl6cTV5?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-06T06:27:15.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "9b238cf4645b",
-      "title": "Cadence Design Systems Sees AI Chip R&D Fueling Growth, Even if Data Center Spending Slows",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNci1USjczSXk3ZTlPdkloMXBFLVFfYjhHVnYzcWl6NVljRDZJYi1jLUQzZ3Ntd0NpRG5uUHRkcDA4WXZkMVlNcjNmTFg4RklzWExoOVhMZGpFeUVWLU9raDZfR1VtV04ydGRfY2g4bWFIYUJfYU9ZTkpMSFk5RGU0aGZmaDdDZURDS3AyNHlJRks0c241S05ybE9UaER2SzZmMTZUR2FVX1FUOFZQV3FhMUE5ckhlUmlqZnJEWVp2MWkzdjV4Y1lzWEYzbGtFZ1pBM2NWdW03RkFXcTRUS1RYWWdKNEE?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-06T06:12:00.000Z",
-      "summary": "",
-      "topics": [
-        "design",
-        "ai"
-      ]
-    },
-    {
-      "id": "b16f816a1314",
-      "title": "Fujifilm Completes New Semiconductor Materials Plant In Hsinchu Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQURoZ0NlVVJwQW96M3pweHBHSm84UWZVZ3FrZWthRHh1dTJzMUZfaGZXSG5ZYm43VDhzLTVvZkhzYmxNdFZqODFSVE9RU1JzRDhDakloSkZ2cDExcWN2SXlLMF9Ib1RSOHNZTTdKUlNqREFqc3o2U2F1UnZOcjBiRXRONXNDOHVsUHpkQUVEOVRXT3g1MDI3ZXVSTk42cnhmQXZoZ0Y4U18?oc=5",
-      "source": "The Daily Scrum News",
-      "publishedAt": "2026-12-06T06:09:04.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "604dffadcf4b",
-      "title": "Fujifilm completes advanced semiconductor materials plant in Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFkybmtqRUF2czB5djZOcDhYU1N4ZjJvVHQ4UExtZFpjZFRXMURlY0JjMWdfN1R6QXViRC1DX2VlYkh1dE5LSGdsd3NIdTR0ZWN4S0RBeWNaVzI5Rk8tSjdzTGN1b19FZ3d3TUw2UjZpakRiZXdMOFZsYm91emtjMWdPWHVxa244dnJPZlV4OXkxemY5bThiNWRSZ2VqNmpjaWxQS3NtTEd4MUlEaXFicTlNSkh2UUlvb2ZJbjJDSdIBxgFBVV95cUxPbUdvYjZSMHlFS2VGSTB1WGt3QzJEeG1RbzB6VXdfdkFlRW45cnZNWnNxQWp5RDd4UTQzOTJ0cjAxUHMxQVJiZmhSUXZsRldTc3VOQldXcDF2NEI3d2k3dUZObU00YkFqLWtRaHFjam5BVGVaUzFKbGtsSTlQZ1I3NHJ3OTFqVXUwS0VpRXpCclBPbW5HRmtmTHBwWU01VzNwa0RUUFE1VU9PY3dqaG5hNzZYdlBncXhTZ1U0cmdzcFE0ZE9qeUE?oc=5",
-      "source": "Indian Chemical News",
-      "publishedAt": "2026-12-06T04:34:28.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "2d1763340ef3",
-      "title": "Veolia rolls out 23,500-tonne solvent regeneration facility in Taiwan to bolster semiconductor supply chains",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMDNSMDRnWUU4ZmV0M2IwMlp5c2hLRkZhWGg0V1h0Vm5OUnpZbkw3SFhoTmNUQVZ6bWJyUnJDNHB1UFBZbGxCSnM1TDg5NnlKUURDLVVJZ0lyWGhEdlU2alB5c0ZtMnFmcUdhdUxuZDRIY3hJOXRzaW5SVmlNTGtiZ2pXWUE0VDZxQS1kbHRnRTRIcHBtUloxX0dvOHh4RW5QZzRfRmhJdU1KdVdoNE9qS0o5aDNwc1ZXWkwzY3JIUXZGcF9wN3lSUW00TFp3dlRuREVqdnljeDQ2bHlaZjR5VlRwd2NMeThFMFh4VFhB0gH0AUFVX3lxTFBLczJrTUlCaWdxOGd4TUUzLV9SUGE1aUFjZUpiOUt5WlpxRkl4NU5uclZhYlk0cHVPaDRPX0QtaHFfM0lTS1BFYXpNemNvRjZlU0VfX0VpRzdvajFzWnF5el85Rmg5ZExEcnZXSUFYZFctZU82bzJYZ2QxNWdLd2t0ZlJRTjhaODhsM2h0MGdqQmxld04xVHdNNnI4RTlkNFFYR2IzRC1IZ0JybDNrMkY3T1JPbGZySHV5MlNlUzNUQmx1Q2gwUzI4aklHdzdxcGJwdXRXcGl4bmotak55Q2VyLWpIaG9BSXFEOUVUcWstZkV0MVI?oc=5",
-      "source": "Indian Chemical News",
-      "publishedAt": "2026-12-06T04:34:28.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "97b15447147f",
-      "title": "Amazon expands custom silicon portfolio with Trainium3SR and Graviton5 instances",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTlRpelJLazRCMGcyN1RFbjItX0p1S3lKRGlVTGRBTEY1cnE3TkU5c0ZBbzFhVVFVeVo5NHdiUWp0Q2pnd2Z6RVNtV3VqYTJOYmQ0VVdhT2c3UEdqeERSSEVCVXlnVm1Bd0YyWlVlQlowTks3WUZ4QmpVemlDdENzQjE1QjVHRGp2Mkxzckg2bzVmZjJUXzJYX2lEbjd2WXNKUkJ1cUlkaXN6YWNPZ0xuRUxQa2U5TnVoTkxNUzJPcUdDMGdDa3NOemZpQkZkOXdxZGfSAdcBQVVfeXFMTXlKZ1owWFM5V29PU0FsMnQwbnVUMEdNWkstcERNczQzT1k0TXFDRmhtNk9QQjZ1bnR6ZkFrR1VDcWJIOXJrNG1SREN1U2w3U1hqaU5WeEtYU1M1NDQ3cGZZcE1rWUx1WWh5bjZPQUVBREcwZnhIODBER1pCTXpyQ0hhcG9JRWQ3OW5QODZYTFZrMWItZzQtMU51Nkk1NXRVY09Rc3NEbXNxRnBsYXRUS3drUjc3UXJtbW1vZlVIWmhtZHdlbzE1c3dLZzFZcFhIVEE2dl82Q2s?oc=5",
-      "source": "TechGig",
-      "publishedAt": "2026-12-06T03:09:13.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "3331890cd001",
-      "title": "Banks split on Korea’s 2027 growth",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObkFlWlEtcDE0TDlLYU5nUXhGQ2gyVWxXVGtoLV8zOGtDby1xUnRWckdENDlhTm92R051VHlxQWZkOWswN0UwRDl6UnBnaGt2eXFhbzJFaFprSVdJTml3d2p2RTdMbWVuNWtEYk9iNmNBcnFKSklOWDdzX1l2SUdzRE83MjlfNk5oQngwdnJ5UQ?oc=5",
-      "source": "Korea JoongAng Daily",
-      "publishedAt": "2026-12-06T03:03:56.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "6e5763041375",
-      "title": "Assam Cabinet clears Rs 1,818 crore flood relief package, semiconductor policy",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNDJWWk1VN21mWnRhcXpXSlZ3WTFhTzVDcU5Jc2d3UllnSGU4bUxVMkxKbTN0ZExFYXRmQ0NXNlJkc3VMTkNfS0hoNEtfNEw4YktSRGJ6ejF1QUJVSnliWFdoV0hJNDUtcnZ1dlc2aDdPMkowbU1uMG1zWXlyMHFJMDZBNW14OGpzQjMxSURFMDkxcm1KdFpESG5UUUlzbHRSc1ZWV3VUN1RySy1xYzk1dHczTll0YmY5SmN2RXFGUE0xMDI3MmFuWDYwMzJqSm1xM2hJbi1FS2bSAd4BQVVfeXFMTVd1a2U4bllVdHBDY1ZKSWFZMVJJbGNyZXk3TG55dDR2eXlZbDJValprbEREVkxrUVlfUlM1TzR4VXlSd2FxYVVSQngwZmZDQzdkWGdBajA3a0l3emFtN01uemFPd1NyOVpGYWY5ZHRuQWhESUlmUjdDRzZYMjROTlJhY1Y5WkdyY2ppZ1o5dW93ZTdxOW5lRV9CY3RfT2E3ZE0yelJEYkdtTkp1Y1hLYnJiLWhMLXljOHN3dEZvb3FzZ3VTZGxteVJWazB1eExGTEpQSjFEcnhCUnBpNGhR?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-06T02:58:45.000Z",
-      "summary": "",
-      "topics": [
-        "india",
-        "policy"
-      ]
-    },
-    {
-      "id": "0f7278ca86f2",
-      "title": "Vietnam Absorbs 14% of South Korea's Semiconductor Exports, Emerges as ASEAN Supply Chain Hub",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZGZoTnpOYjI2MVh1RUNKSnNxV0pkTVZkQUdSelVXVThVMnJLV1Y5Mk1MR0FqbnBIVFIzanRHVjlodXVJWndpRUt3aDhxUHhqaUtlRUJMQThfTGhzUnh5VURCeFd3b1pwMzI2aFJVRXQtVTJBLWc?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-06T02:55:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "41931da10a7e",
-      "title": "Vietnam takes over 14% of South Korea’s chip exports",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81Um1zWmM3M1EwMElDdGFHMlJZRmNncGkxSDBhbGk1WGFMTTVMRVM2aC1LcU1TVk1kc3RLdzdSQmtDS3ROU1RIUVlmNVNtSmZOb0F3SExicw?oc=5",
-      "source": "The Korea Herald",
-      "publishedAt": "2026-12-06T02:37:43.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "9360b7f7fe63",
-      "title": "AI Data Center Power Crunch Elevates 'Highways of Light' — Samsung, SK Join the $37.8 Billion Optical Semiconductor Race",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KLTFHVlpZdmplNjZyVG1OcE1lX1AxcUJLSE83NE5RLV9FWVZ6T2NEYllwQ1JSdnJSVTk1Z1N3cGVWUVdEeDBUaHdCdVFBazcxcjdTMUI3QzNsNHN1LVpOVnI2VTYxZDZRX2xhYnpRWXZLUVhPN3c?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-06T02:35:00.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "6584914d52bf",
-      "title": "TSMC Arizona Groundbreaking: $365B Total, Trump Attends",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmhWX3V6TmNMMFIyZzBveUt6d1FqaGx3UmNqWFctUWJTVlZvZTBNd1owY2piYzNqVkpOVnMwdXVVeVREZnl2bEx3SkpZMklNemQ5aEo3X2pwWmRnaExya2YyMVVJT1NucWR3andibkQ2dXV3d043LXU0Ung0TkctZ3hWM1lEb0s0aG1j?oc=5",
-      "source": "shattered.io",
-      "publishedAt": "2026-12-06T02:22:28.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "56b3264676db",
-      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI1R1kyaFRGRGZYNnhaTDVZVWttcTZEMlRQRFUzaGtOaUl3bnY1VHowR2Q2RElYT3BRQ1JqWE9Mel9aa2pTSUx1M1hSQXVEZFdpNk43cDhJUnUzaWdta09jU1RQQW9mVUE0OFlxdkJDalhvblMwRHdpS0Y5eDk5SG5Gc01SOTB0Z0hGSkFWWG1kVHFYZ1V5NlZOMGs3UkJXOU95NUVURTdLbDZDNEJHQ3N0WjJaTTQtX3laeUt2TllOY2s2eklnaVVn?oc=5",
-      "source": "The White House (.gov)",
-      "publishedAt": "2026-12-06T01:55:30.000Z",
-      "summary": "",
-      "topics": [
-        "policy"
-      ]
-    },
-    {
-      "id": "0dda35333ce3",
-      "title": "[Exclusive] Samsung Electronics Names Park Jin-pyo to Lead Logic Team, Bets on Custom HBM",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIQ0Q4bkcwM2FNanFRclN6cnl4MW9VcGlkaGItcVhqbXNhZ0wzQnlDT1lWMEY2Yl9ZdmhiX0R2YUFENEdtYVczNG5aemJJd2JvQkVZ?oc=5",
-      "source": "매일경제",
-      "publishedAt": "2026-12-06T01:39:03.000Z",
-      "summary": "",
-      "topics": [
-        "packaging"
-      ]
-    },
-    {
-      "id": "a8eed22f207b",
-      "title": "Goldman Sachs: Moore's Law Hits a Wall, Semiconductor Battleground Shifts to Packaging and Power Delivery After 2028",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VN3pKSmRDYXN2cHp1NEdQTkFUa05QOV9aNXpYcVZQSFc2X3VfbElNWVBxSTQwcGQzWDh0bXF3bC1TTFdVNEpnNU14a2lPTFc1Ulc1YTBZNmNXU0Rtc0FIYTkxanFPRXVZVk1vN2F5eEFwZmZvVVE?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-06T01:35:00.000Z",
-      "summary": "",
-      "topics": [
-        "packaging"
-      ]
-    },
-    {
-      "id": "1e02b72895b4",
-      "title": "Vietnam emerges as key hub for Korea's semiconductor supply chain",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13Y0NBOXpXS2tMdGRWaG5jUDlySVVHVV9BOHF5bTVPRDRDalBfU3Exa29qMVlZSjBSQ0RrMU9RbG9PMUZhN1FwWFQ3dTREcFFxd1Z5NnRfM2Vua3FOX2I3cDgyNmk5UVBhZDZ2dl91TFp2UnVIbkdrbVFB0gGOAUFVX3lxTFBMN0hMRE9wR3N0LTZ3V0ZCSWZ4ekxhN2dBTmlJMGRHbDQtTVlPWFdsMF9wNGpUVUFTY2Z4TUVTTkpxYTdhdnY3dGdUWUxNWTNFejVBWk1mX2ljSE92M0lQbkp1eVJGT2h0SWxsaXkySjc5SkZFRkJLWUFRdE9SeHpVUm5xcmNMb1d0cWNWNGc?oc=5",
-      "source": "Chosunbiz",
-      "publishedAt": "2026-12-06T01:22:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "97d18530219c",
-      "title": "South Korea's SK Hynix Leveraged ETFs Surge 64% in a Week, Cornering Semiconductor Rally Returns",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1Qml6dkgtazU5dFRlQzduRnc1alpXYlNNQnFLbXlRY3YwTjd3RnFidHNwelZZLTgzeDJFZ2ROR3JLVW93bzh2Q2UyWjdMUEpwUHNaTm9waDZBUloybnJlSUlUVllKUVpFNnk1RTloSEltZzBVemc?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-06T00:35:00.000Z",
-      "summary": "",
-      "topics": [
-        "packaging"
-      ]
-    },
-    {
-      "id": "7159974bf544",
-      "title": "Power equipment, data centres and semiconductor firms among India’s top AI beneficiaries: Top expert",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSTctTFo0VHRsVlNHanZJb0l2ckRPUDJZbTZOSi01TEVXcUMzOG5UM2RmWUlrNlhxN1luVkxENkxUVm9iY3NqMXhYeWdZTTh6UFlpNHFnY1dSdnM1Mjg0Z1pqM2lIMjU3VGJwd2pKWFZ3RzNGYXg5aUFabDFDb3p5b2R1RkdwNDg4MVVCODUyWlZFMmIzT1lIeFJmVDVJaDFndjRHekhsem9ydVFtcXdXa3J2ZTFYT3M5R2xrUHdyZXRsdEEtUGcwZ1N4XzlxRFZ2bkHSAdIBQVVfeXFMTUk3LUxaNFR0bFZTR2p2SW9JdnJET1AyWW02TkotNUxFV3FDMzhuVDNkZllJazZYcTdZblZMRDZMVFZvYmNzajF4WHlnWU04elBZaTRxZ2NXUnZzNTI4NGdaajNpSDI1N1RicHdqSlhWd0czRmF4OWlBWmwxQ296eW9kdUZHcDQ4ODFVQjg1MlpWRTJiM09ZSHhSZlQ1SWgxZ3Y0R3pIbHpvcnVRbXF3V2tydmUxWE9zOUdsa1B3cmV0bHRBLVBnMGdTeF85cURWdm5B?oc=5",
-      "source": "Social News XYZ",
-      "publishedAt": "2026-12-06T00:01:43.000Z",
-      "summary": "",
-      "topics": [
-        "india",
-        "ai"
-      ]
-    },
-    {
-      "id": "f6d6a8d06220",
-      "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0RCMjdqX015R2NmVHdBcFNBaVBpOW9LZGVEaGI3WDVhTS1EV2tTU0ZfaHpIYWI3WkhzeUozX01DUEZMb2NLbjRGdVBaanN4amQzRTBoV0VPbjRTeVFQZjM5M043Sy1fTXViUHBRMWhTZVJYMi1JMFlWT2xKM1BaMTRmRkJxMEtvNGd4Y1dqaDRNNThidmZYMmIyOEFUaUpjVDBDMEVrYw?oc=5",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-05T23:15:00.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "c21e1989f241",
-      "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-05T23:11:37.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "b93baab09e39",
-      "title": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling?",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
-      "source": "Council on Foreign Relations",
-      "publishedAt": "2026-12-05T22:12:57.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "0712e7276eb9",
-      "title": "Qualcomm Firewheel AI chip: what the CPN3050 report says",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2VVTlVUbk10d1p2UnVfYlo2VTc3TUduQWh4YzNjaVN2WmRtTE0tSjRPZWxIcTcwNDRCVDFBRGFZMmhRWWduSEJCSlRQdDU5b0R6X0ExM2pMQ2tTUzdrVUcyWVFheFlJeW5XRHNPQ1Z5RkdQTDZmR1dTVEVKOWhPOHpvZl9TbTBQ?oc=5",
-      "source": "NeoTeo",
-      "publishedAt": "2026-12-05T21:42:36.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "3972d8bc6952",
-      "title": "Crossing the \"Moore's Wall\"! Goldman Sachs: After 2028,…",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nVVBCM3J6SEZLUllJUzNvbllXNFhYMkdObWZHc2Joa0sxcTZmVE1BR1oybkMtYjV5Nm9qVEF5S2JxT1NuTklNcHY2RU4yMEJNNmc?oc=5",
-      "source": "Longbridge",
-      "publishedAt": "2026-12-05T18:33:52.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "76d3953ad147",
-      "title": "Prime Minister Shri Narendra Modi inaugurates Micron Technology’s Semiconductor Assembly, Test and Packaging (ATMP) facility in Sanand,Gujarat",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWQ05aMHFBYUpVTkFXZm92QTZpdUljNkdFemx5SHN5T1lVRlZ2bzR5LTEtTWNDTS1MN0UzUHZaV3FTQXUxVHpqZDNfS3RlSWh2UjZHaFJMTERxTy1QcktXcC1UWWhqXzJ4LXB2YkJQV0VqZ1ZtNEJySnY0NA?oc=5",
-      "source": "www.pib.gov.in",
-      "publishedAt": "2026-12-05T18:22:22.000Z",
-      "summary": "",
-      "topics": [
-        "india",
-        "packaging"
-      ]
-    },
-    {
-      "id": "0e8331e40937",
-      "title": "TSMC breaks ground on fifth microchip plant in the US",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXRXVHdZcHJVZGcxZ2U4ZmxER1dNWFdkdl8wWnVkQ3NJVFNNSUx1cWUwLXN2ZU10ZHYxcEdGVXN6UDFLamNuTHdlbDY2N0hjazU0OHdsd244ZktqM2dRbmUtZjFIdHYtejk0THhqZlJsdkRKc3hVcTRNcHRsTGpad21lNUFQbi0zYm4w?oc=5",
-      "source": "UkrMedia News",
-      "publishedAt": "2026-12-05T17:56:23.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "7cf379be74f3",
-      "title": "Trump says TSMC Arizona investment reaches $365 billion as fifth fab breaks ground",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1obk8wcTBhZkdiZE1vZlptT0RaN3ZiLU45VlY5aVNBRmNTTXFBVzhoenI5UHdHemJyZThrakQyMW04TjFET1JVV3FvcVNqQUljQV9VR2l1cEI?oc=5",
-      "source": "www.tokenpost.com",
-      "publishedAt": "2026-12-05T17:41:24.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "6063f2af50bf",
-      "title": "Richard Socher says AI chip startups can't win: NVIDIA will also be 100x faster in 3-4 years",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52aU9hSVhuTi00OHhDQmhEZ0M2azk3QlU5T2k2N0VZcUxnN0tQOHY4dlBWVTRzT1RrakVVOUQ5dmg1ZkFFZkNhdW9lQi11ODVRUEZXY19lMHBhWmM?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-05T17:08:00.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "ab6b4484e9bd",
-      "title": "Discharge Gate Regulators Market To 2035: Semiconductor Fab Capacity Additions Drive Growth - News and Statistics",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREZ0cjRZTHZiUFY3X0hSSjVxWlEtYzNkLUxMd2ltaGdTajdoRTU5UW9vYWREazBiUlhFYi1KeExXZGxkbVZOTEsxXy1FU01tMENkR0tlbEVjeWJpOFA5Rkx5amFnYzhRdEpkRVZkOVZyUkx1NXBVcDZYejcyNElVMF9uWjIyaVkwVTV0Q3BoMVBXWmt0amo4OTkzaVJtVzlWNnBtZGpuZUZDcFI4R2ZJeHhpcWdzUWk4bkJmdmlTV0V0MXVN?oc=5",
-      "source": "IndexBox",
-      "publishedAt": "2026-12-05T16:41:05.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "cf83e19f6ee1",
-      "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXp2VGlUWHplSkprLXVGYWJlNVJNbHRzS2NmaHFnT1V0Wk82M1k3VHVfZDFKazhSaVZFekppVzFZQjRYdVU4Ulg5MWgyVEFKX3BNMFpZNDFEUE5XaDQyeWk1ZlhHNWFwYzZudXFEbjlWUGZOaEk1U05mUm12Qk42NXlGOTk0THJkSXhkQ1RSQUUxOEJSTUxHRVExV19DT1pBLXlNSXVSUnFOdEh3Q2F1WEI5dG9wamlFc3BaSTlONmtnZ1JYYkhhMlBhb2c?oc=5",
-      "source": "Investing.com",
-      "publishedAt": "2026-12-05T16:09:15.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "980b7446a01d",
-      "title": "TSMC reiterates US$265 billion investment in US",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFTXRaaGdUemVVdENHZzhSV3BEMEdEVWYxZWVqbHlWQ1RkM0RKR3lZaUxvcElIM0IwdGJGdFdPbFNTNUxPOTdLYkNNSEhtZUYyaEdsZ013Z3E0SkRrUnZWU0s0eE1vMXdYN3drNU1TdWczMmhSUVVzQw?oc=5",
-      "source": "Taipei Times",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "e008954e8291",
-      "title": "Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2NCaWozZzBLdk5HUldIWmdiUDVCLW11SDlyaXVRUUpzQjdIV2lOVkhxZ1hveDlpbDJMaTlQVURpbXFwQno4QW5OOHpRVFpEaGM5M2R6NldVcHY2NkhMZXBHc3kwaWhPanZvcy1SVmFuRnFTcTRGVEV4VXNIME5DLTh0UGRUQmh3UjlFbGYzaElFMWJlU3FMeUR2OGJ0Vzk2Q0NsNnlReVdXVUFFMk5WOUxXWUhfQ2VDNjVV?oc=5",
-      "source": "TIKR.com",
-      "publishedAt": "2026-12-05T14:26:24.000Z",
-      "summary": "",
-      "topics": [
-        "packaging",
-        "ai"
-      ]
-    },
-    {
-      "id": "41e4ae27ebba",
-      "title": "Trump Backs TSMC’s Fifth US Chip Factory Amid Nvidia & AMD Export Probe",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0ViNml0bmtwcklmX3RjUWFsS1hqRGhUeklKemRiVzdoRGt2Z1hsb3JQSzJMQ0FYa05IUXltT1FRWi0yUXlDZlRWdGFGUlNXU05fcWVlb3NteGFtRVExd04xTFdMRnlldl9RNTJnRDcwWTlzZmlVSk5ld0RXbE1qOEpNVnByUGxYY3loQkpZVnJkRXhIZVF1Rkg5ekZIdHphUEtj?oc=5",
-      "source": "Coinpaper",
-      "publishedAt": "2026-12-05T14:19:47.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "ai"
-      ]
-    },
-    {
-      "id": "128f6279c07d",
-      "title": "Suvarna Innovations to Build Leadframe Plant in Gujarat",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHc3ZHZ3X1lBUWFMd1QwcTlkTkdScGNtYzM0RG1ZZ1VONk02TXVOTWh5UDd3ZTVuWlc0R3NNbXotcjdMQXFjeEgtWDlMVVRXazdFLXVQU3ZTeFpVVnZRenZrRjVoQlpKUFdsZllaUFJ6M3VNNWR1VUswNUo1ZzBIb3RRY0c0N1U3RnNNSWZkZjRLX1kxbVF5VUN4QnRUdmtKYUlhanBKZzgxU0nSAbABQVVfeXFMTWhlaVVjbVQyNEpWaURTdEZjdkdPTWxfUGJGZ3R1QTc0ZzdHcVlHOXFQMy1odTJlZVhMMTk1RE8wOUwtNV9TdUVLbDd2NXAtZWg0TGFpcmN0RW5HeXpZMkJyUTVib3N6RG93elE5THpOaldwdUxUNTRWU29USHRwVEdveUJDNU5zMF9KN0Q1dzhxeG1HUFliMFZpa2ZpNTFNSW5naDRvclpZbnFsX3U2Ylc?oc=5",
-      "source": "Rediff MoneyWiz",
-      "publishedAt": "2026-12-05T13:58:50.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "6f4ee19acde7",
-      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmdLbXV2cjF6WGZndTN4Qzg2RjhZQmNXcE5kQ3NDVmpRbl8tclJHeFFpcjBVd29GLW4wX1lOa1E2bkhKYmxaMzExSTQtS2N2Q3F1a0JwX0VhemJ5NWFYNVRjWFRwS0ZIT1NKdGdGcUdEZzFPblFPckdUVVpzam5WNnRtS1VXN0xGQjdMdkNEMzVqUS1GbXp6UV84SThfeG9j?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-05T13:35:02.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "b96897ce3343",
-      "title": "Trump Said $365 Billion. TSMC Says Its Arizona Investment Is Still $265 Billion",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSzZ5alBIbGZMZmRoNEJna2ZMRUFMclptM01Udm9Mcm1zY1Y4c25KRWhkSk9tNmhPU01LUW45RnlNd3lramFmZC1IWmsyeFdnRHNnQ2RTQnlrS01IQWZPeExZanpaWnMxdGFCUkdLM2tURTFPNjBUOVBZckI5eVY5ZG5ZTm5FRXZuMzZFR0pLRUlYdngtaDZ4dWxnNHZuQVhXd0JUVUJpVmlUaktYQkdMS19BVXZzUHU1aU5iWQ?oc=5",
-      "source": "24/7 Wall St.",
-      "publishedAt": "2026-12-05T12:57:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "0d07b434b519",
-      "title": "TSMC raises its US investment to $365 billion",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9iNlNRM1RRSTYxeWI4Mk1iYnhBdHZUYWlPU19wZDNUNDRUY0JoQ2J5X2ZmdDZoUjZmdVlYaGk4OA?oc=5",
-      "source": "jawlah.co",
-      "publishedAt": "2026-12-05T12:50:24.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "bc16e399d697",
-      "title": "'More than a groundbreaking.' 5 takeaways from Trump's visit to TSMC",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sYU5PcWU4NU82RjZsdzJXRnR5Y3piT2dhRTFuWVlsaXlORVpmdmIzd3BKLWtFcFlXaXBnQk5Qb2lQeHJTdVNURGJWaFdQVkVyVXNWTk1HYmY1T3M3bXlUS3JrR19TWndiaUhULXY1QTY3emM3SlRaTWFKVk9PeEE?oc=5",
-      "source": "Fresno Bee",
-      "publishedAt": "2026-12-05T12:04:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "3fd0136a1828",
-      "title": "Can you wash electronics?",
-      "url": "https://www.electronicsweekly.com/news/business/can-you-wash-electronics-2026-12/",
-      "source": "Electronics Weekly",
-      "publishedAt": "2026-12-05T12:00:19.000Z",
-      "summary": "Embroidered LEDs turn soft, flexible fabric into a working electronic textile (Forster Rohner AG) Smart clothes can sense, track and connect. But can they cope with sweat, strain and the […] The post Can you wash…",
-      "topics": []
-    },
-    {
-      "id": "dfee1d774618",
-      "title": "Acutaas Chemicals (NSE:ACUTAAS) Forms Baba Fine Chemicals Subsidiary to Expand Semiconductor Chemicals Business",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVTFObEdDeTdNWmE2RlMzdmRzNjFfcjdlWlJuZVBZZWw0MTRLdmw1d09jRVZwRDNyT3NiemNPU2FQRUVKSGFPbkRMVm5FS2JaZDkxZGZ6QVVVdDZvMUNCTnVoYy1OWG5taGlrN0ZFX2o0eFdRZkVBelVqQWRuY1VETERSczVFT1R0VENwelFhZHRwQ2dMSVg1TTlOazJ6cXdpODMwaVNXU05VejR2MWVXLU85THNhQ0ZZbE4yZ3c1eGVCVlBGYWVlaDB6amhDUmdVRkRlZVMxYUVMeGpRTzFvWS1XQmlrb2M4VDJZ?oc=5",
-      "source": "Kalkine Media",
-      "publishedAt": "2026-12-05T11:37:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "a56529e6ff2b",
-      "title": "Telangana High Court Orders CBI Probe Into Rs 500 Crore SBI Loan for Semiconductor Project",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2Ewek1zR3NTVnlXWlBJNFB3cTdQRVZEdUVtbFdTRUluQnpkVlBQYzAwT0hUT0FzOVJlNEcybmNjLUlXaUJDdGVjSG16YW8xRXA1ZnBsZW9FVE53NzM1b0wwT1FBZ0V0eUxBbDBsbjhXZ3o4Q29ZZ01KZUR4MHhVYXRCV1BPdDdtMldkYVlPLUFRVnJ1Z0dJM2JJX1p6Z1lkUGM3YmVpOTM0Qm9lWVE?oc=5",
-      "source": "The 420.in",
-      "publishedAt": "2026-12-05T10:58:59.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "3987b1c4eadd",
-      "title": "Gujarat Emerges as Semiconductor Hub, Four Chip Plants Begin Production",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUGFSTGI1emFLaEZjbUNZaWhOSnJLS2JVbWQ0aG9iUHh2ZXpOQmg0bUk5MmNJcThrbjFRQVJMcjRTQ014LUtrQW5Ya0xYekdPQ2tQcEdaem8tWDlsRUhzOWxsbmx5Y19EQTI0QlZGa1BaLVQ0YV93UHZZNUVQb3U4LUh1UVQ4U2RBV2lOeHFWR0E5dXVkWDVDNmdfTUpMRnZldm5oRA?oc=5",
-      "source": "The Blunt Times",
-      "publishedAt": "2026-12-05T10:58:07.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "9d74d0695f87",
-      "title": "Japan offers semiconductor expertise to boost India's chip industry",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTTJlREJoUnpOcldCNm9VMG9uWVFCMnRIbHE4N2ZxZDh1dmFYSjBYUGZienlnaWdQUUNicWlrRmtoWlZKYmQydUNjSzNwRTVVUkRBTVBTSXZDQ1NjcmhGYVJIemFiRjhwSUZtaG1peS1FY3Z0ZDA2TDQzYmM0YzN2NW1GU21HdUtXWWZQTklGTlE2Z0w1UjlzTTRoMktnaG10OGFMa3ltd3NUZ0Fzc3Bj?oc=5",
-      "source": "Inshorts",
-      "publishedAt": "2026-12-05T10:25:33.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "1f61b007e2d7",
-      "title": "Dutch envoy calls India's semiconductor role 'very promising'",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3MxU0h0TXB6b2lVU01LQkctNHdDcTVmVVRxc2VmQ253dEhQUEdSWHpKdWJ1aE5hU2M4WElXSXdaT0VSN3dkRFJ1X1dMSDJUYVRMUlBMVjZaZm9rUEd3cktOZmNFSjhQR2N6MGRSaENEWHV1TkRLSVYzUmVrWnVHd1V0WW00UGtQSlA5OFdCaHgyclpFbkV3MU1nS1g3NXk2X25PVjFzZw?oc=5",
-      "source": "Inshorts",
-      "publishedAt": "2026-12-05T10:15:53.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "16fc83e5ac87",
-      "title": "Trump at TSMC’s fifth Phoenix factory groundbreaking: 'US history’s biggest industrial investment'",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbXBLdUktbzgtT0drZEZVQWVHcmJBZmY5ek1XU29LT0RjYUhEUUFiQmx5LXJhVkRnYWhPNWFEcFBjcG9hLVJUMjgzU3RVcm1Yb3M5TzJwRE9BQXNzZUktYnpuSmg4QlVfaHQ3NFd6alBlMmFmbHQ4YjBPMFFoeml5MEI1cFN4bHpvcjV3YWpPM3NxZmk0UEl1WERyLTlmeTQ0SHYxb0MtUkhaeHUta2ZjZkRqSE1pVFg1eHhjNW5IeHV0S1luTUU2c2Q4MllLVS02S0hBNjFqa0RjanFzRUkzenhSaVNUUlBzTGp2c0s3ZlhTN3p1RTc0SUlEWW3SAfwBQVVfeXFMUG1wS3VJLW84LU9Ha2RGVUFlR3JiQWZmOXpNV1NvS09EY2FIRFFBYkJseS1yYVZEZ2FoTzVhRHBQY3BvYS1SVDI4M1N0VXJtWG9zOU8ycERPQUFzc2VJLWJ6bkpoOEJVX2h0NzRXempQZTJhZmx0OGIwTzBRaHppeTBCNXBTeGx6b3I1d2FqTzNzcWZpNFBJdVhEci05Znk0NEh2MW9DLVJIWnh1LWtmY2ZEakhNaVRYNXh4YzVuSHh1dEtZbk1FNnNkODJZS1UtNktIQTYxamtEY2pxc0VJM3p4UmlTVFJQc0xqdnNLN2ZYUzd6dUU3NElJRFlt?oc=5",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-05T09:52:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "6db709bc7560",
-      "title": "Nvidia Supplier Ibiden Pledges $12.5B for Four New AI Chip Substrate Factories in Gifu, Operating From 2030",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObHNXcXJrOXVhdjNGREVhRVFic01jYzJvTzRNV2lqTWYwOUNyR2ZWY2VsMHAyRUFuWTBOaktQdWRWV2s1NXdJVWVtSlJhYUNPSWNZZVp4aGd5aVM3Y2pxSjk1bHF6RUxJQllMVndsN0VUX0U3bzJmTHZsSEV2LUlHZURBcl93dmxBYkxRaktXbkkwY3F0WmttNmFsbXNPYUt4OWk1QzY5c3g0dw?oc=5",
-      "source": "AI Weekly",
-      "publishedAt": "2026-12-05T09:28:54.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "0a71b4517904",
-      "title": "Taiyo Holdings Successfully Forms 500nm Linewidth Wiring in Semiconductor Package Material",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ydTVpVGxoMlFUYlhvLXV5Q1hSd2JvNzd1R0NXVDB2b0hLc2toWjg2bnJ6OE5oSVV2ZkJEcVNiOUwwTEVPcUFXNUhmQTE5aTB2NVB2QWpmOThMdFVQUEk0dXRmbXFDQkFKUjBIcGNYd2Y0Z3Z0Y3c?oc=5",
-      "source": "BigGo Finance",
-      "publishedAt": "2026-12-05T08:25:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "56b4f7784e31",
-      "title": "SIA Reports October Global Semiconductor Sales of $182.7 Billion, Up 5.9%",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVWprVmFtdGp6bUJQWm0wdVVYMjJLTEMwOXRjWmJZRzNpc19IWEZNUF9kUUhma0VYblFrd3ZqNzJyWlJXandWYjJ3eWF2MG1EWk5hWE9NRDA5LXBLQUwyX3dSTE51emFQaV9lVzk3aS02c09fTlZKVHN6dTlBLUZPNWlfaU9vNG0ya2s2MHpUZjhpelFPLTEtUG9HVi1Ldw?oc=5",
-      "source": "EEHerald",
-      "publishedAt": "2026-12-05T08:06:04.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "51811deba79b",
-      "title": "TSMC Breaks Ground on Fifth Arizona Fab for Advanced Semiconductor Manufacturing",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRJUnAzTlhVZGZJd2xtVjVBeGZWb3Y2UnJ1cXFEaUZRZlZrZHNzVE42OTVlTUJJSzl6ZlU3a2lRR2pDaDRfSHhwTHNPeEFidWI0Q3R6QndWLUVINGRjOVc0WW5hVUFGaFkzc0wwMUhXdjc0SFZtVGY2ZXNtbVVZR3JMZGMyNDBjWnk1dUh2ZHdwdTZ6LUdvekZXanRWODZjQ0E?oc=5",
-      "source": "EEHerald",
-      "publishedAt": "2026-12-05T08:06:04.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "82ac83917374",
-      "title": "TSMC expands US fab with Apple: 100M chips & $100B mix-up",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNclZiRVVGV2JqakFRQUZGZE1ab002VXdGOUVPZWZBLXh4b2pQa0MzZWhJTHBEbThEcWhEdzlkc1pxWHhFTEIxR2Qta1NhNWxUNTBZZjV3Q1pBaXpCMXlHTzlFUzVJT3JCcjcyNkx0YVp5d2tKdjNxTGxlMk1JY1k1UUZybDJiUXJ4R0lpc3dn?oc=5",
-      "source": "Andro-News",
-      "publishedAt": "2026-12-05T08:00:08.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "a11268c78ce4",
-      "title": "TSMC breaks ground on fifth US fab with Apple: 100M American chips, 1.4nm plans, and a $100B mix-up",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNclZiRVVGV2JqakFRQUZGZE1ab002VXdGOUVPZWZBLXh4b2pQa0MzZWhJTHBEbThEcWhEdzlkc1pxWHhFTEIxR2Qta1NhNWxUNTBZZjV3Q1pBaXpCMXlHTzlFUzVJT3JCcjcyNkx0YVp5d2tKdjNxTGxlMk1JY1k1UUZybDJiUXJ4R0lpc3dn?oc=5",
-      "source": "Andro-News",
-      "publishedAt": "2026-12-05T08:00:08.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "d72fc59edbda",
-      "title": "6 Green Days In A Row: Lattice Semiconductor Stock Is Up 47%",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVVmMjVTcTVYWmRsUGxFV0xGXzhKSDFSU1pmT3JMMWlvVmJWRXZOYmNpMUtKUURjU3lpUnFFdGtnMG1fa2pWNDdIQW5VNFBIekRJS3NMNUk1SDZOb0RxQzJlTWw0TmZvMm51aFJWMmY4Uk1iTWJITkhfNTJONVF2S2wwamZkRnROS1pFdEZxYkhVU2VJVG9vNW40dVlLVVB4cXJ5NFBfdEZ2cVZudDdqLWcxWVBuc0oxN0pF?oc=5",
-      "source": "Trefis",
-      "publishedAt": "2026-12-05T07:52:07.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "574f8b9d1cfb",
-      "title": "TSMC’s Arizona Expansion Plan Includes Fifth Phase and $265 Billion",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wMmN0M291ZEZfTGFzamxxMjJxV0JvS2wtVUxEdjA2ZUVPbHdXZUNiMmhyd2pqaDZvVkR3OHJNS1RlM0FhMk10cFV5UG5hRkR4RjB0ZlA1WElvNmc?oc=5",
-      "source": "TOKENPOST",
-      "publishedAt": "2026-12-05T07:44:59.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "bfba9793c188",
-      "title": "India’s Semiconductor Demand To Hit $100 Bn By 2030, Imports Remain High: Report",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcGJ5NTE0RVAtU1pVQ0JDYnkyUXVUc2JDUjlZYlI3dTl4cTNuT3FiRExtLTBXTV9VMVczekF3STBmYWF2OC1ESjZMRmNZc1d1RXd4ekxiem9KejVnSlVkenFGbHdlUUExWEkyNVhOU3J0VmhyTHNGMjdwUlQ3NDhoSHk1S1lqeHRTTW9QNFF4cUpJazE2STRiNU5lekVrSGpuYWJmVENJSUh3akoxNE1FeGZRQkN0SGVrMm1wU3Z3?oc=5",
-      "source": "BW Businessworld",
-      "publishedAt": "2026-12-05T07:41:18.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
-    },
-    {
-      "id": "332d1bd72b75",
-      "title": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQVpaVjNhX0x5UVcwQXg0S056OUl6dlhFaFhaM181ZDBfUXU2Vl90UXJqQkdmVXI0ZWltdGE2SUZDQUtpeDRSdDdKVW1janVLWXlBcHBrVUlEa2JNaTV4cnltN2dhaUNRdzNGcl9PMWNoOTZ5RUpvbFdGMzZ5b3l2TEtMcXBMNi1jRTVRc2xnQms2LV9MZWNuQklUX241cS04OFNYeXdfOTRZNjNnVVpudEFReTVJRzZpTnJYN1FRSThwQ2dabThfcm5uWkgzdngwQUlKaVV5Uk9WS2djRV9VZktsQmFYVFp6T0hhRFJWUWphQXc?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-05T07:22:22.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "ecc7eefbb156",
-      "title": "TSMC Says Arizona Investment Remains $265 Billion Despite Trump's $365 Billion Claim",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSWZmbVBmci1tMFJyc1F6R2xTODNwa29La2N1VXNrakF1ckppSG5sUHRoZml6eU9NcmNYZEIzWGFSdTB1ajd5aXZxMjVUdGQ2VnprRVFJbWxKZ2pXdDlDOERYaGZhWGp3N1F0RUVWTUoxWFA0MUVWTzZsdENWMUtDLUFZS0NSOWNIeG5NMkVXaVllVVJaaHNPR252YVlRQ2lvWHFKWmx4anIzeUVLbnpqeTlmNXk1eWlvN1pYRWVuYW8?oc=5",
-      "source": "Dawan Africa",
-      "publishedAt": "2026-12-05T07:12:36.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "5566855f5ae2",
-      "title": "Chip Industry Week In Review",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVkdGWXRjZFhoRlB1bTBMbVRqRlUzNllqdklpU01JamdsaVJXM3RwMFhRVlRvNGpkRmxQcDI0U1FTUEpzYUpwdmtPUGxnSTMyamQ5eUZVNG5NNmVmRnNCaTVXeDVOM3BEU1lzY3pn?oc=5",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-05T05:57:13.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "e767dda25adf",
-      "title": "VTT Launches €500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMFNubzlZM1RlWUl4R1M2Y3A5NElsckczWnM0MTVNWndHbk5aQTExUTA1TGluQ2sxMm1lTTluSUNxbnRHZnBrNmhEVDlyM29ja3N4Tld2eGh1bEJxNENlelczdDM3ZUg5UFlSdkdiZGRsQzFsOEhndzkzbTMxNE8xa2NXY2Y5QW4xdkltOEJGVDZBeXQ3cDc1bEdGTTRfNjRQMTdnTHI5bnFRdEt3R1NJVzFNazdLaG9ieVpUM1h2WWFDR2RteVl4ZEFUa3lMbHVvTUtyRUdobldHQklycFZSSjNFRlpjTmFGb0FSU0FtUHg2WUHSAfgBQVVfeXFMTVJySllxZVJLbGJuR2F4TUNVa24ySmo5V2hWVnNRSW10eTQ5VnN5VnZ0b0hBTWZ3S2x4elRhZTRLVERtTU83UDZfWTBlSTdMUTYzMmdYVUZCUWp2WTBDZUZhRWtrUlJlb0VtY0d0UWx1UGM5bGxXTE9DUE5qRDNxdDk2encydGh3Q0VqTHB1YnczTEJ6U1lPRF9UV0hQOE1INC1uSlpyVVkySnp2NmlVU05RVGkwcWNad1FDRzJEZWladUVyNGRYR1dNSFBkUEMxUjZra3BhaWZDdTNkbGpLYV9KMkhBbl9Sb290MWwwRlV5Z0c3bU53MHQ?oc=5",
-      "source": "Quantum Computing Report",
-      "publishedAt": "2026-12-05T05:47:10.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "c83bc9f79691",
-      "title": "Nvidia's Jensen Huang faces tough questions from US lawmakers over AI chip smuggling: Everything that happened",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcHAycEh5c3VtcTYwQmNBSHVfVGNtVUdXUWVyLTgweGtNaVB5WUhsYncyMXF5UmtJVVpuYWdueWpSZGtiUzlLVGFsWWhWM0ljNU9QMVZlc3dmSmJnVnhiUlpKNDdNMVB4WHU5aWtSTTNnbUJBNHhfQ1cyTU1iMVlzaHgtN1ZrU0dFVlpacnJQQkNVX3NZUTMyazYwY2NwTTE2NDBvWGV5MGJfQW0zQlhCZVk2MjJERV9rNmpHLWFJa0ttV2djVVJqZE5KRi15ZXR6SUs5QzZXLXN1eVBJQmJoVmJNWFNCa0dkS1ZqQjhqTkhGTzhiQ3Qwd3VZSFZlZEtSSEHSAYcCQVVfeXFMUC1vcUx3ZjM3RDFLRVp3ZmtHRkFVbW0xYm1aUVQ3MGY0d0xKT2k0V1o0NDhBd2pyTmFRUlpPLVd6emJ2ZXl2M2VWSC1odm1mVUpIRW9fa013Uy03dEdkOGF5ZWQ4aXk2cnR6d19JVnRyYlJMcURIaUoybWdOa0M3WV8xemxYaUFXMzc3ODBWaE9vMEJ0aVpyQ2xCMy1kLU1OWWFPcU4tR0ViMWJUNDlENGtxVmljOW1sa0pLd3A4YUdhTUlwSmFWb0Rzc0tKY1Fub3RIX0lHX2MwUzZxYzF1OVVjZTMwUzlGT3hUM3p3Ui14SGdIMGtFdjNWZVA4c2RFWm1SamIwbUE?oc=5",
-      "source": "Business Today",
-      "publishedAt": "2026-12-05T05:30:10.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "bc4b27351459",
-      "title": "TSMC clarifies US investment remains at USD 265 billion, not USD 365 billion",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVNrZWVtTkhfQXFqUFMxVzUwN2Z1VVp2NDVCN1BuaXVOZHpFNlc5VkJoVzZWdWg0UUQ2eHVyN21yUkZ0UjZtWkduX3BmblRDRWg3MzZJZ2RwR2pTd1NZTXU0a2RibXY3V1FjTHVyR3g3ZzYtODQtbUE2SlIyUVdRM0F1bjFtZk5ydHFMckdrUkZwVW8wZ0h0QzlyWEd5T2R3VFZSZWJONFVBVXZKYzFHNmpVdFQ0My0xODJwQklwR0YxY002?oc=5",
-      "source": "ANI News",
-      "publishedAt": "2026-12-05T04:29:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "7637d8e8264c",
-      "title": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDA5Q01fa2o5M3BUdmZJc2dZVVRzdzU1RXA4YzRleDNvNmxwRjZzMWI3ZjRVbHJyczVsMHNFUF9QMkhkMzVwd25oLTE4OER0QUttRHF4OVFvamxPUG0yRk1Hb3ozX1ItOUpVT2F3dnpGNkNtQ1Fhb3A1WUFpMmh3VUhOUmUyNEg0YlhHaWFCV19jdGFu?oc=5",
-      "source": "Yahoo Finance",
-      "publishedAt": "2026-12-05T04:13:00.000Z",
-      "summary": "",
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "f0d5d4d7d9be",
-      "title": "TSMC chief announces $100 billion US investment",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1ZIV3RncXZqWTc2VTJLUDdoQXZsbWlERzVyVTRZV292QTBLdVNrUWVXNDhZaTYxN0N4MkJXS3lOVEV6SGp6TlMwWEVWY3lDQXVZU3NsX0h6WmdZcjViWTdFSXVGOUVyaFJHREhUQVN1UVdoMGRmcEdjSllpcmxzdkc5QzlXbENQcmVael80N0x3Smc2dmZHTUUtRGI1SHM?oc=5",
-      "source": "The Standard (HK)",
-      "publishedAt": "2026-12-05T03:43:35.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
-      ]
-    },
-    {
-      "id": "2635739bc0ec",
-      "title": "Haryana plans semiconductor, battery tech hubs with German institute",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ3Vyakt5MXByWm85ZEJmakI1NDlhTnFoRUdKSnpiNFlxMlE1NVBSMUZYbkdiVmtDa2xuQ2lsWkpZbmFuemhJVHVueU5NekdMSy1jd0N0dUkzZEdXSU9wSWd1eFZkcnRLYXM0M1NVb3FwczZ2MGQ2T0ljVG1WbEVzVUp1Mk9nM1RyY2g3V0NmelZZRk9mM0U5cFdrUGhCZzYzaGRsUUM3S1RVSE9kaDNxNjFTblVUX2JHLTBtVjNfVjhST09ZcUs3M0MtQXhCYkYyb1h1WXlBSFJud9IB3wFBVV95cUxPemZkV1JaeUNjYlJoSllvY0FhcmttSFhXaFM5bGxZMm9Da0FGa2dxXzhfRkFoUXR4WTN2cWxqNkUwU0N6MF9TNXdhdFdxbHcwVUI5MTZicnNNU1FpSGFFWmMwclNwNVEtNExuY2NOUWk1ZEZ0VTZILUZJWUNMWU5acGowUUpESlNWdFBMaG5UUDFxdll5c0RxMDNSWnV4d3JxTXpkN3A1ZVpXbG00WlRBQ3I4OTJ3UDFiRF9HU0pla3BILUpuczFkT283LTNRQ1B3TnlaM1ZZR0xmdEU0bUZF?oc=5",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-05T03:36:00.000Z",
-      "summary": "",
-      "topics": []
-    },
-    {
-      "id": "76e92e942c64",
-      "title": "‘No more wafers’: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMzRVbldhdjJZTXlwMFdoSmhlbmo3TFdrUTY0Rjk1dW9fQWtpZHlTRlBXbUdtMjlmMmhzNVktNnZjSmJpVFlNazJxZ1JHMUwxbThZLUZ6MlVhRVhlamZjajFkTlg3ODh0OE9xdGtWZVE5emFwNEtPLVRiSFdZSUQ2QVFzSXZQTlc2a3J5clRGRjJub3BWNVEtTDBjWVFpdGhrX3FlZ2xvaTJFX3ltbTVieFBwYldoZm13ekcyTjYwbE04QW1Kc1VOVE1wQy1rNFhQWC1DQ1BxQ1dSRV9LWjFtYUIyYkcySmpQc3NlbGxHY1F6emRySzJDX204ZTlyQVlSSWfSAYcCQVVfeXFMTVBYS2NTaXNYa1JmWHVpa3A3TDRpOTc2VE5VRVpKZHFrbDEzX0Q0QTdJQmI1emxwYnY0eEQ3U0lDTHgybmhIOTgyZHh2LTVEWkY1UVczdXNLSGNVRUotX2NxNHFzcVZyem5iM25RWF9DcU5icHZJb0JWbENKSjNKdmJEOURUTDVHSmJoejJJVzNqekpsdmZkb2wtSmk4ZmJKczhyQ2dLMHVaX2JvZ3hCWjJuMlFpZ19jSFdjczg5eWEyLUtQS3ZnSlRlT3BTaHlXTGpGY2pKM2FvMGswX1pOZk54S05BVkdzN2ZEOUhRSnlhSFBlaUZwQnMzbXVIT2l0SUtRX2NKZmc?oc=5",
-      "source": "Livemint",
-      "publishedAt": "2026-12-05T03:21:35.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "ai",
-        "policy"
-      ]
-    },
-    {
-      "id": "ea55e931bf8e",
-      "title": "Trump says TSMC Arizona investment rises to $365 billion",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94d24yVFVRdFdiU0xkNUI0NDhoZzhJa2RucmFKa1hGMmU3eGx0WDNkenVuZXZfXzR5RGs3QjVPZHZyZEV1cmJxWW9zS1JMYzJuRXFFcGZMUnM?oc=5",
-      "source": "TOKENPOST",
-      "publishedAt": "2026-12-05T03:20:00.000Z",
-      "summary": "",
-      "topics": [
-        "manufacturing",
-        "policy"
       ]
     }
   ]

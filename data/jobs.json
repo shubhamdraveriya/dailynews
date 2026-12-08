@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-08T04:27:43.199Z",
-  "count": 245,
+  "generatedAt": "2026-12-08T18:40:33.433Z",
+  "count": 247,
   "items": [
+    {
+      "id": "6a61f0d945d5",
+      "title": "Process Engineer - Cable Assembly",
+      "company": "Astera Labs",
+      "location": "Aachen, North Rhine-Westphalia, Germany",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761672005",
+      "postedAt": "2026-12-08T11:25:47.000Z",
+      "categories": [
+        "process"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "b31eb10f0b9f",
       "title": "Principal Formal Verification Engineer- TLV \\ Haifa",
@@ -2197,6 +2210,19 @@
         "architecture"
       ],
       "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "9c72693955c8",
+      "title": "Junior Physical Design Engineer",
+      "company": "Astera Labs",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4705844005",
+      "postedAt": "2026-06-15T06:01:47.000Z",
+      "categories": [
+        "physical"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "a7f25f2183ad",
