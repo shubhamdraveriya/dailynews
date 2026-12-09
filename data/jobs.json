@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-08T18:40:33.433Z",
+  "generatedAt": "2026-12-09T05:52:37.740Z",
   "count": 247,
   "items": [
+    {
+      "id": "d905c58a9c17",
+      "title": "RTL Engineer",
+      "company": "Tenstorrent",
+      "location": "Tokyo, Japan",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5316738007",
+      "postedAt": "2026-12-09T02:19:34.000Z",
+      "categories": [
+        "design"
+      ],
+      "sourceKey": "greenhouse:tenstorrent"
+    },
     {
       "id": "6a61f0d945d5",
       "title": "Process Engineer - Cable Assembly",
@@ -1111,19 +1124,6 @@
         "architecture"
       ],
       "sourceKey": "ashby:matx"
-    },
-    {
-      "id": "15e99df52fb2",
-      "title": "Internal Acceleration, Research Engineer (ASIC)",
-      "company": "Etched",
-      "location": "San Jose",
-      "region": "global",
-      "url": "https://jobs.ashbyhq.com/Etched/6d948f9a-a359-4107-9d30-4d62e8fe7707",
-      "postedAt": "2026-10-15T22:06:34.342Z",
-      "categories": [
-        "design"
-      ],
-      "sourceKey": "ashby:etched"
     },
     {
       "id": "e3874034b519",
