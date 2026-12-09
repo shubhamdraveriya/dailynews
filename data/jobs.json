@@ -1,7 +1,141 @@
 {
-  "generatedAt": "2026-12-09T05:52:37.740Z",
-  "count": 247,
+  "generatedAt": "2026-12-09T21:14:40.646Z",
+  "count": 253,
   "items": [
+    {
+      "id": "0cb5a5da3be0",
+      "title": "Silicon Validation Engineer",
+      "company": "MatX",
+      "location": "Tel Aviv · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/6a550e45-e9fd-410a-bcf6-3bfc41d5790a",
+      "postedAt": "2026-12-09T21:05:36.863Z",
+      "categories": [
+        "validation"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "5f29a6c01b3f",
+      "title": "SoC Power Analysis & Optimization Engineer",
+      "company": "MatX",
+      "location": "Mountain View · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/75043d8d-78f5-433a-bc29-370e46636bec",
+      "postedAt": "2026-12-09T19:46:03.783Z",
+      "categories": [
+        "design"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "ebc744a2a5c8",
+      "title": "SoC Power Analysis & Optimization Engineer",
+      "company": "MatX",
+      "location": "Remote · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/d20501ae-c114-462f-8392-48a50ce4afc7",
+      "postedAt": "2026-12-09T19:45:53.238Z",
+      "categories": [
+        "design"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "c5a4d4e8411c",
+      "title": "SoC Micro-Architect & RTL Designer",
+      "company": "MatX",
+      "location": "Mountain View · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/0cb68678-28c0-4217-8b67-754457045df4",
+      "postedAt": "2026-12-09T19:33:58.073Z",
+      "categories": [
+        "design",
+        "architecture"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "1c9ee1a5b0c3",
+      "title": "SoC Micro-Architect & RTL Designer",
+      "company": "MatX",
+      "location": "Remote · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/33d1567b-9b09-4a78-8287-5b7aa676a725",
+      "postedAt": "2026-12-09T19:33:34.692Z",
+      "categories": [
+        "design",
+        "architecture"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "8bb160a358ec",
+      "title": "Design Verification Engineer - Top Level",
+      "company": "MatX",
+      "location": "Remote · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/8abaab55-daa7-49c6-af53-5856f033cd22",
+      "postedAt": "2026-12-09T19:32:29.490Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "1d90ded20611",
+      "title": "Design Verification Engineer - Top Level",
+      "company": "MatX",
+      "location": "Tel Aviv · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/ada2afd6-8aee-4bb3-b1a2-84cf966eb18b",
+      "postedAt": "2026-12-09T19:32:18.600Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "7fb03212b031",
+      "title": "Design Verification Engineer - Top Level",
+      "company": "MatX",
+      "location": "Mountain View · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/22800300-6aa8-4ff8-8d35-a884433d8a42",
+      "postedAt": "2026-12-09T19:31:38.291Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "643c1a5d170c",
+      "title": "Design Verification Engineer - SoC",
+      "company": "MatX",
+      "location": "Remote · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/10b3e231-d535-44af-8f43-9447ce5508c2",
+      "postedAt": "2026-12-09T19:27:03.940Z",
+      "categories": [
+        "design",
+        "verification"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "ee68af7fb413",
+      "title": "Design Verification Engineer - SoC",
+      "company": "MatX",
+      "location": "Mountain View · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/8604baea-2860-4c66-ac14-5c26ff100531",
+      "postedAt": "2026-12-09T19:26:24.130Z",
+      "categories": [
+        "design",
+        "verification"
+      ],
+      "sourceKey": "ashby:matx"
+    },
     {
       "id": "d905c58a9c17",
       "title": "RTL Engineer",
@@ -23,6 +157,19 @@
       "region": "global",
       "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761672005",
       "postedAt": "2026-12-08T11:25:47.000Z",
+      "categories": [
+        "process"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "1c21f5230dd9",
+      "title": "Process Engineer – Laser Technology & Traceability",
+      "company": "Astera Labs",
+      "location": "Aachen, North Rhine-Westphalia, Germany",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761671005",
+      "postedAt": "2026-12-08T11:17:02.000Z",
       "categories": [
         "process"
       ],
@@ -577,10 +724,10 @@
       "sourceKey": "greenhouse:lightmatter"
     },
     {
-      "id": "35d94493cb63",
+      "id": "ee4d0cef98d9",
       "title": "Emulation Engineer",
       "company": "MatX",
-      "location": "Israel · Remote",
+      "location": "Tel Aviv · Remote",
       "region": "remote",
       "url": "https://jobs.ashbyhq.com/matx/267e3a2b-2bf0-43c0-b81a-088e7e6e4b06",
       "postedAt": "2026-11-11T19:08:46.791Z",
@@ -694,8 +841,8 @@
       "sourceKey": "greenhouse:lightmatter"
     },
     {
-      "id": "4b1f0d9810f5",
-      "title": "Principal Formal Verification Engineer",
+      "id": "6c5793539c1f",
+      "title": "Formal Verification Director",
       "company": "Astera Labs",
       "location": "Bengaluru, Karnataka, India",
       "region": "india",
@@ -718,19 +865,6 @@
         "process"
       ],
       "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "e7db4c7f8fe1",
-      "title": "Design Verification Engineer",
-      "company": "MatX",
-      "location": "Mountain View (HQ) or Remote · Remote",
-      "region": "remote",
-      "url": "https://jobs.ashbyhq.com/matx/8abaab55-daa7-49c6-af53-5856f033cd22",
-      "postedAt": "2026-11-03T21:11:21.069Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "ashby:matx"
     },
     {
       "id": "d32c22d4268f",
@@ -1073,10 +1207,10 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "f22fc03ad96e",
+      "id": "c344b9260bdc",
       "title": "Design Verification Engineer - Compute",
       "company": "MatX",
-      "location": "Mountain View (HQ) or Remote · Remote",
+      "location": "Remote · Remote",
       "region": "remote",
       "url": "https://jobs.ashbyhq.com/matx/755e36f1-3186-4607-9037-f5a719e4740a",
       "postedAt": "2026-10-22T18:13:45.535Z",
@@ -1112,10 +1246,10 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "c653489ac35f",
+      "id": "0d0a787f3dcf",
       "title": "Microarchitect and RTL Designer - Compute",
       "company": "MatX",
-      "location": "Mountain View (HQ) or Remote · Remote",
+      "location": "Remote · Remote",
       "region": "remote",
       "url": "https://jobs.ashbyhq.com/matx/ab003575-d749-497c-8c0d-ecfd2fce8d63",
       "postedAt": "2026-10-19T21:47:39.218Z",
@@ -1950,19 +2084,6 @@
       "sourceKey": "ashby:etched"
     },
     {
-      "id": "0b7946e9b78d",
-      "title": "Senior SoC Power Analysis & Optimization Engineer",
-      "company": "MatX",
-      "location": "Mountain View (HQ) or Remote · Remote",
-      "region": "remote",
-      "url": "https://jobs.ashbyhq.com/matx/75043d8d-78f5-433a-bc29-370e46636bec",
-      "postedAt": "2026-07-22T20:30:08.680Z",
-      "categories": [
-        "design"
-      ],
-      "sourceKey": "ashby:matx"
-    },
-    {
       "id": "874067109c44",
       "title": "Principal CAD Methodology Engineer, Physical Design",
       "company": "Astera Labs",
@@ -2397,20 +2518,6 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "751ea7551f4f",
-      "title": "SOC Micro-Architect and RTL Designer",
-      "company": "MatX",
-      "location": "Mountain View (HQ) or Remote · Remote",
-      "region": "remote",
-      "url": "https://jobs.ashbyhq.com/matx/33d1567b-9b09-4a78-8287-5b7aa676a725",
-      "postedAt": "2026-05-19T21:58:39.536Z",
-      "categories": [
-        "design",
-        "architecture"
-      ],
-      "sourceKey": "ashby:matx"
-    },
-    {
       "id": "0e2a4c354bed",
       "title": "Formal Verification Engineer",
       "company": "MatX",
@@ -2435,20 +2542,6 @@
         "verification"
       ],
       "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
-      "id": "d2b5fe54de5b",
-      "title": "Serdes Failure Analysis Engineer (NCG)",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4695147005",
-      "postedAt": "2026-05-13T20:43:51.000Z",
-      "categories": [
-        "analog",
-        "process"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "e4e063439bfe",
@@ -2596,10 +2689,10 @@
       "sourceKey": "ashby:etched"
     },
     {
-      "id": "e8181025c073",
+      "id": "a5eb4c84fc85",
       "title": "Rust SW-Silicon Co-verification Engineer",
       "company": "MatX",
-      "location": "Mountain View (HQ) or Remote · Remote",
+      "location": "Mountain View · Remote",
       "region": "remote",
       "url": "https://jobs.ashbyhq.com/matx/54a20839-9e7f-49c2-9f22-198cee29b590",
       "postedAt": "2026-04-13T22:55:47.649Z",
@@ -3207,20 +3300,6 @@
       "categories": [
         "design",
         "physical"
-      ],
-      "sourceKey": "ashby:matx"
-    },
-    {
-      "id": "3264bc7c23c6",
-      "title": "SoC Design Verification Engineer",
-      "company": "MatX",
-      "location": "Mountain View (HQ) or Remote · Remote",
-      "region": "remote",
-      "url": "https://jobs.ashbyhq.com/matx/a8f5e7ab-6938-43f4-ae56-d0a4d316f53c",
-      "postedAt": "2024-02-16T17:47:37.037Z",
-      "categories": [
-        "design",
-        "verification"
       ],
       "sourceKey": "ashby:matx"
     },
