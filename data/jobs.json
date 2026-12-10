@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T21:14:40.646Z",
-  "count": 253,
+  "generatedAt": "2026-12-10T09:47:21.076Z",
+  "count": 252,
   "items": [
     {
       "id": "0cb5a5da3be0",
@@ -1113,20 +1113,6 @@
         "verification"
       ],
       "sourceKey": "greenhouse:sambanovasystems"
-    },
-    {
-      "id": "8783933d81b2",
-      "title": "Synthesis & STA Engineer – High-Speed SerDes",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4748148005",
-      "postedAt": "2026-10-27T17:35:59.000Z",
-      "categories": [
-        "physical",
-        "analog"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "2ab486e62884",
