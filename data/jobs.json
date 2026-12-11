@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-11T05:57:02.071Z",
-  "count": 252,
+  "generatedAt": "2026-12-11T23:40:19.999Z",
+  "count": 249,
   "items": [
+    {
+      "id": "69029eb1d5b4",
+      "title": "Tech Lead, ATE Test Engineer",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4762903005",
+      "postedAt": "2026-12-11T22:24:53.000Z",
+      "categories": [
+        "dft"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "0cb5a5da3be0",
       "title": "Silicon Validation Engineer",
@@ -670,19 +683,6 @@
         "verification"
       ],
       "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "3c6be1a9098e",
-      "title": "DFT Engineer (Contractor)",
-      "company": "Tenstorrent",
-      "location": "Santa Clara, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5293941007",
-      "postedAt": "2026-11-16T17:30:50.000Z",
-      "categories": [
-        "dft"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
     },
     {
       "id": "3d6b9587c00d",
@@ -1469,19 +1469,6 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "bbddf14feb9d",
-      "title": "Physical Design Engineer, Timing",
-      "company": "Tenstorrent",
-      "location": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5246301007",
-      "postedAt": "2026-09-22T20:51:43.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
       "id": "cea49e6ac191",
       "title": "Silicon Design Architect",
       "company": "Astera Labs",
@@ -1716,16 +1703,15 @@
       "sourceKey": "ashby:etched"
     },
     {
-      "id": "683f0b967f9b",
-      "title": "Formal Verification and RTL Design Software Engineer",
+      "id": "0fbe221c2ab9",
+      "title": "Applied AI for Custom Silicon (Analog & Photonics)",
       "company": "Astera Labs",
       "location": "San Jose, California, United States",
       "region": "global",
       "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4728001005",
       "postedAt": "2026-08-31T21:19:09.000Z",
       "categories": [
-        "design",
-        "verification"
+        "analog"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
@@ -2543,20 +2529,6 @@
       "sourceKey": "ashby:etched"
     },
     {
-      "id": "4d8566ee74b9",
-      "title": "Full-Chip Physical Design Verification Engineer",
-      "company": "Tenstorrent",
-      "location": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5126693007",
-      "postedAt": "2026-05-01T21:03:16.000Z",
-      "categories": [
-        "verification",
-        "physical"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
       "id": "2416870cbaa2",
       "title": "Physical Design Engineer",
       "company": "Tenstorrent",
@@ -2607,19 +2579,6 @@
         "architecture"
       ],
       "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "61fa3635335a",
-      "title": "Top Level Physical Design Engineer",
-      "company": "Tenstorrent",
-      "location": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5108447007",
-      "postedAt": "2026-04-16T15:02:41.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
     },
     {
       "id": "e29e2ea2b40a",
