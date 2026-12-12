@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:40:19.999Z",
+  "generatedAt": "2026-12-12T14:53:45.718Z",
   "count": 240,
   "items": [
     {
@@ -757,6 +757,21 @@
       "topics": [
         "india",
         "manufacturing"
+      ]
+    },
+    {
+      "id": "5566855f5ae2",
+      "title": "Chip Industry Week In Review",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-167/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-11T08:01:36.000Z",
+      "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record…",
+      "topics": [
+        "design",
+        "manufacturing",
+        "packaging",
+        "ai",
+        "policy"
       ]
     },
     {
@@ -2468,17 +2483,6 @@
       ]
     },
     {
-      "id": "7a05fdd0dd33",
-      "title": "The Future Of Memory: Where HBM Goes Next",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94Z0lzM09FWFR1NVVra2FWMWdDMWcwTDdISS1oT05HRTl3R0hBdUNidTdFRGdDOWhDWXZMdV9DNUhZNFMtUGlKSVVEeW1ObGZUN2JJUjE0TnVtZUpJUGtDYXROSmtOMGdiY2hEVGZQcHV3UkI5bU1BcA?oc=5",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-10T08:32:49.000Z",
-      "summary": "",
-      "topics": [
-        "packaging"
-      ]
-    },
-    {
       "id": "02b81a0d8595",
       "title": "Nikon targets AI chip packaging with large-panel lithography",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNXYxWkVDQlliZVQ5bmVoMXdMdUlNMjAzV2FQZzlRLThsWE9ENVdTVjFqMTBWQ1ZxdGNuQjI3aXJjbXBlc002QXVYSEwya0k5d2c1UjFERTZ2Q0JqUnRUSm1fejk5eEdxNUZmbnNmdjRmWG5sYXNjcVhHcUEzTDJ2LXMtSGdXT3MzVTI2c19Gd19ObC1u?oc=5",
@@ -2536,6 +2540,17 @@
       ]
     },
     {
+      "id": "7a05fdd0dd33",
+      "title": "The Future Of Memory: Where HBM Goes Next",
+      "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+      "source": "SemiEngineering",
+      "publishedAt": "2026-12-10T08:08:02.000Z",
+      "summary": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post The Future Of Memory: Where HBM Goes Next appeared first on Semiconductor…",
+      "topics": [
+        "packaging"
+      ]
+    },
+    {
       "id": "d361ff99af2d",
       "title": "Closing The Silicon Photonics Verification Gap",
       "url": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
@@ -2574,17 +2589,6 @@
       "publishedAt": "2026-12-10T08:02:49.000Z",
       "summary": "8-bit floating-point instructions, from conversion and scaling to dot products, matrix multiplication, and outer products. The post Introduction To FP8 Formats: Part 2 appeared first on Semiconductor Engineering .",
       "topics": []
-    },
-    {
-      "id": "578a66880478",
-      "title": "Assam CM invites Japanese chipmaking materials leader Nitto Denko to join state's emerging semiconductor ecosystem",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcXMxRnZDUGdWUGJLRmZtR01ha0NfeGx0TG1PR0FFem1ERVY4WWg3SHVhYWo2YlpZTktkQjRCX1JBMmRhZXF5XzYwalZqVHE1S3dWM3BrS3lQbXljU2hxMm9zQmp2U3IydDhtbFVlZElFdjA1UW84Unhxcm5IYVNGTjdfYnhiWnZxZHBhR2dud1JPTWRHVHVROXB5YVNram1qVmdWQXZXWWt1U2lUMS1FbnphZVpueGUxcllCQU52em5Lc3Z1VEVDZHBZZldLX3ZXai02OUdkek9XenczeDQ4X0NjVGhiYVQ5bjJuYjUwRGktanF5WkhYQXoyVGRFdzFvR2xsVHAwZFZ4UQ?oc=5",
-      "source": "ANI News",
-      "publishedAt": "2026-12-10T08:02:00.000Z",
-      "summary": "",
-      "topics": [
-        "india"
-      ]
     }
   ]
 }
