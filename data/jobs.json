@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T23:40:19.999Z",
-  "count": 249,
+  "generatedAt": "2026-12-13T21:51:05.441Z",
+  "count": 248,
   "items": [
     {
       "id": "69029eb1d5b4",
@@ -1950,19 +1950,6 @@
         "physical"
       ],
       "sourceKey": "greenhouse:lightmatter"
-    },
-    {
-      "id": "8a948e009ad3",
-      "title": "Senior Principal ASIC Design Engineer",
-      "company": "Astera Labs",
-      "location": "Germany (Onsite)",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4720467005",
-      "postedAt": "2026-08-02T12:43:10.000Z",
-      "categories": [
-        "design"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "1af43ff31fd8",
