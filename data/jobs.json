@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T21:51:05.441Z",
-  "count": 248,
+  "generatedAt": "2026-12-14T14:23:11.352Z",
+  "count": 244,
   "items": [
     {
       "id": "69029eb1d5b4",
@@ -161,32 +161,6 @@
         "design"
       ],
       "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
-      "id": "6a61f0d945d5",
-      "title": "Process Engineer - Cable Assembly",
-      "company": "Astera Labs",
-      "location": "Aachen, North Rhine-Westphalia, Germany",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761672005",
-      "postedAt": "2026-12-08T11:25:47.000Z",
-      "categories": [
-        "process"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "1c21f5230dd9",
-      "title": "Process Engineer – Laser Technology & Traceability",
-      "company": "Astera Labs",
-      "location": "Aachen, North Rhine-Westphalia, Germany",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761671005",
-      "postedAt": "2026-12-08T11:17:02.000Z",
-      "categories": [
-        "process"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "b31eb10f0b9f",
@@ -1755,19 +1729,6 @@
       "sourceKey": "greenhouse:lightmatter"
     },
     {
-      "id": "d82ddaa7fa10",
-      "title": "Senior RTL Design Engineer",
-      "company": "SambaNova",
-      "location": "Austin, Texas, United States; San Jose, California, United States",
-      "region": "global",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6147624004",
-      "postedAt": "2026-08-20T12:33:42.000Z",
-      "categories": [
-        "design"
-      ],
-      "sourceKey": "greenhouse:sambanovasystems"
-    },
-    {
       "id": "fdfb05856ff6",
       "title": "Principal RTL Design Engineer",
       "company": "SambaNova",
@@ -2292,19 +2253,6 @@
       "sourceKey": "ashby:matx"
     },
     {
-      "id": "9c72693955c8",
-      "title": "Junior Physical Design Engineer",
-      "company": "Astera Labs",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4705844005",
-      "postedAt": "2026-06-15T06:01:47.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "a7f25f2183ad",
       "title": "Hardware Design Engineering, Director - OEM, Silicon Validation Platforms & Rack-Scale Design - Taiwan",
       "company": "Astera Labs",
@@ -2424,8 +2372,8 @@
       "sourceKey": "greenhouse:tenstorrent"
     },
     {
-      "id": "118825225312",
-      "title": "Sr/Staff Engineer, Design Verification,System IP",
+      "id": "e44d1c8f838b",
+      "title": "Sr/Staff Engineer, Formal Verification,System IP",
       "company": "Tenstorrent",
       "location": "Bengaluru, Karnataka, India",
       "region": "india",
