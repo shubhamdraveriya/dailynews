@@ -1,7 +1,59 @@
 {
-  "generatedAt": "2026-12-14T14:23:11.352Z",
-  "count": 244,
+  "generatedAt": "2026-12-15T12:03:51.871Z",
+  "count": 250,
   "items": [
+    {
+      "id": "11116600e8da",
+      "title": "ASIC Design Chip Lead",
+      "company": "Astera Labs",
+      "location": "Haifa District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4764694005",
+      "postedAt": "2026-12-15T10:36:34.000Z",
+      "categories": [
+        "design"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "d368dd13902a",
+      "title": "ASIC Design Chip Lead",
+      "company": "Astera Labs",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4764690005",
+      "postedAt": "2026-12-15T10:22:39.000Z",
+      "categories": [
+        "design"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "cff804b8161b",
+      "title": "Staff/ Principal Design Verification Engineer | Israel Site (L3-L4)",
+      "company": "Astera Labs",
+      "location": "Haifa District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4764332005",
+      "postedAt": "2026-12-14T18:09:53.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "3ad3c1246464",
+      "title": "Senior Design Verification Engineer",
+      "company": "Astera Labs",
+      "location": "Haifa District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4764331005",
+      "postedAt": "2026-12-14T18:08:13.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "69029eb1d5b4",
       "title": "Tech Lead, ATE Test Engineer",
@@ -161,6 +213,19 @@
         "design"
       ],
       "sourceKey": "greenhouse:tenstorrent"
+    },
+    {
+      "id": "6a61f0d945d5",
+      "title": "Process Engineer - Cable Assembly",
+      "company": "Astera Labs",
+      "location": "Aachen, North Rhine-Westphalia, Germany",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761672005",
+      "postedAt": "2026-12-08T11:25:47.000Z",
+      "categories": [
+        "process"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "b31eb10f0b9f",
@@ -2251,6 +2316,19 @@
         "architecture"
       ],
       "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "9c72693955c8",
+      "title": "Junior Physical Design Engineer",
+      "company": "Astera Labs",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4705844005",
+      "postedAt": "2026-06-15T06:01:47.000Z",
+      "categories": [
+        "physical"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "a7f25f2183ad",
