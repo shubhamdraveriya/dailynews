@@ -1,7 +1,72 @@
 {
-  "generatedAt": "2026-12-15T12:03:51.871Z",
-  "count": 250,
+  "generatedAt": "2026-12-16T05:59:15.401Z",
+  "count": 256,
   "items": [
+    {
+      "id": "84dc1a5dd517",
+      "title": "Technical Lead Design Verification Engineer",
+      "company": "Astera Labs",
+      "location": "Toronto, Ontario, Canada",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4754840005",
+      "postedAt": "2026-12-15T22:36:12.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "6f4354c8ee51",
+      "title": "Senior Digital Design Engineer",
+      "company": "Astera Labs",
+      "location": "Toronto, Ontario, Canada",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4764889005",
+      "postedAt": "2026-12-15T22:31:25.000Z",
+      "categories": [
+        "design"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "d74487a0c57f",
+      "title": "Sr. Principal Signal and Power Integrity Engineer",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4763340005",
+      "postedAt": "2026-12-15T21:17:07.000Z",
+      "categories": [
+        "physical"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "c6a007eadcc0",
+      "title": "Silicon Validation Engineer",
+      "company": "MatX",
+      "location": "Mountain View · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/8b311f6f-8ec1-4514-9544-70f721e6ffd5",
+      "postedAt": "2026-12-15T18:51:06.306Z",
+      "categories": [
+        "validation"
+      ],
+      "sourceKey": "ashby:matx"
+    },
+    {
+      "id": "3f01f3a871e8",
+      "title": "RTL Engineer, Die-to-Die Link Layer",
+      "company": "Tenstorrent",
+      "location": "Santa Clara, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5324902007",
+      "postedAt": "2026-12-15T18:47:31.000Z",
+      "categories": [
+        "design"
+      ],
+      "sourceKey": "greenhouse:tenstorrent"
+    },
     {
       "id": "11116600e8da",
       "title": "ASIC Design Chip Lead",
@@ -464,15 +529,16 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "3d820436c63d",
-      "title": "SoC System Architect",
+      "id": "d325a148ddc0",
+      "title": "Server CPU SoC Architect",
       "company": "Tenstorrent",
       "location": "Austin, Texas, United States; Santa Clara, California, United States",
       "region": "global",
       "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5309734007",
       "postedAt": "2026-11-25T20:37:10.000Z",
       "categories": [
-        "design"
+        "design",
+        "architecture"
       ],
       "sourceKey": "greenhouse:tenstorrent"
     },
@@ -1480,6 +1546,20 @@
         "verification"
       ],
       "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "de88d2ddd012",
+      "title": "Mixed Signal IC Layout Engineer",
+      "company": "Tenstorrent",
+      "location": "Santa Clara, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5227711007",
+      "postedAt": "2026-09-28T19:29:12.000Z",
+      "categories": [
+        "physical",
+        "analog"
+      ],
+      "sourceKey": "greenhouse:tenstorrent"
     },
     {
       "id": "3846436c05f2",
