@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:59:15.401Z",
-  "count": 256,
+  "generatedAt": "2026-12-17T00:15:03.608Z",
+  "count": 257,
   "items": [
     {
       "id": "84dc1a5dd517",
@@ -287,6 +287,19 @@
       "region": "global",
       "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761672005",
       "postedAt": "2026-12-08T11:25:47.000Z",
+      "categories": [
+        "process"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "1c21f5230dd9",
+      "title": "Process Engineer – Laser Technology & Traceability",
+      "company": "Astera Labs",
+      "location": "Aachen, North Rhine-Westphalia, Germany",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761671005",
+      "postedAt": "2026-12-08T11:17:02.000Z",
       "categories": [
         "process"
       ],
