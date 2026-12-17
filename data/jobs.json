@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-17T00:15:03.608Z",
-  "count": 257,
+  "generatedAt": "2026-12-17T06:08:30.843Z",
+  "count": 258,
   "items": [
+    {
+      "id": "df0ecf6e6d27",
+      "title": "Staff Engineer, CPU Formal Verification",
+      "company": "Tenstorrent",
+      "location": "Austin, Texas, United States; Santa Clara, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5289249007",
+      "postedAt": "2026-12-17T00:31:48.000Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "greenhouse:tenstorrent"
+    },
     {
       "id": "84dc1a5dd517",
       "title": "Technical Lead Design Verification Engineer",
