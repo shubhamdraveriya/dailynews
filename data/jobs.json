@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-17T13:19:55.675Z",
+  "generatedAt": "2026-12-17T19:46:35.233Z",
   "count": 259,
   "items": [
+    {
+      "id": "3815474e085c",
+      "title": "Senior Principal Power IP Design/Validation Engineer",
+      "company": "SambaNova",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6298558004",
+      "postedAt": "2026-12-17T18:55:08.000Z",
+      "categories": [
+        "design",
+        "validation"
+      ],
+      "sourceKey": "greenhouse:sambanovasystems"
+    },
     {
       "id": "e3ed3ebb4e74",
       "title": "DFT Team Lead",
@@ -2934,19 +2948,6 @@
         "dft"
       ],
       "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "6d51aa4ddf01",
-      "title": "STA Physical Design Engineer, Senior Principal",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4663875005",
-      "postedAt": "2026-02-24T01:49:02.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "f6456b22f878",
