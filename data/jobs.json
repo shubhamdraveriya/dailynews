@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-17T06:08:30.843Z",
-  "count": 258,
+  "generatedAt": "2026-12-17T13:19:55.675Z",
+  "count": 259,
   "items": [
+    {
+      "id": "e3ed3ebb4e74",
+      "title": "DFT Team Lead",
+      "company": "Astera Labs",
+      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4765368005",
+      "postedAt": "2026-12-17T09:51:46.000Z",
+      "categories": [
+        "dft"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "df0ecf6e6d27",
       "title": "Staff Engineer, CPU Formal Verification",
