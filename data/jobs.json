@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-18T00:43:13.582Z",
-  "count": 257,
+  "generatedAt": "2026-12-18T17:44:28.954Z",
+  "count": 254,
   "items": [
+    {
+      "id": "67154160c4d8",
+      "title": "Principal SerDes Bring-up Validation Engineer",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4765825005",
+      "postedAt": "2026-12-18T16:58:47.000Z",
+      "categories": [
+        "analog",
+        "validation"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "3815474e085c",
       "title": "Senior Principal Power IP Design/Validation Engineer",
@@ -1195,32 +1209,6 @@
       "sourceKey": "greenhouse:sambanovasystems"
     },
     {
-      "id": "798d1cbbbd0c",
-      "title": "Senior Design Verification Engineer, AI Hardware",
-      "company": "Tenstorrent",
-      "location": "Belgrade, Serbia",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5277430007",
-      "postedAt": "2026-10-28T10:17:52.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
-      "id": "c1bb621d9844",
-      "title": "Staff Design Verification Engineer, AI Hardware",
-      "company": "Tenstorrent",
-      "location": "Belgrade, Serbia",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5277434007",
-      "postedAt": "2026-10-28T10:17:42.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
       "id": "f9e4b4a8e873",
       "title": "Post-Silicon Validation Engineer, New Grad",
       "company": "SambaNova",
@@ -1457,19 +1445,6 @@
       "sourceKey": "greenhouse:asteralabs"
     },
     {
-      "id": "c5340f5b38f1",
-      "title": "Principal Physical Design Engineer",
-      "company": "Astera Labs",
-      "location": "Ahmedabad, Gujarat, India",
-      "region": "india",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4742864005",
-      "postedAt": "2026-10-12T05:29:15.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "20b0737c75e6",
       "title": "Principal Physical Design CAD Engineer",
       "company": "Astera Labs",
@@ -1494,20 +1469,6 @@
         "dft"
       ],
       "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
-      "id": "e6c52d7d1729",
-      "title": "Principal SerDes Bring-up Validation Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4733814005",
-      "postedAt": "2026-10-05T17:54:34.000Z",
-      "categories": [
-        "analog",
-        "validation"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "7146ff3d301c",
