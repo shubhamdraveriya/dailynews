@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T19:46:35.233Z",
-  "count": 259,
+  "generatedAt": "2026-12-18T00:43:13.582Z",
+  "count": 257,
   "items": [
     {
       "id": "3815474e085c",
@@ -984,19 +984,6 @@
         "dft"
       ],
       "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
-      "id": "e2dd1ca51f14",
-      "title": "Photonics Characterization Intern- Winter 2026",
-      "company": "Lightmatter",
-      "location": "Boston, MA",
-      "region": "global",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5473572008?gh_jid=5473572008",
-      "postedAt": "2026-11-05T21:40:53.000Z",
-      "categories": [
-        "validation"
-      ],
-      "sourceKey": "greenhouse:lightmatter"
     },
     {
       "id": "6c5793539c1f",
@@ -3076,19 +3063,6 @@
       "postedAt": "2025-12-30T22:30:53.000Z",
       "categories": [
         "design"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "40452c3e14d2",
-      "title": "Principal ATE Test Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4637712005",
-      "postedAt": "2025-12-19T19:25:25.000Z",
-      "categories": [
-        "dft"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
