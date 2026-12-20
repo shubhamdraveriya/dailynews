@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-18T17:44:28.954Z",
-  "count": 254,
+  "generatedAt": "2026-12-20T12:31:06.503Z",
+  "count": 255,
   "items": [
+    {
+      "id": "65a70f935698",
+      "title": "DFT Team Lead",
+      "company": "Astera Labs",
+      "location": "Haifa District, Israel",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4766146005",
+      "postedAt": "2026-12-20T07:02:04.000Z",
+      "categories": [
+        "dft"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "67154160c4d8",
       "title": "Principal SerDes Bring-up Validation Engineer",
