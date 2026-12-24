@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-24T01:31:38.115Z",
+  "generatedAt": "2026-12-24T10:34:38.146Z",
   "count": 252,
   "items": [
+    {
+      "id": "1f0f7f149be6",
+      "title": "Substrate IC Package Layout Design Engineer",
+      "company": "Etched",
+      "location": "San Jose",
+      "region": "global",
+      "url": "https://jobs.ashbyhq.com/Etched/5107e1a7-043d-4fa9-820e-84cfa9223a0b",
+      "postedAt": "2026-12-24T02:05:03.412Z",
+      "categories": [
+        "physical"
+      ],
+      "sourceKey": "ashby:etched"
+    },
     {
       "id": "24b2c1b50db4",
       "title": "Emulation Engineer",
@@ -1858,19 +1871,6 @@
       "postedAt": "2026-08-27T16:53:09.840Z",
       "categories": [
         "process"
-      ],
-      "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "3e20ff16d1f2",
-      "title": "Substrate IC Package Layout Design Engineer",
-      "company": "Etched",
-      "location": "San Jose",
-      "region": "global",
-      "url": "https://jobs.ashbyhq.com/Etched/4e770111-c9c1-457d-8530-c3dd28971b3a",
-      "postedAt": "2026-08-27T16:50:57.000Z",
-      "categories": [
-        "physical"
       ],
       "sourceKey": "ashby:etched"
     },
