@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-23T19:04:38.450Z",
+  "generatedAt": "2026-12-24T01:31:38.115Z",
   "count": 240,
   "items": [
+    {
+      "id": "b210932a9588",
+      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+      "url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+      "source": "EE Times",
+      "publishedAt": "2026-12-23T23:00:00.000Z",
+      "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products. The post Siemens Targets Chipmakers’ Homegrown Verification…",
+      "topics": [
+        "design"
+      ]
+    },
     {
       "id": "9e3367d702c6",
       "title": "Semiconductor valuations slide below S&P 500 as Micron tops low P/E list",
@@ -2480,17 +2491,6 @@
       "summary": "",
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "1bfb2b1cae72",
-      "title": "Can AI Capture Chip Design Expertise?",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsSEVDbmlXVnpRaDBBb2s2SHRaRklRUkJqb1JXYjFhanA1djI4VnlCUi1qdWFBZWV5V29CZnJ5SVRrWnBnWlktbi1WM2JmQVM5X19nb1hORk1Kc044MGc1eFgwQ25Db3J1QWVWTmVDTUNCTnc?oc=5",
-      "source": "Semiconductor Engineering",
-      "publishedAt": "2026-12-22T08:35:40.000Z",
-      "summary": "",
-      "topics": [
-        "design"
       ]
     },
     {

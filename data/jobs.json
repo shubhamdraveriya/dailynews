@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-23T19:04:38.450Z",
-  "count": 254,
+  "generatedAt": "2026-12-24T01:31:38.115Z",
+  "count": 252,
   "items": [
+    {
+      "id": "24b2c1b50db4",
+      "title": "Emulation Engineer",
+      "company": "MatX",
+      "location": "Mountain View · Remote",
+      "region": "remote",
+      "url": "https://jobs.ashbyhq.com/matx/234d520b-58ad-4f81-aaf6-ea4b6833f965",
+      "postedAt": "2026-12-23T22:40:21.442Z",
+      "categories": [
+        "verification"
+      ],
+      "sourceKey": "ashby:matx"
+    },
     {
       "id": "7eff98b46696",
       "title": "Tech Lead Photonics Layout Engineer",
@@ -211,19 +224,6 @@
         "dft"
       ],
       "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "0cb5a5da3be0",
-      "title": "Silicon Validation Engineer",
-      "company": "MatX",
-      "location": "Tel Aviv · Remote",
-      "region": "remote",
-      "url": "https://jobs.ashbyhq.com/matx/6a550e45-e9fd-410a-bcf6-3bfc41d5790a",
-      "postedAt": "2026-12-09T21:05:36.863Z",
-      "categories": [
-        "validation"
-      ],
-      "sourceKey": "ashby:matx"
     },
     {
       "id": "5f29a6c01b3f",
@@ -920,19 +920,6 @@
         "architecture"
       ],
       "sourceKey": "greenhouse:lightmatter"
-    },
-    {
-      "id": "ee4d0cef98d9",
-      "title": "Emulation Engineer",
-      "company": "MatX",
-      "location": "Tel Aviv · Remote",
-      "region": "remote",
-      "url": "https://jobs.ashbyhq.com/matx/267e3a2b-2bf0-43c0-b81a-088e7e6e4b06",
-      "postedAt": "2026-11-11T19:08:46.791Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "ashby:matx"
     },
     {
       "id": "6a344d4e349b",
@@ -2042,19 +2029,6 @@
       "postedAt": "2026-08-12T15:50:58.000Z",
       "categories": [
         "physical"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
-      "id": "bc9d073d8add",
-      "title": "CPU Microarchitect, Vector and Matrix Compute",
-      "company": "Tenstorrent",
-      "location": "Santa Clara, California, United States; Spain",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5204564007",
-      "postedAt": "2026-08-10T14:35:48.000Z",
-      "categories": [
-        "architecture"
       ],
       "sourceKey": "greenhouse:tenstorrent"
     },
