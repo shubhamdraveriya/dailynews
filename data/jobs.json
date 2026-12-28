@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T10:34:38.146Z",
-  "count": 252,
+  "generatedAt": "2026-12-28T22:36:29.917Z",
+  "count": 251,
   "items": [
     {
       "id": "1f0f7f149be6",
@@ -1743,19 +1743,6 @@
         "design"
       ],
       "sourceKey": "greenhouse:sambanovasystems"
-    },
-    {
-      "id": "5e1bc8649d48",
-      "title": "Manager Design Verification",
-      "company": "Astera Labs",
-      "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4729033005",
-      "postedAt": "2026-09-14T14:20:28.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "2cbc8bcf1173",
