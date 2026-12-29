@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:21:29.783Z",
-  "count": 250,
+  "generatedAt": "2026-12-29T23:44:49.414Z",
+  "count": 248,
   "items": [
     {
       "id": "1f0f7f149be6",
@@ -1274,19 +1274,6 @@
       "sourceKey": "greenhouse:sambanovasystems"
     },
     {
-      "id": "2ab486e62884",
-      "title": "Senior Design Verification Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4737858005",
-      "postedAt": "2026-10-27T12:36:43.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "a4f37db7f64d",
       "title": "Principal Verification Engineer",
       "company": "Astera Labs",
@@ -1508,19 +1495,6 @@
         "design"
       ],
       "sourceKey": "greenhouse:tenstorrent"
-    },
-    {
-      "id": "988960176a49",
-      "title": "Principal Verification Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4738838005",
-      "postedAt": "2026-09-29T13:01:30.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "fcbcbdd4435e",
@@ -1808,19 +1782,6 @@
         "validation"
       ],
       "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "0fbe221c2ab9",
-      "title": "Applied AI for Custom Silicon (Analog & Photonics)",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4728001005",
-      "postedAt": "2026-08-31T21:19:09.000Z",
-      "categories": [
-        "analog"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "8073298ecc2b",
@@ -2423,6 +2384,19 @@
       "categories": [
         "design",
         "physical"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "87faf8f2790f",
+      "title": "Hardware Design Engineering, Senior Director - Signal Connectivity Rack-Scale Platforms",
+      "company": "Astera Labs",
+      "location": "San Jose, California, United States",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4702153005",
+      "postedAt": "2026-06-03T23:01:53.000Z",
+      "categories": [
+        "design"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
@@ -3265,10 +3239,10 @@
       "sourceKey": "ashby:matx"
     },
     {
-      "id": "a6d11a94f63c",
+      "id": "9038716f6f11",
       "title": "Staff Design Verification Engineer, AI HW",
       "company": "Tenstorrent",
-      "location": "Austin, Texas, United States; Belgrade, Serbia; Toronto, Ontario, Canada; Zürich, Switzerland",
+      "location": "Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
       "region": "global",
       "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4118635007",
       "postedAt": "2023-10-25T19:42:24.000Z",
