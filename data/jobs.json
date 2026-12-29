@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T22:36:29.917Z",
-  "count": 251,
+  "generatedAt": "2026-12-29T17:21:29.783Z",
+  "count": 250,
   "items": [
     {
       "id": "1f0f7f149be6",
@@ -1363,19 +1363,6 @@
         "verification"
       ],
       "sourceKey": "ashby:matx"
-    },
-    {
-      "id": "c044a01812bd",
-      "title": "Principal Physical Design Engineer",
-      "company": "Astera Labs",
-      "location": "Bengaluru, Karnataka, India",
-      "region": "india",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4746472005",
-      "postedAt": "2026-10-22T11:26:45.000Z",
-      "categories": [
-        "physical"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
     },
     {
       "id": "9abd7876f435",
