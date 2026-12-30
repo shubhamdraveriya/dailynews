@@ -1,7 +1,60 @@
 {
-  "generatedAt": "2026-12-29T23:44:49.414Z",
-  "count": 248,
+  "generatedAt": "2026-12-30T06:42:53.627Z",
+  "count": 250,
   "items": [
+    {
+      "id": "2129c1eb1925",
+      "title": "Physical Design AMS Engineer (Intern)",
+      "company": "Astera Labs",
+      "location": "Singapore, Singapore",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4767405005",
+      "postedAt": "2026-12-30T04:39:02.000Z",
+      "categories": [
+        "physical",
+        "analog"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "0c04e31140b9",
+      "title": "Analog/Mixed Signal Design Engineer (Intern)",
+      "company": "Astera Labs",
+      "location": "Singapore, Singapore",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4767404005",
+      "postedAt": "2026-12-30T04:30:42.000Z",
+      "categories": [
+        "analog"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "0f3e33a53a0e",
+      "title": "Analog/Mixed-Signal IC Design Engineer",
+      "company": "Astera Labs",
+      "location": "Singapore, Singapore",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4761579005",
+      "postedAt": "2026-12-30T04:18:44.000Z",
+      "categories": [
+        "analog"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
+    {
+      "id": "804d3e0e6d37",
+      "title": "Layout Engineer Intern",
+      "company": "Astera Labs",
+      "location": "Singapore, Singapore",
+      "region": "global",
+      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4767403005",
+      "postedAt": "2026-12-30T03:17:41.000Z",
+      "categories": [
+        "physical"
+      ],
+      "sourceKey": "greenhouse:asteralabs"
+    },
     {
       "id": "1f0f7f149be6",
       "title": "Substrate IC Package Layout Design Engineer",
@@ -1261,19 +1314,6 @@
       "sourceKey": "greenhouse:sambanovasystems"
     },
     {
-      "id": "01d01dfbe323",
-      "title": "Design Verification Engineer, New Grad",
-      "company": "SambaNova",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6236595004",
-      "postedAt": "2026-10-27T21:58:56.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:sambanovasystems"
-    },
-    {
       "id": "a4f37db7f64d",
       "title": "Principal Verification Engineer",
       "company": "Astera Labs",
@@ -1401,19 +1441,6 @@
       "postedAt": "2026-10-15T17:29:25.000Z",
       "categories": [
         "design"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
-      "id": "e9fe3da74310",
-      "title": "Analog Mixed Signal Design Engineer",
-      "company": "Astera Labs",
-      "location": "Singapore, Singapore",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4741623005",
-      "postedAt": "2026-10-13T08:27:15.000Z",
-      "categories": [
-        "analog"
       ],
       "sourceKey": "greenhouse:asteralabs"
     },
