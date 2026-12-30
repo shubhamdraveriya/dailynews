@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T06:42:53.627Z",
-  "count": 250,
+  "generatedAt": "2026-12-30T23:42:45.228Z",
+  "count": 248,
   "items": [
     {
       "id": "2129c1eb1925",
@@ -1524,19 +1524,6 @@
       "sourceKey": "greenhouse:tenstorrent"
     },
     {
-      "id": "fcbcbdd4435e",
-      "title": "Senior Design Verification Engineer",
-      "company": "Astera Labs",
-      "location": "San Jose, California, United States",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/asteralabs/jobs/4738049005",
-      "postedAt": "2026-09-28T21:15:04.000Z",
-      "categories": [
-        "verification"
-      ],
-      "sourceKey": "greenhouse:asteralabs"
-    },
-    {
       "id": "45e3486a55ef",
       "title": "Tech Lead Engineer, Design Verification",
       "company": "Astera Labs",
@@ -3054,19 +3041,6 @@
         "design"
       ],
       "sourceKey": "ashby:etched"
-    },
-    {
-      "id": "2d7f0d4834e1",
-      "title": "Principal CPU Microarchitect - RISC-V & AI Compute",
-      "company": "Tenstorrent",
-      "location": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
-      "region": "global",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4796552007",
-      "postedAt": "2025-07-28T17:13:11.000Z",
-      "categories": [
-        "architecture"
-      ],
-      "sourceKey": "greenhouse:tenstorrent"
     },
     {
       "id": "8bc75b7997a1",
